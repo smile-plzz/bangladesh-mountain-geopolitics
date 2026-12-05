@@ -1,0 +1,86 @@
+[
+  {
+    "agent_id": "A00",
+    "name": "Chief Research Orchestrator",
+    "specialty": "Research director and coordinator",
+    "prompt": "agents/00-orchestrator/PROMPT.md"
+  },
+  {
+    "agent_id": "A01",
+    "name": "Historical Research",
+    "specialty": "Pre-colonial to present CHT history",
+    "prompt": "agents/01-history/PROMPT.md"
+  },
+  {
+    "agent_id": "A02",
+    "name": "Indigenous Communities and Ethnic Politics",
+    "specialty": "Communities, identity, customary institutions",
+    "prompt": "agents/02-indigenous-communities/PROMPT.md"
+  },
+  {
+    "agent_id": "A03",
+    "name": "Political Organisations and Armed Movements",
+    "specialty": "Organisational dossiers",
+    "prompt": "agents/03-political-organisations/PROMPT.md"
+  },
+  {
+    "agent_id": "A04",
+    "name": "Military and State Institutions",
+    "specialty": "Government, armed forces, CHT institutions",
+    "prompt": "agents/04-military-government/PROMPT.md"
+  },
+  {
+    "agent_id": "A05",
+    "name": "Land, Demography and Displacement",
+    "specialty": "Land tenure, settlement, displacement, population",
+    "prompt": "agents/05-land-demography/PROMPT.md"
+  },
+  {
+    "agent_id": "A06",
+    "name": "Myanmar and Arakan Geopolitics",
+    "specialty": "Myanmar conflict geography",
+    "prompt": "agents/06-myanmar-arakan/PROMPT.md"
+  },
+  {
+    "agent_id": "A07",
+    "name": "International Geopolitics",
+    "specialty": "India, China and external actors",
+    "prompt": "agents/07-international-geopolitics/PROMPT.md"
+  },
+  {
+    "agent_id": "A08",
+    "name": "Human Rights and Civilian Impact",
+    "specialty": "Civilian impact and accountability",
+    "prompt": "agents/08-human-rights/PROMPT.md"
+  },
+  {
+    "agent_id": "A09",
+    "name": "Political Economy and Development",
+    "specialty": "Economic structures and political power",
+    "prompt": "agents/09-political-economy/PROMPT.md"
+  },
+  {
+    "agent_id": "A10",
+    "name": "Conflict Chronology",
+    "specialty": "Central event register",
+    "prompt": "agents/10-conflict-chronology/PROMPT.md"
+  },
+  {
+    "agent_id": "A11",
+    "name": "Source Verification",
+    "specialty": "Independent audit of sources and claims",
+    "prompt": "agents/11-source-verification/PROMPT.md"
+  },
+  {
+    "agent_id": "A12",
+    "name": "Contradiction and Counterargument",
+    "specialty": "Adversarial review",
+    "prompt": "agents/12-contradiction-review/PROMPT.md"
+  },
+  {
+    "agent_id": "A13",
+    "name": "Editorial and Public Understanding",
+    "specialty": "Public-facing synthesis",
+    "prompt": "agents/13-editorial/PROMPT.md"
+  }
+]
