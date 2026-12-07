@@ -1,0 +1,62 @@
+[
+  {
+    "institution": "United Nations Peacemaker",
+    "relevance": "Peace Accord and conflict-resolution documents",
+    "url": "https://peacemaker.un.org"
+  },
+  {
+    "institution": "OHCHR",
+    "relevance": "Human rights documentation",
+    "url": "https://www.ohchr.org"
+  },
+  {
+    "institution": "UNHCR",
+    "relevance": "Refugees and displacement",
+    "url": "https://www.unhcr.org"
+  },
+  {
+    "institution": "ACLED",
+    "relevance": "Conflict-event research",
+    "url": "https://acleddata.com"
+  },
+  {
+    "institution": "International Crisis Group",
+    "relevance": "Geopolitical analysis",
+    "url": "https://www.crisisgroup.org"
+  },
+  {
+    "institution": "EUAA",
+    "relevance": "Country-of-origin research",
+    "url": "https://euaa.europa.eu"
+  },
+  {
+    "institution": "International Work Group for Indigenous Affairs (IWGIA)",
+    "relevance": "Indigenous rights and communities",
+    "url": "https://www.iwgia.org"
+  },
+  {
+    "institution": "Minority Rights Group",
+    "relevance": "Minority rights and political context",
+    "url": "https://minorityrights.org"
+  },
+  {
+    "institution": "Chittagong Hill Tracts Commission",
+    "relevance": "CHT-related monitoring and reporting",
+    "url": "https://www.chtcommission.org"
+  },
+  {
+    "institution": "Bangladesh Bureau of Statistics",
+    "relevance": "Demographic and statistical evidence",
+    "url": "https://bbs.gov.bd"
+  },
+  {
+    "institution": "Ministry of Chittagong Hill Tracts Affairs",
+    "relevance": "Official government policy",
+    "url": "https://mochta.gov.bd"
+  },
+  {
+    "institution": "Parbatya Chattagram Jana Samhati Samiti (PCJSS)",
+    "relevance": "Accord signatory and political perspective",
+    "url": "https://www.pcjss.org"
+  }
+]

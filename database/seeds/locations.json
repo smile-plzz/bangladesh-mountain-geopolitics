@@ -1,0 +1,138 @@
+[
+  {
+    "location_id": "LOC-BD",
+    "name": "Bangladesh",
+    "country": "Bangladesh",
+    "admin_level": "country",
+    "parent_location_id": null,
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-CTG-DIV",
+    "name": "Chattogram Division",
+    "country": "Bangladesh",
+    "admin_level": "division",
+    "parent_location_id": "LOC-BD",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-CHT",
+    "name": "Chittagong Hill Tracts (Rangamati, Khagrachhari, Bandarban)",
+    "country": "Bangladesh",
+    "admin_level": "region",
+    "parent_location_id": "LOC-BD-CTG-DIV",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-RAN",
+    "name": "Rangamati Hill District",
+    "country": "Bangladesh",
+    "admin_level": "district",
+    "parent_location_id": "LOC-BD-CHT",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-KHA",
+    "name": "Khagrachhari Hill District",
+    "country": "Bangladesh",
+    "admin_level": "district",
+    "parent_location_id": "LOC-BD-CHT",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-BAN",
+    "name": "Bandarban Hill District",
+    "country": "Bangladesh",
+    "admin_level": "district",
+    "parent_location_id": "LOC-BD-CHT",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-CTG",
+    "name": "Chattogram District",
+    "country": "Bangladesh",
+    "admin_level": "district",
+    "parent_location_id": "LOC-BD-CTG-DIV",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BD-COX",
+    "name": "Cox's Bazar District",
+    "country": "Bangladesh",
+    "admin_level": "district",
+    "parent_location_id": "LOC-BD-CTG-DIV",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-IN",
+    "name": "India",
+    "country": "India",
+    "admin_level": "country",
+    "parent_location_id": null,
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-IN-MIZ",
+    "name": "Mizoram",
+    "country": "India",
+    "admin_level": "state",
+    "parent_location_id": "LOC-IN",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-IN-TRI",
+    "name": "Tripura",
+    "country": "India",
+    "admin_level": "state",
+    "parent_location_id": "LOC-IN",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-IN-ARU",
+    "name": "Arunachal Pradesh",
+    "country": "India",
+    "admin_level": "state",
+    "parent_location_id": "LOC-IN",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-MM",
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "admin_level": "country",
+    "parent_location_id": null,
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-MM-CHIN",
+    "name": "Chin State",
+    "country": "Myanmar",
+    "admin_level": "state",
+    "parent_location_id": "LOC-MM",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-MM-RAK",
+    "name": "Rakhine State",
+    "country": "Myanmar",
+    "admin_level": "state",
+    "parent_location_id": "LOC-MM",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-MM-SAG",
+    "name": "Sagaing Region",
+    "country": "Myanmar",
+    "admin_level": "region",
+    "parent_location_id": "LOC-MM",
+    "geometry_reference": "admin boundary (coarse)"
+  },
+  {
+    "location_id": "LOC-BOB",
+    "name": "Bay of Bengal",
+    "country": "International",
+    "admin_level": "region",
+    "parent_location_id": null,
+    "geometry_reference": "admin boundary (coarse)"
+  }
+]

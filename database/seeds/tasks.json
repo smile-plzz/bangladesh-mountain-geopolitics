@@ -1,0 +1,334 @@
+[
+  {
+    "task_id": "T-WP-00",
+    "agent_id": "A00",
+    "work_package": "WP-00",
+    "title": "Research infrastructure",
+    "status": "integrated",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": []
+  },
+  {
+    "task_id": "T-WP-01",
+    "agent_id": "A01",
+    "work_package": "WP-01",
+    "title": "Geographic and historical foundations",
+    "status": "researching",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-00"
+    ]
+  },
+  {
+    "task_id": "T-WP-02",
+    "agent_id": "A05",
+    "work_package": "WP-02",
+    "title": "Land and demographic history",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01"
+    ]
+  },
+  {
+    "task_id": "T-WP-03",
+    "agent_id": "A03",
+    "work_package": "WP-03",
+    "title": "Political and armed organisations",
+    "status": "researching",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01"
+    ]
+  },
+  {
+    "task_id": "T-WP-04",
+    "agent_id": "A04",
+    "work_package": "WP-04",
+    "title": "State and military institutions",
+    "status": "researching",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01",
+      "T-WP-02"
+    ]
+  },
+  {
+    "task_id": "T-WP-05",
+    "agent_id": "A06",
+    "work_package": "WP-05",
+    "title": "Myanmar and regional actors",
+    "status": "researching",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01",
+      "T-WP-03"
+    ]
+  },
+  {
+    "task_id": "T-WP-06",
+    "agent_id": "A07",
+    "work_package": "WP-06",
+    "title": "International geopolitics",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-05"
+    ]
+  },
+  {
+    "task_id": "T-WP-07",
+    "agent_id": "A08",
+    "work_package": "WP-07",
+    "title": "Human rights and civilian impact",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01",
+      "T-WP-02",
+      "T-WP-03",
+      "T-WP-04",
+      "T-WP-05",
+      "T-WP-06"
+    ]
+  },
+  {
+    "task_id": "T-WP-08",
+    "agent_id": "A09",
+    "work_package": "WP-08",
+    "title": "Political economy",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-02",
+      "T-WP-03",
+      "T-WP-04",
+      "T-WP-05",
+      "T-WP-06"
+    ]
+  },
+  {
+    "task_id": "T-WP-09",
+    "agent_id": "A10",
+    "work_package": "WP-09",
+    "title": "Conflict chronology",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01",
+      "T-WP-02",
+      "T-WP-03",
+      "T-WP-04",
+      "T-WP-05",
+      "T-WP-06",
+      "T-WP-07",
+      "T-WP-08"
+    ]
+  },
+  {
+    "task_id": "T-WP-10",
+    "agent_id": "A11",
+    "work_package": "WP-10",
+    "title": "Evidence audit",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-01",
+      "T-WP-02",
+      "T-WP-03",
+      "T-WP-04",
+      "T-WP-05",
+      "T-WP-06",
+      "T-WP-07",
+      "T-WP-08",
+      "T-WP-09"
+    ]
+  },
+  {
+    "task_id": "T-WP-11",
+    "agent_id": "A12",
+    "work_package": "WP-11",
+    "title": "Contradiction analysis",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-10"
+    ]
+  },
+  {
+    "task_id": "T-WP-12",
+    "agent_id": "A13",
+    "work_package": "WP-12",
+    "title": "Historical and geopolitical synthesis",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-11"
+    ]
+  },
+  {
+    "task_id": "T-WP-13",
+    "agent_id": "A13",
+    "work_package": "WP-13",
+    "title": "Publication",
+    "status": "pending",
+    "priority": null,
+    "output_reference": null,
+    "depends_on": [
+      "T-WP-12"
+    ]
+  },
+  {
+    "task_id": "T-M1-HIST",
+    "agent_id": "A01",
+    "work_package": "WP-01",
+    "title": "CHT_Historical_Foundation.md",
+    "status": "researching",
+    "priority": "P0",
+    "output_reference": "research/historical/CHT_Historical_Foundation.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-COMM",
+    "agent_id": "A02",
+    "work_package": "WP-01",
+    "title": "Indigenous_Communities_and_Governance.md",
+    "status": "researching",
+    "priority": "P0",
+    "output_reference": "research/ethnic-communities/Indigenous_Communities_and_Governance.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-STATE",
+    "agent_id": "A04",
+    "work_package": "WP-04",
+    "title": "Bangladesh_State_and_Military_Institutional_History.md",
+    "status": "researching",
+    "priority": "P0",
+    "output_reference": "research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-ORG",
+    "agent_id": "A03",
+    "work_package": "WP-03",
+    "title": "Political_Organisations_and_Armed_Movements.md",
+    "status": "researching",
+    "priority": "P0",
+    "output_reference": "research/political-organisations/Political_Organisations_and_Armed_Movements.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-MMR",
+    "agent_id": "A06",
+    "work_package": "WP-05",
+    "title": "Myanmar_Arakan_and_Eastern_Borderlands.md",
+    "status": "researching",
+    "priority": "P1",
+    "output_reference": "research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-BASE-2026-12",
+    "agent_id": "A10",
+    "work_package": "WP-09",
+    "title": "December 2026 baseline case files",
+    "status": "researching",
+    "priority": "P0",
+    "output_reference": "research/case-studies/December_2026_Baseline.md",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-AUDIT",
+    "agent_id": "A11",
+    "work_package": "WP-10",
+    "title": "Milestone 1 source and claim audit",
+    "status": "pending",
+    "priority": "P2",
+    "output_reference": "quality-control/source-audits/",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-M1-CONTRA",
+    "agent_id": "A12",
+    "work_package": "WP-11",
+    "title": "Milestone 1 contradiction report",
+    "status": "pending",
+    "priority": "P2",
+    "output_reference": "quality-control/contradiction-reports/",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-ACCORD",
+    "agent_id": "A04",
+    "work_package": "WP-04",
+    "title": "1997 Accord provision-by-provision tracker",
+    "status": "drafting",
+    "priority": "P0",
+    "output_reference": "research/military-and-government/accord_provisions.json",
+    "depends_on": []
+  },
+  {
+    "task_id": "T-LAND",
+    "agent_id": "A05",
+    "work_package": "WP-02",
+    "title": "Land, demography and displacement report",
+    "status": "pending",
+    "priority": "P1",
+    "output_reference": null,
+    "depends_on": []
+  },
+  {
+    "task_id": "T-HR",
+    "agent_id": "A08",
+    "work_package": "WP-07",
+    "title": "Human rights and civilian impact report",
+    "status": "pending",
+    "priority": "P1",
+    "output_reference": null,
+    "depends_on": []
+  },
+  {
+    "task_id": "T-GEO",
+    "agent_id": "A07",
+    "work_package": "WP-06",
+    "title": "India, China and border relations report",
+    "status": "pending",
+    "priority": "P1",
+    "output_reference": null,
+    "depends_on": []
+  },
+  {
+    "task_id": "T-PE",
+    "agent_id": "A09",
+    "work_package": "WP-08",
+    "title": "Political economy report",
+    "status": "pending",
+    "priority": "P2",
+    "output_reference": null,
+    "depends_on": []
+  },
+  {
+    "task_id": "T-CHRONO",
+    "agent_id": "A10",
+    "work_package": "WP-09",
+    "title": "Master chronology integration",
+    "status": "pending",
+    "priority": "P2",
+    "output_reference": "chronology/master-timeline.csv",
+    "depends_on": []
+  }
+]
