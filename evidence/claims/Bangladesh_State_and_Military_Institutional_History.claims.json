@@ -819,7 +819,7 @@
     "event_date": null,
     "verification_status": "corroborated",
     "confidence": "medium",
-    "confidence_rationale": "UN study; Bengali organisations' view on residency under-documented here.",
+    "confidence_rationale": "UN study; Bengali organisations' view on residency under-documented here. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept. The source is a compilation (EUAA/UN study) that cites several underlying reports, which may justify the grading if those are recorded.]",
     "contradictory_evidence": null,
     "assessed_by": "A04",
     "evidence": [
@@ -1285,7 +1285,7 @@
     "event_date": "2026-12-02",
     "verification_status": "verified",
     "confidence": "high",
-    "confidence_rationale": "Computed directly from the project tracker; verified as a count of PCJSS's stated positions.",
+    "confidence_rationale": "Computed directly from the project tracker; verified as a count of PCJSS's stated positions. [A11 audit note 2026-12-12: Rests only on SRC-STATE-002 (accessed_directly false: the project parse). The underlying SRC-BASE-001 was opened directly by A10, and A11 recomputed every count from accord_provisions.json on 2026-12-12 with identical results. Grading accepted as a verified count of the parse; parse accuracy is not independently checked against the PDF.]",
     "contradictory_evidence": null,
     "assessed_by": "A04",
     "evidence": [
@@ -1357,7 +1357,7 @@
     "event_date": "2026-12-02",
     "verification_status": "reported",
     "confidence": "medium",
-    "confidence_rationale": "Multiple reports of PCJSS positions.",
+    "confidence_rationale": "Multiple reports of PCJSS positions. [A11 audit note 2026-12-12: claim_type 'allegation' looks like a coding slip for 'official_statement' (a party's own count). Attribution of 25/18/29 to the Santu Larma PCJSS is contested by CLM-BASE-015; see that note. Original kept.]",
     "contradictory_evidence": null,
     "assessed_by": "A04",
     "evidence": [

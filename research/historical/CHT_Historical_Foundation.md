@@ -71,10 +71,10 @@ The competing figures are:
 | Refugees to India | about 40,000 (about 5,000 families), many in 1964; resettled in Arunachal Pradesh | Amnesty, Chowdhury |
 | Resettlement land | 20,000–22,000 acres, under 40% of the land flooded | Bertocci |
 
-Compensation was "inadequate" according to Amnesty and was never delivered according to International Rivers. Resettlement land was under 40% of the land flooded, according to Bertocci (CLM-HIST-023 to -028). The area figures cannot be reconciled. They probably mix land submerged with the lake's seasonal extent.
+Compensation was "inadequate" according to Amnesty and was never delivered according to International Rivers. Resettlement land was under 40% of the land flooded, according to Bertocci (CLM-HIST-024 to -030). The area figures cannot be reconciled. They probably mix land submerged with the lake's seasonal extent.
 
 ### 4.4 1971–1975: the constitutional moment
-Amnesty records that hill leaders' loyalties were divided in 1971 [SRC-HIST-013]. PCJSS alleges that Mukti Bahini forces killed hill people in December 1971. This claim is unverified (CLM-HIST-030).
+Amnesty records that hill leaders' loyalties were divided in 1971 [SRC-HIST-013]. PCJSS alleges that Mukti Bahini forces killed hill people in December 1971. This claim is unverified (CLM-HIST-031, -032).
 
 In February 1972 a delegation led by Larma put four demands to Sheikh Mujibur Rahman:
 
@@ -83,20 +83,20 @@ In February 1972 a delegation led by Larma put four demands to Sheikh Mujibur Ra
 - continuation of the chiefs' offices;
 - a ban on the influx of non-hill people.
 
-The demands were rejected (CLM-HIST-031). Mujib's reported reply, advising hill people to become Bengalis, survives only as one interviewee's account quoted by Mohsin (CLM-HIST-032).
+The demands were rejected (CLM-HIST-033). Mujib's reported reply, advising hill people to become Bengalis, survives only as one interviewee's account quoted by Mohsin (CLM-HIST-034).
 
-PCJSS was founded on 15 February or 7 March 1972; the sources disagree (CLM-HIST-033). On 31 October 1972 Larma objected to the amendment to Article 6 ("We have never considered ourselves Bengalis") and reportedly walked out [SRC-HIST-024, -025]. The Constitution adopted on 4 November 1972 contained no provision for the CHT (CLM-HIST-034, -035).
+PCJSS was founded on 15 February or 7 March 1972; the sources disagree (CLM-HIST-035). On 31 October 1972 Larma objected to the amendment to Article 6 ("We have never considered ourselves Bengalis") and reportedly walked out [SRC-HIST-024, -025] (CLM-HIST-036). The Constitution adopted on 4 November 1972 contained no provision for the CHT (CLM-HIST-037).
 
 ### 4.5 Insurgency, settlement and massacres (1973–1992)
-The Shanti Bahini was formed in 1972 or 1973 and was active from about 1976. Army deployment followed from 1977 (CLM-HIST-036). Harun-or-Rashid argues that the turn to violence belongs to the military governments of Zia and Ershad (CLM-HIST-037).
+The Shanti Bahini was formed in 1972 or 1973 and was active from about 1976. Army deployment followed from 1977 (CLM-HIST-038). Harun-or-Rashid argues that the turn to violence belongs to the military governments of Zia and Ershad (CLM-HIST-039).
 
-About 400,000 Bengali settlers were moved into the CHT in 1979–85. The programme was not made public. Reported incentives were land (5 or 7.5 acres) and rations, and the figures differ by source. An estimated 30–50% of the settlers later left (CLM-HIST-038 to -041). The Bengali share of the population rose from about 3% in 1941 to 49% in 1991 in a census table compiled by PCJSS. Amnesty's series differs (CLM-HIST-042).
+About 400,000 Bengali settlers were moved into the CHT in 1979–85. The programme was not made public. Reported incentives were land (5 or 7.5 acres) and rations, and the figures differ by source. An estimated 30–50% of the settlers later left (CLM-HIST-040 to -043). The Bengali share of the population rose from about 3% in 1941 to 49% in 1991 in a census table compiled by PCJSS. Amnesty's series differs (CLM-HIST-044).
 
-**Kaukhali (Kalampati), 25 March 1980.** After a reported ambush, the army is reported to have fired on unarmed villagers who had been lined up. Tribal sources estimate 50 to more than 200 dead. Adnan & Dastidar list a Kaukhali massacre in 1979 instead (CLM-HIST-044, -045).
+**Kaukhali (Kalampati), 25 March 1980.** After a reported ambush, the army is reported to have fired on unarmed villagers who had been lined up. Tribal sources estimate 50 to more than 200 dead. Adnan & Dastidar list a Kaukhali massacre in 1979 instead (CLM-HIST-046, -047).
 
-**Larma's death.** M.N. Larma was killed on 10 November 1983 in a fight between party factions. The Priti faction surrendered on 29 April 1985 (CLM-HIST-047, -048).
+**Larma's death.** M.N. Larma was killed on 10 November 1983 in a fight between party factions. The Priti faction surrendered on 29 April 1985 (CLM-HIST-049, -050).
 
-**Langadu, May 1989.** Members of the Village Defence Party (VDP) were reported to have carried out reprisal killings. The government called it a "spontaneous outburst" (CLM-HIST-052).
+**Langadu, May 1989.** Members of the Village Defence Party (VDP) were reported to have carried out reprisal killings. The government called it a "spontaneous outburst" (CLM-HIST-053).
 
 **Logang, 10 April 1992.** Amnesty reports that settlers attacked the village with VDP members and Ansars, while the BDR did not intervene. Officials described a fight sparked by the Shanti Bahini. The death-toll figures are:
 
@@ -105,9 +105,9 @@ About 400,000 Bengali settlers were moved into the CHT in 1979–85. The program
 - "more than 200" in a joint statement by visitors;
 - more than 1,000 according to indigenous organisations.
 
-No inquiry report has been published (CLM-HIST-053 to -055).
+No inquiry report has been published (CLM-HIST-054 to -056).
 
-Official figures cited by Amnesty put total deaths in the conflict at more than 8,500, including about 2,500 civilians (CLM-HIST-046). Amnesty also reports massacres in 1986 and flight to India on the scale of tens of thousands (CLM-HIST-051).
+Official figures cited by Amnesty put total deaths in the conflict at more than 8,500, including about 2,500 civilians (CLM-HIST-048). Amnesty also reports massacres in 1986 and flight to India on the scale of tens of thousands (CLM-HIST-052).
 
 ### 4.6 Negotiations (1985–1997)
 The talks ran through three governments:
@@ -116,11 +116,11 @@ The talks ran through three governments:
 - **Khaleda Zia government:** a committee formed in July 1992 and 13 rounds of talks. PCJSS declared a unilateral ceasefire on 10 August 1992, which held until the Accord.
 - **Hasina government:** a National Committee formed in October 1996 and chaired by Chief Whip Abul Hasnat Abdullah, with seven rounds of talks.
 
-(CLM-HIST-049, -050, -056, -061.)
+(CLM-HIST-051, -057, -063.)
 
-**Naniarchar, 17 November 1993.** The government's first figure was 13 dead, revised to 20. Rights groups counted about 30, and Amnesty compiled a list of 29 hill people killed. Amnesty's account implicates the army. The government's account describes rival student groups clashing and police firing in self-defence. A one-person inquiry was announced, but its findings have not been published (CLM-HIST-057 to -059).
+**Naniarchar, 17 November 1993.** The government's first figure was 13 dead, revised to 20. Rights groups counted about 30, and Amnesty compiled a list of 29 hill people killed. Amnesty's account implicates the army. The government's account describes rival student groups clashing and police firing in self-defence. A one-person inquiry was announced, but its findings have not been published (CLM-HIST-058 to -060).
 
-**Other events in this period.** Kalpana Chakma was abducted in 1996 (CLM-HIST-060). Refugees were repatriated from Tripura between 1994 and 1997; about 64,000 returned (CLM-HIST-060/-061 range).
+**Other events in this period.** Kalpana Chakma was abducted in 1996 (CLM-HIST-061). Refugees were repatriated from Tripura between 1994 and 1997; about 64,000 returned (CLM-HIST-062).
 
 ### 4.7 The Accord and its institutions (1997–1998)
 The Accord was signed on 2 December 1997 by Abdullah and J.B. (Santu) Larma. It defines the CHT as a "tribe-inhabited region" and provides for:
@@ -129,18 +129,18 @@ The Accord was signed on 2 December 1997 by Abdullah and J.B. (Santu) Larma. It 
 - stronger Hill District Councils;
 - a Land Commission.
 
-[SRC-HIST-003] (CLM-HIST-062, -063.)
+[SRC-HIST-003] (CLM-HIST-064, -065.)
 
-The arms surrender began on 10 February 1998. About 2,000 fighters had surrendered by 5 March, against about 2,500 "regulars" projected (CLM-HIST-064). The Accord was opposed from two directions. The BNP opposed it as a threat to the unitary state. Hill student, people's and women's groups opposed it as too little, and that opposition led to the founding of UPDF in 1998 (CLM-HIST-065, -067). The Regional Council Act became Act 12 of 1998 (CLM-HIST-066).
+The arms surrender began on 10 February 1998. About 2,000 fighters had surrendered by 5 March, against about 2,500 "regulars" projected (CLM-HIST-066). The Accord was opposed from two directions. The BNP opposed it as a threat to the unitary state. Hill student, people's and women's groups opposed it as too little, and that opposition led to the founding of UPDF in 1998 (CLM-HIST-067, -069). The Regional Council Act became Act 12 of 1998 (CLM-HIST-068).
 
 ### 4.8 Post-1997 arc to 2026
-- **2001:** Land Commission Act; amended 2016. PCJSS says the Commission has resolved no land disputes (CLM-HIST-068).
-- **2003:** Regulation amended by Act 38 (CLM-HIST-069).
-- **2010:** the High Court struck down the Regional Council Act; the ruling was stayed on appeal (CLM-HIST-070).
-- **2011:** the Fifteenth Amendment added Article 23A, which uses "tribes, minor races…" rather than "indigenous" (CLM-HIST-071).
-- **2016:** the Appellate Division held that the 1900 Regulation is in force (CLM-HIST-072).
-- **September 2024:** violence in Khagrachhari and Rangamati; four reported dead (CLM-HIST-074).
-- **2026:** the government told the UN Permanent Forum (UNPFII) in April that 65 of 72 clauses were implemented. The September committees were formed to review the Accord. On 2 December PCJSS said about two-thirds of the Accord was unimplemented (CLM-HIST-073, -075).
+- **2001:** Land Commission Act; amended 2016. PCJSS says the Commission has resolved no land disputes (CLM-HIST-070).
+- **2003:** Regulation amended by Act 38 (CLM-HIST-071).
+- **2010:** the High Court struck down the Regional Council Act; the ruling was stayed on appeal (CLM-HIST-072).
+- **2011:** the Fifteenth Amendment added Article 23A, which uses "tribes, minor races…" rather than "indigenous" (CLM-HIST-073).
+- **2016:** the Appellate Division held that the 1900 Regulation is in force (CLM-HIST-074).
+- **September 2024:** violence in Khagrachhari and Rangamati; four reported dead (CLM-HIST-076).
+- **2026:** the government told the UN Permanent Forum (UNPFII) in April that 65 of 72 clauses were implemented. The September committees were formed to review the Accord. On 2 December PCJSS said about two-thirds of the Accord was unimplemented (CLM-HIST-075, -077).
 
 ## 5. Relevant actors and institutions
 Mughal and Company authorities; the Chakma, Bohmong and Mong chiefs; the Deputy Commissioner; the governments of Pakistan and Bangladesh, the army, BDR, Ansars and VDP; PCJSS/Shanti Bahini and the Priti faction; UPDF; the National Committee on CHT Affairs; the Regional Council and Hill District Councils; the Land Commission; Bengali settler groups (for example the CHT Citizens' Forum). Actor files are owned by ORG, STATE and COMM, so no actors file is written here.

@@ -519,7 +519,7 @@
   "event_date": "2022-08",
   "verification_status": "corroborated",
   "confidence": "high",
-  "confidence_rationale": "Reported by multiple outlets.",
+  "confidence_rationale": "Reported by multiple outlets. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -539,7 +539,7 @@
   "event_date": "2025-01-15",
   "verification_status": "corroborated",
   "confidence": "medium",
-  "confidence_rationale": "Event established; initiation disputed.",
+  "confidence_rationale": "Event established; initiation disputed. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -925,7 +925,7 @@
   "event_date": "1998-2026",
   "verification_status": "corroborated",
   "confidence": "high",
-  "confidence_rationale": "Reported consistently.",
+  "confidence_rationale": "Reported consistently. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -1011,7 +1011,7 @@
   "event_date": "2025-2026",
   "verification_status": "contested",
   "confidence": "high",
-  "confidence_rationale": "Positions verified as stated; substance contested.",
+  "confidence_rationale": "Positions verified as stated; substance contested. [A11 audit note 2026-12-12: The PCJSS half of this claim (25/18/29) is contested on attribution: see CLM-BASE-015 note. Original grading kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -1235,7 +1235,7 @@
   "event_date": "2024",
   "verification_status": "corroborated",
   "confidence": "medium",
-  "confidence_rationale": "Amnesty and IWGIA via EUAA.",
+  "confidence_rationale": "Amnesty and IWGIA via EUAA. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept. The source is a compilation (EUAA/UN study) that cites several underlying reports, which may justify the grading if those are recorded.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -1321,7 +1321,7 @@
   "event_date": "2026-12-07",
   "verification_status": "verified",
   "confidence": "high",
-  "confidence_rationale": "Statement reported by bdnews24 and FE.",
+  "confidence_rationale": "Statement reported by bdnews24 and FE. [A11 audit note 2026-12-12: The parenthetical location '(Bilaichhari, Rangamati)' is contested at upazila level (CLM-BASE-030; ORG-070 gives Ruma or Belaichhari). The verified grading applies to the Bawm Social Council statement, not to the location. Original kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -1341,7 +1341,7 @@
   "event_date": "2022",
   "verification_status": "corroborated",
   "confidence": "medium",
-  "confidence_rationale": "Claim documented; denials from community leaders.",
+  "confidence_rationale": "Claim documented; denials from community leaders. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
@@ -1427,7 +1427,7 @@
   "event_date": "2024-09-18",
   "verification_status": "corroborated",
   "confidence": "medium",
-  "confidence_rationale": "EUAA compiles multiple sources; narratives about state complicity compete.",
+  "confidence_rationale": "EUAA compiles multiple sources; narratives about state complicity compete. [A11 audit note 2026-12-12: Status 'corroborated' but the evidence lists one distinct work only (A11 de-duplicated check). Under methodology §3, corroborated needs two or more independent sources; recommended reassessment 'reported' unless a second independent source is added. Original kept. The source is a compilation (EUAA/UN study) that cites several underlying reports, which may justify the grading if those are recorded.]",
   "contradictory_evidence": null,
   "assessed_by": "A02",
   "evidence": [
