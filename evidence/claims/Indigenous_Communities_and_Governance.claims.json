@@ -1,0 +1,1502 @@
+[
+ {
+  "claim_id": "CLM-COMM-001",
+  "statement": "The 2022 census (preliminary) counted 1,650,159 people in ethnic minority categories nationally, about 64,000 more than the 1,586,141 counted in 2011, while the number of listed communities rose from 24 to 50.",
+  "subject": "census totals",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "BBS figures reported by Daily Star and repeated by IDEA brief.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-001",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 2011: 15,86,141; 2022: 16,50,159; communities counted rose from 24 to 50.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-011",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 2022 census counted 1,650,159 people in ethnic minority categories, about 1% of population.",
+    "page_reference": "Section 1"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-002",
+  "statement": "Indigenous organisations estimate the ethnic minority population at about 3 to 4 million in 54 or more communities, two to more than double the census count.",
+  "subject": "census totals",
+  "claim_type": "estimate",
+  "event_date": "2022-2026",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Advocacy estimates; no independent enumeration.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-001",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Activists say 'no less than 30 lakh'.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-011",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Indigenous organisations estimate nearly 4 million across more than 54 communities.",
+    "page_reference": "Section 1"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-003",
+  "statement": "Community leaders and researchers alleged that 2022 census enumerators skipped remote villages and in some cases did not use the ethnicity option; the census technical head replied that a census is not an estimation.",
+  "subject": "census method",
+  "claim_type": "allegation",
+  "event_date": "2022",
+  "verification_status": "contested",
+  "confidence": "medium",
+  "confidence_rationale": "Allegations from public figures; government rebuttal on record; no audit available.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-001",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Supervisor said some collectors did not use the 'tribal option' to avoid trouble; leaders said remote households were not visited.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-001",
+    "direction": "contradicts",
+    "excerpt": "a census is not an estimation",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-004",
+  "statement": "Preliminary 2022 national counts: Chakma 483,299 (29.29% of ethnic population), Marma 224,261 (13.59%), Tripura 156,578 (9.49%).",
+  "subject": "group populations",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Ministerial release of BBS preliminary figures, consistent with tertiary tables.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-002",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Chakma 483,299 (29.29%), Marma 224,261 (13.59%), Tripura 156,578 (9.49%).",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-004",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Table lists same three figures citing BBS Preliminary Report pp.33-34.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-005",
+  "statement": "Preliminary 2022 national counts for smaller CHT groups: Mro 52,455; Tanchangya 45,972; Bawm 13,193; Khyang 4,826; Khumi 3,780; Chak 3,077; Pankhua 1,857; Lushai 380.",
+  "subject": "group populations",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Only seen in a tertiary table citing BBS preliminary report; BBS PDF unreachable.",
+  "contradictory_evidence": "Adjusted CHT counts differ (see CLM-COMM-006).",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-004",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 2022 table: Mro 52,455; Tanchangya 45,972; Bom 13,193; Khyang 4,826; Khumi 3,780; Chak 3,077; Pankhoa 1,857; Lusai 380.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-006",
+  "statement": "BBS adjusted (post-enumeration-check) 2022 figures for the CHT give lower counts for small groups than the preliminary national table: Bawm 12,311, Khyang 4,176, Khumi 3,291, Chak 2,725, Pankhua 1,458, Lushai 216; EUAA cites 12,529 Bawm.",
+  "subject": "group populations",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "contested",
+  "confidence": "medium",
+  "confidence_rationale": "Differences arise from preliminary vs adjusted tables and national vs CHT-only scope; underlying tables not opened.",
+  "contradictory_evidence": "SRC-COMM-004 gives 13,193 Bawm and 380 Lushai nationally.",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-005",
+    "direction": "supports",
+    "excerpt": "[paraphrase] PEC-adjusted CHT totals: Bom 12,311; Khyang 4,176; Khumi 3,291; Chak 2,725; Pankho 1,458; Lushei 216.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "contextualises",
+    "excerpt": "[paraphrase] According to the 2022 census there are 12,529 Bawm.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-007",
+  "statement": "In 1991 the census counted 6,978 Bawm and about 22,178 Mro; community bodies claim higher numbers (e.g., a 2014 community count of over 16,000 Bawm).",
+  "subject": "group populations",
+  "claim_type": "fact",
+  "event_date": "1991",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Two references for Bawm 1991; Mro figure from one journalistic source; Banglapedia Mro figure has a typo.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-039",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 1991 census: 1,349 Bawm families, total population 6,978.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-047",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Mro 22,178 in 1991 census; Bawm 6,978; Bawm leader cited a 2014 community census of over 16,000.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-040",
+    "direction": "contradicts",
+    "excerpt": "[paraphrase] States 1991 Mru population as 222,167 (implausible; likely typographical).",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-008",
+  "statement": "2022 census district populations: Bandarban 481,106, Rangamati 647,586, Khagrachhari 714,119, a CHT total of about 1,842,811.",
+  "subject": "district populations",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Tertiary pages citing BBS district reports; mutually consistent.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-006",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Bandarban total 481,106.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-007",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Rangamati total 647,586.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-008",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Khagrachhari total 714,119.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-009",
+  "statement": "In 2022 the non-Bengali population was about 41% in Bandarban (197,983), 57.6% in Rangamati (372,875) and 48.9% in Khagrachhari (349,390): roughly 920,000 or 49.9% across the CHT.",
+  "subject": "Bengali share",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Computed from district figures citing BBS; a Parbattanews analysis gives 51.2% Bengali, probably from adjusted figures.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-006",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 197,983 (41.15%) minorities in Bandarban.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-007",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Tribal population 372,875 (57.58%); Bengali 42.42%.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-008",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Indigenous 349,390 (48.93%); Bengali 51.07%.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-005",
+    "direction": "contextualises",
+    "excerpt": "[paraphrase] CHT 2022: Bengali 51.2%, Chakma 23.8%, Marma 10.9%, Tripura 6.97%.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-010",
+  "statement": "The Bengali share of the CHT population rose from about 1.7% (1872) and 9.6% (1959) to about 40.8% (1981) and 48.7% (1991).",
+  "subject": "Bengali share",
+  "claim_type": "estimate",
+  "event_date": "1872-1991",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Series traced to Shurawardi (1995); seen only via search summary; 1872 census imperfect.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-009",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Table-1: Bengalis 1.73% (1872), 7.19% (1901), 9.61% (1959), 40.83% (1981), 48.66% (1991).",
+    "page_reference": "Table-1"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-011",
+  "statement": "The sharpest demographic change followed a government-sponsored Bengali settlement programme of about 1979-1984.",
+  "subject": "settlement",
+  "claim_type": "fact",
+  "event_date": "1979-1984",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Peace Accords Matrix and academic literature agree; settler numbers (often 300,000-400,000) not verified in this run.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-056",
+    "direction": "supports",
+    "excerpt": "Bengali settlers who came to the CHT during the government sponsored transmigration program from 1979 to 1984.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-010",
+    "direction": "contextualises",
+    "excerpt": "[paraphrase] Article analyses CHT resettlement as 'right-peopling' demographic engineering.",
+    "page_reference": "abstract"
+   },
+   {
+    "source_id": "SRC-COMM-057",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Thousands of settlers, mostly landless plains families, moved as part of counter-insurgency strategy.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-012",
+  "statement": "Religious composition by district (2022): Bandarban 52.7% Muslim, 29.5% Buddhist, 9.8% Christian; Rangamati 57.3% Buddhist, 36.3% Muslim; Khagrachhari 46.6% Muslim, 35.9% Buddhist, 16.8% Hindu.",
+  "subject": "religion",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Tertiary pages citing BBS district reports.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-006",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Islam 52.74%, Buddhism 29.53%, Christianity 9.78%, Hinduism 3.43%.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-007",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Buddhism 57.26%, Islam 36.26%.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-008",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Islam 46.59%, Buddhism 35.93%, Hinduism 16.76%.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-013",
+  "statement": "Chakma and Tanchangya are Indo-Aryan languages close to Chittagonian; Marma, Mro, Bawm, Pangkhua, Lushai, Khumi, Khyang, Chak and Kokborok/Usui (Tripura) are Tibeto-Burman.",
+  "subject": "language",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Recent corpus paper (preprint) consistent with Banglapedia.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-038",
+    "direction": "supports",
+    "excerpt": "Chakma and Tanchangya ... are linguistically closer to Chittagonian Bengali rather than to the Tibeto-Burman languages of the region.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-038",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Kuki-Chin: Pangkhoa, Bawm, Lusai, Khumi, Kheyang; Burmish: Marma, Mro; Asakian: Chak; Tripura: Kokborok, Usui.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-041",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Marma speak an Arakanese dialect written in Burmese script.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-014",
+  "statement": "The Bawm are almost entirely Christian and live mainly in Ruma, Thanchi, Rowangchhari and Sadar upazilas of Bandarban.",
+  "subject": "Bawm",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Banglapedia and EUAA agree.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-039",
+    "direction": "supports",
+    "excerpt": "Almost all Bawms have now become Christians.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Bawm are a Christian group of the Kuki-Chin-Mizo family.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-015",
+  "statement": "The Mro live mainly in Bandarban, practise jhum cultivation, and follow animist traditions, Buddhism, Christianity or Krama, a religion founded within the community.",
+  "subject": "Mro",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single reference source.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-040",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Mru are animists; Krama introduced by a Mru and many converted; some Buddhist and Christian influence.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-016",
+  "statement": "Article 6(2) of the Constitution states that the people of Bangladesh shall be known as Bangalees as a nation and citizens as Bangladeshis.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2011",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary constitutional text.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-012",
+    "direction": "supports",
+    "excerpt": "The people of Bangladesh shall be known as Bangalees as a nation and the citizens of Bangladesh shall be known as Bangladeshies.",
+    "page_reference": "Art.6"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-017",
+  "statement": "Article 23A, added by the Fifteenth Amendment (2011), commits the state to protect the culture of 'tribes, minor races, ethnic sects and communities' and does not use the term indigenous.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2011-06-30",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary text plus IDEA brief.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-012",
+    "direction": "supports",
+    "excerpt": "The State shall take steps to protect and develop the unique local culture and tradition of the tribes, minor races, ethnic sects and communities.",
+    "page_reference": "Art.23A"
+   },
+   {
+    "source_id": "SRC-COMM-011",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Fifteenth Amendment adopted Article 23A terminology despite objections.",
+    "page_reference": "Section 2.2"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-018",
+  "statement": "PCJSS president Santu Larma rejected the 2011 amendment proposals and demanded constitutional recognition of indigenous (Adivasi) peoples and of each group.",
+  "subject": "terminology",
+  "claim_type": "official_statement",
+  "event_date": "2011-06-23",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Reported contemporaneously.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-034",
+    "direction": "supports",
+    "excerpt": "All the individual groups must be recognised in the constitution.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-019",
+  "statement": "A March 2019 gazette replaced the schedule of the Small Ethnic Groups Cultural Institutions Act 2010, listing 50 groups (11 in the CHT, 39 in the plains), up from 27.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2019-03",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Gazette seen only in search listing; date 19 or 23 March by source.",
+  "contradictory_evidence": "Date 19 vs 23 March 2019.",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-037",
+    "direction": "supports",
+    "excerpt": "the number of small ethnic communities in Bangladesh stands at 50",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-036",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Revised gazette published 19 March 2019 under the 2010 Act.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-035",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 23 March 2019 Cultural Affairs notification replacing the Act's schedule.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-020",
+  "statement": "In 2022 the Ministry of Information directed TV channels not to use the term 'indigenous' around 9 August; the CHT Commission called the circular undemocratic and a violation of self-identification.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2022-08",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Reported by multiple outlets.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-033",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Circular directed electronic media not to use 'indigenous' in talk shows on 9 August 2022.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-021",
+  "statement": "On 15 January 2025, after the NCTB dropped a textbook graffiti containing the word 'Adivasi' following protests by 'Students for Sovereignty', a protest by indigenous students at the NCTB was attacked; both groups claimed to have been attacked first.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2025-01-15",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Event established; initiation disputed.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-049",
+    "direction": "supports",
+    "excerpt": "Both groups claimed to have come under attack first.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-022",
+  "statement": "On 11 August 2026 Home Minister Salahuddin Ahmed said there is no indigenous group in Bangladesh, at a roundtable titled 'Indigenous Identity is irrelevant for Bangladesh', citing a common 'Bangladeshi' identity agreed in the July Charter.",
+  "subject": "terminology",
+  "claim_type": "official_statement",
+  "event_date": "2026-08-11",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Two outlets from one press release; verified as said.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-053",
+    "direction": "supports",
+    "excerpt": "There is no 'indigenous' group here; we are all inhabitants of Bangladesh,",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-054",
+    "direction": "supports",
+    "excerpt": "There is no indigenous group here.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-023",
+  "statement": "The CHT Commission and IWGIA publicly objected to ministers' denial of Indigenous identity and in February 2026 welcomed the appointment of an indigenous MP as Minister of CHT Affairs.",
+  "subject": "terminology",
+  "claim_type": "official_statement",
+  "event_date": "2026",
+  "verification_status": "reported",
+  "confidence": "low",
+  "confidence_rationale": "Known only from search summaries.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-058",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Joint statement: Indigenous identity and citizenship not mutually exclusive; Bangladesh party to ILO C107.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-024",
+  "statement": "In December 2025 Bangladesh voted for UN General Assembly resolution A/RES/80/191 on the rights of Indigenous peoples, without change to domestic law.",
+  "subject": "terminology",
+  "claim_type": "fact",
+  "event_date": "2025-12",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single policy brief.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-011",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Bangladesh voted for A/RES/80/191; vote does not change domestic law.",
+    "page_reference": "Section 2.6"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-025",
+  "statement": "On 22 November 2016 the Appellate Division (Government v Rangamati Food Products Ltd) set aside the High Court's 2003 observation that the CHT Regulation 1900 is a 'dead law'.",
+  "subject": "Regulation 1900",
+  "claim_type": "fact",
+  "event_date": "2016-11-22",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary judgment.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "The judgment of the High Court Division is set aside, so far as it relates to the observation that Regulation 1 of 1900 is a dead law.",
+    "page_reference": "p.30"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-026",
+  "statement": "The Appellate Division held that the Regulation recognises customary law on land, forest and resources and that family and customary disputes remain triable by mauza headmen and circle chiefs.",
+  "subject": "customary governance",
+  "claim_type": "fact",
+  "event_date": "2016-11-22",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary judgment.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "recognizes a wide body of customary laws on land, forest and other natural resources that are crucial safeguards for the tribal people",
+    "page_reference": "p.9-10"
+   },
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Family and customary-law cases triable by the Mauza headmen and Circle Chiefs.",
+    "page_reference": "p.29"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-027",
+  "statement": "Under Rules framed under section 18 of the Regulation, headmen are appointed by the Deputy Commissioner in consultation with the circle chief and the post is not hereditary; the government recognised the circle chiefs by notification in 1974 and appointed the Mong Chief by notification in December 2008.",
+  "subject": "customary governance",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Quoted in primary judgment.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "The headmen will be appointed by the Deputy Commissioner in consultation with the Chief",
+    "page_reference": "p.15"
+   },
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Notification of 21 May 1974 recognised Circle Chiefs; notification of 4 Dec 2008 appointed Mong Chief.",
+    "page_reference": "p.14"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-028",
+  "statement": "The High Court 'dead law' rulings arose from writ petitions by two companies, Rangamati Food Products Ltd and Wagachara (Tea) Estate Ltd; review petitions against the 2016 judgment were still being heard in 2022.",
+  "subject": "Regulation 1900",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Two Daily Star reports; no outcome found after 2022.",
+  "contradictory_evidence": "Outcome of review unknown (research gap).",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-015",
+    "direction": "supports",
+    "excerpt": "set March 3 for resuming hearing of the review petitions",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-016",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Writ petitions by Rangamati Food Products Ltd and Wagachara Estate Ltd led HC to call it a dead law.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-029",
+  "statement": "The CHT is divided into three circles (Chakma, Bohmong, Mong) headed by hereditary chiefs (Rajas), with mauza headmen and village karbaris below; chiefs collect jhum tax through headmen.",
+  "subject": "customary governance",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary judgment plus references.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "[paraphrase] CHT under three Chiefs, Chakma, Bohmong and Mong; area outside forest reserves divided into mouzas.",
+    "page_reference": "p.10-11"
+   },
+   {
+    "source_id": "SRC-COMM-041",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Three-tier administration: karbari, mouza headman, circle chief (Raja).",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-042",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Raj Punnah: Bohmong chief collects taxes from headmen and village chiefs.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-030",
+  "statement": "Raja Devasish Roy is the Chakma Circle chief; the circle covers most of Rangamati and parts of Dighinala and Lakshmichhari in Khagrachhari.",
+  "subject": "circle chiefs",
+  "claim_type": "fact",
+  "event_date": null,
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Multiple sources.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-043",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Current chief Raja Devasish Roy; area Rangamati (excl. Rajasthali and 5 Kaptai mouzas) plus Dighinala and Lakshmichhari mouzas.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Chakma Circle chief Raja Devasish Roy sits on Land Commission and Task Force.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-031",
+  "statement": "U Chaw Prue Chowdhury was the 17th Bohmong chief as of 2019; the Bohmong Circle covers Bandarban and parts of Rajasthali and Kaptai.",
+  "subject": "circle chiefs",
+  "claim_type": "fact",
+  "event_date": "2019",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Incumbency after 2019 not verified.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-042",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Chief U Chaw Prue, 17th king of the dynasty.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-044",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Circle covers Bandarban plus 9 mouzas of Rajasthali and 5 of Kaptai.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-032",
+  "statement": "Saching Prue Chowdhury became Mong Circle chief (Khagrachhari) after his father's death in 2008.",
+  "subject": "circle chiefs",
+  "claim_type": "fact",
+  "event_date": "2009-01",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Search summary plus judgment reference to 2008 notification.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-045",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Saching Prue new Mong King (Jan 2009).",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-013",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Mong Chief appointed by notification of 4 Dec 2008.",
+    "page_reference": "p.14"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-033",
+  "statement": "The Accord requires a circle chief's certificate (based on headman or local chair certification) to determine non-tribal status for council candidacy.",
+  "subject": "customary governance",
+  "claim_type": "fact",
+  "event_date": "1997-12-02",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary text.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-021",
+    "direction": "supports",
+    "excerpt": "without a certificate in this connection being received from the Circle Chief, no person shall be eligible as a non-tribal",
+    "page_reference": "Part B.4(d)"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-034",
+  "statement": "The Accord fixes Regional Council seats by community: of 12 male tribal seats, 5 Chakma, 3 Marma, 2 Tripura, 1 Mro and Tanchangya, 1 shared by Lushai, Bawm, Pangkhua, Khumi, Chak and Khyang; one third of all 22 seats are non-tribal.",
+  "subject": "representation",
+  "claim_type": "fact",
+  "event_date": "1997-12-02",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Primary text.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-021",
+    "direction": "supports",
+    "excerpt": "1 person from amongst the Lusai, Bawm, Pangkho, Khumi, Chak and Khiang tribes.",
+    "page_reference": "Part C.3"
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-035",
+  "statement": "Hill District Council elections were held only once, in 1989; since then councils have been run by government-nominated interim bodies.",
+  "subject": "HDC",
+  "claim_type": "fact",
+  "event_date": "1989-2026",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Multiple reports; one source wrongly says elections were never held.",
+  "contradictory_evidence": "SRC-COMM-018 says elections 'have never been held'.",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-020",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Councils set up in 1989 held the only elections that year.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-050",
+    "direction": "supports",
+    "excerpt": "[paraphrase] No district council elections held; ruling parties appointed loyalists.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-036",
+  "statement": "Voter lists of permanent residents required by the Accord have not been prepared, and the Election Commission said it never received a request from the ministry.",
+  "subject": "HDC",
+  "claim_type": "fact",
+  "event_date": "2018-2025",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Two reports.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-050",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Voter lists of permanent residents were not prepared.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-020",
+    "direction": "supports",
+    "excerpt": "How can we arrange election if the ministry does not request us.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-037",
+  "statement": "Santu Larma (PCJSS) has chaired the CHT Regional Council since its formation without an election.",
+  "subject": "CHTRC",
+  "claim_type": "fact",
+  "event_date": "1998-2026",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Reported consistently.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-020",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Regional Council led since inception by PCJSS president Santu Larma.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-038",
+  "statement": "The interim government dissolved and reconstituted the three HDCs with nominees in November 2024; in August 2026 the CHT ministry reconstituted them again with a chair and 14 members each.",
+  "subject": "HDC",
+  "claim_type": "fact",
+  "event_date": "2026-08-20",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Two reports.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Reconstituted November 2024 with government-nominated members.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-019",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Each council: chair plus 14 members; councils of 7 Nov 2024 dissolved.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-039",
+  "statement": "Raja Devasish Roy described the Accord's regional autonomy as negligible and said the Regional Council has not been allowed to exercise its responsibilities.",
+  "subject": "CHTRC",
+  "claim_type": "interpretation",
+  "event_date": "2024-09-30",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Interview, verified as said.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-046",
+    "direction": "supports",
+    "excerpt": "The regional council has not been allowed to exercise its responsibility",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-040",
+  "statement": "Raja Devasish Roy said the interim government's approach to the Accord was 'purely ceremonial'.",
+  "subject": "Accord",
+  "claim_type": "interpretation",
+  "event_date": "2025-12",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Quoted.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "The interim government's approach to the Accord has been purely ceremonial.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-041",
+  "statement": "The government says 65 of 72 Accord clauses are fully implemented; PCJSS says 25 fully, 18 partly and 29 not implemented.",
+  "subject": "Accord",
+  "claim_type": "official_statement",
+  "event_date": "2025-2026",
+  "verification_status": "contested",
+  "confidence": "high",
+  "confidence_rationale": "Positions verified as stated; substance contested.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-026",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Government: 65 of 72 implemented; PCJSS: nearly two-thirds of important provisions not implemented.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-050",
+    "direction": "supports",
+    "excerpt": "[paraphrase] PCJSS: 25 executed, 18 partly, 29 not at all.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-042",
+  "statement": "Rights activist Nirupa Dewan noted the Accord envisaged one-third Bengali membership of district councils whereas nominated councils had roughly equal hill and Bengali membership.",
+  "subject": "representation",
+  "claim_type": "interpretation",
+  "event_date": "2025-10",
+  "verification_status": "reported",
+  "confidence": "low",
+  "confidence_rationale": "Single quoted observer.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-050",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Accord called for one-third Bangalee members; current ratio is equal.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-043",
+  "statement": "In late 2025 Bengali organisations padlocked the Rangamati HDC building over a teacher-recruitment notice and demanded the national merit/quota system instead of Accord priority for hill permanent residents.",
+  "subject": "Bengali organisations",
+  "claim_type": "fact",
+  "event_date": "2025-11",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single detailed report.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Bengali organisations enforced a five-day lockout; demand national 93% merit / 7% quota.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-044",
+  "statement": "Parbatya Chattogram Sama Odhikar Andolon's coordinator argued Bengalis are the most disadvantaged group in the hills and sought merit-only recruitment.",
+  "subject": "Bengali organisations",
+  "claim_type": "official_statement",
+  "event_date": "2025-12",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single report, attributed.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Coordinator argued Bengalis are most disadvantaged and wants merit-based recruitment.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-045",
+  "statement": "Parbatya Chattogram Nagorik Parishad (PCNP) demands include repeal of the CHT Regulation 1900, abolition of the Raja's certificate, plains-style land transactions, restoration of withdrawn army camps and equal rights for Bengalis.",
+  "subject": "Bengali organisations",
+  "claim_type": "official_statement",
+  "event_date": "2025-10-12",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Two dated reports a year apart.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-022",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Eight demands incl. repeal of Regulation 1900, abolish raja's certificate, re-establish 246 withdrawn camps.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-024",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Seven demands incl. repeal of Regulation 1900, restore army camps, BGB outposts.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-046",
+  "statement": "PCNP and other Bengali groups called hartals against the 2016 amendment of the Land Commission Act and against Commission meetings, which were postponed as a result (Rangamati, September 2022; October 2025).",
+  "subject": "Bengali organisations",
+  "claim_type": "fact",
+  "event_date": "2022-09-06",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Multiple reports.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-023",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Meeting postponed 'due to the hartal called by the Nagorik Parishad'.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-018",
+    "direction": "supports",
+    "excerpt": "[paraphrase] October 2025 Land Commission meeting did not take place due to obstruction by local Bengalis.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-047",
+  "statement": "A 'CHT Citizens' Forum' demanded in December 2024 amendment of Accord provisions it called unconstitutional and discriminatory.",
+  "subject": "Bengali organisations",
+  "claim_type": "official_statement",
+  "event_date": "2024-12-02",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single report.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-025",
+    "direction": "supports",
+    "excerpt": "contradicts the Bangladesh's Constitution and are discriminatory.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-048",
+  "statement": "Speakers at a PCNP event in September 2026 denied the hills are under military rule and alleged JSS, UPDF and KNF extortion; no evidence was presented.",
+  "subject": "Bengali organisations",
+  "claim_type": "allegation",
+  "event_date": "2026-09-16",
+  "verification_status": "unverified",
+  "confidence": "low",
+  "confidence_rationale": "Allegations recorded as made.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-024",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Speakers alleged JSS, UPDF and KNF armed activity and extortion; denied military rule.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-049",
+  "statement": "From 7 April 2024 more than 100 Bawm were arrested in security operations following the 2-3 April 2024 KNF bank robberies in Ruma and Thanchi; Amnesty called the arrests arbitrary.",
+  "subject": "Bawm",
+  "claim_type": "fact",
+  "event_date": "2024-04",
+  "verification_status": "corroborated",
+  "confidence": "high",
+  "confidence_rationale": "Amnesty, EUAA and media agree on scale.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-031",
+    "direction": "supports",
+    "excerpt": "Since 7 April, over 100 Indigenous Bawm people have been arbitrarily arrested",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "supports",
+    "excerpt": "[paraphrase] By 12 June 2024 more than 96 people reportedly arrested in Bandarban.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-050",
+  "statement": "Amnesty reported in December 2025 that of 142 people arrested in April 2024, 59 remained detained without trial, 80 had been bailed and three had died in custody.",
+  "subject": "Bawm",
+  "claim_type": "fact",
+  "event_date": "2025-12-12",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Single institutional source; community totals differ.",
+  "contradictory_evidence": "Bawm Social Council (Dec 2026) cites 198 arrested, 78-80 bailed (SRC-COMM-028).",
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-032",
+    "direction": "supports",
+    "excerpt": "[paraphrase] 59 remain held without trial incl. three children; 80 bailed; three died in custody.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-051",
+  "statement": "Food and movement restrictions were imposed in Ruma and Thanchi in 2024, including limits of 5 kg (sometimes 1 kg) of rice per purchase and ID checks leading to detention of Bawm.",
+  "subject": "Bawm",
+  "claim_type": "fact",
+  "event_date": "2024",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Amnesty and IWGIA via EUAA.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Ruma residents could not buy or carry more than 5 kg rice, sometimes 1 kg; Bawm identified at checkpoints detained.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-052",
+  "statement": "Rights groups allege extrajudicial killings of Bawm civilians in 2024 (IWGIA at least 10; RRAG 13); EUAA could not corroborate all items and military accounts describe gunfights with KNF.",
+  "subject": "Bawm",
+  "claim_type": "allegation",
+  "event_date": "2024",
+  "verification_status": "contested",
+  "confidence": "low",
+  "confidence_rationale": "Advocacy reports versus military accounts.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "supports",
+    "excerpt": "[paraphrase] RRAG reported 13 Bawm extrajudicially executed; IWGIA at least 10.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-053",
+  "statement": "Estimates of displaced Bawm range from about 1,000-1,200 in Mizoram to 3,000 (community leader) and 4,000 (IWGIA, Oct 2022-Sep 2024).",
+  "subject": "Bawm",
+  "claim_type": "estimate",
+  "event_date": "2022-2024",
+  "verification_status": "contested",
+  "confidence": "low",
+  "confidence_rationale": "Estimates diverge and are mostly self-reported.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-030",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Church leader: about 3,000 Bawm fled to Mizoram; nine villages empty.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-003",
+    "direction": "supports",
+    "excerpt": "[paraphrase] IWGIA: about 4,000 Bawm displaced Oct 2022-Sep 2024.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-054",
+  "statement": "By mid-2025 about 300 displaced Bawm families had returned (Army reported 122 to Ruma), many to damaged homes and food shortage.",
+  "subject": "Bawm",
+  "claim_type": "fact",
+  "event_date": "2025-07",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Community body and Army figures.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-029",
+    "direction": "supports",
+    "excerpt": "[paraphrase] About 300 families returned per Bawm Social Council; Army reported 122 families to Ruma.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-055",
+  "statement": "After the 3 December 2026 attack near Hatichhara Para (Bilaichhari, Rangamati), the Bawm Social Council rejected responsibility for KNF actions, condemned attacks on security forces, demanded release of three hostages and warned against renewed collective persecution.",
+  "subject": "Bawm",
+  "claim_type": "official_statement",
+  "event_date": "2026-12-07",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Statement reported by bdnews24 and FE.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-027",
+    "direction": "supports",
+    "excerpt": "We have one demand: the three hostages must be released unconditionally",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-056",
+  "statement": "The KNF claims to represent six communities (Bawm, Pangkhua, Lushai, Khumi, Mro, Khyang); leaders of other communities have publicly denied links, and membership appears drawn mainly from Bawm youth.",
+  "subject": "intra-hill relations",
+  "claim_type": "fact",
+  "event_date": "2022",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "Claim documented; denials from community leaders.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-047",
+    "direction": "supports",
+    "excerpt": "None of the Khyang are in the Kuki-Chin group.",
+    "page_reference": null
+   },
+   {
+    "source_id": "SRC-COMM-047",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Bawm Social Council: most Bawm not affiliated with KNF.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-057",
+  "statement": "The KNF's proposed territory excluded the Chakma, Marma and Tripura, reflecting grievances about the dominance of larger groups.",
+  "subject": "intra-hill relations",
+  "claim_type": "official_statement",
+  "event_date": "2022",
+  "verification_status": "reported",
+  "confidence": "medium",
+  "confidence_rationale": "Reported description of KNF statements.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-047",
+    "direction": "supports",
+    "excerpt": "The three major tribes of the hill tracts, the Chakma, Marma and Tripura, will be excluded from the state.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-058",
+  "statement": "The Home Minister alleged in December 2026 that the KNF receives support from two countries; no independently verifiable information has been published.",
+  "subject": "KNF",
+  "claim_type": "official_statement",
+  "event_date": "2026-12",
+  "verification_status": "unverified",
+  "confidence": "low",
+  "confidence_rationale": "Allegation of foreign backing; statement verified, content unverified.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-048",
+    "direction": "supports",
+    "excerpt": "No specific and independently verifiable information has yet been made public.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-059",
+  "statement": "Mro and Tripura families in Lama (Bandarban) accused a rubber company of burning about 400 acres of their jhum land on 26 April 2022; the company denied land grabbing.",
+  "subject": "Mro",
+  "claim_type": "allegation",
+  "event_date": "2022-04-26",
+  "verification_status": "contested",
+  "confidence": "medium",
+  "confidence_rationale": "Community account and denial.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-051",
+    "direction": "supports",
+    "excerpt": "[paraphrase] About 400 acres of jhum land of 39 Mro and Tripura families set on fire on 26 April 2022.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-060",
+  "statement": "In September 2024 a mob killing in Khagrachhari Sadar triggered communal violence in Khagrachhari and Rangamati in which at least four indigenous people were killed and 142 properties looted or burned, including the Regional Council office.",
+  "subject": "Bengali-hill relations",
+  "claim_type": "fact",
+  "event_date": "2024-09-18",
+  "verification_status": "corroborated",
+  "confidence": "medium",
+  "confidence_rationale": "EUAA compiles multiple sources; narratives about state complicity compete.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-055",
+    "direction": "supports",
+    "excerpt": "[paraphrase] At least four indigenous killed, 75 injured, 142 properties looted/destroyed; Regional Council office burned on 20 Sept.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-061",
+  "statement": "IWGIA alleges security forces supported or tolerated attacks by Bengali settlers in September 2024; EUAA could not corroborate some elements.",
+  "subject": "Bengali-hill relations",
+  "claim_type": "allegation",
+  "event_date": "2024-09",
+  "verification_status": "unverified",
+  "confidence": "low",
+  "confidence_rationale": "Single advocacy source.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-055",
+    "direction": "supports",
+    "excerpt": "[paraphrase] IWGIA: violence with 'express or tacit support' of nearly 100% Bengali security personnel.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-062",
+  "statement": "Raja Devasish Roy called for a mixed security force with proportional ethnic representation, noting security forces in hill towns are entirely Bengali.",
+  "subject": "Bengali-hill relations",
+  "claim_type": "interpretation",
+  "event_date": "2024-09-30",
+  "verification_status": "verified",
+  "confidence": "high",
+  "confidence_rationale": "Interview.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-046",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Security forces entirely Bangali; calls for mixed force with proportional representation.",
+    "page_reference": null
+   }
+  ]
+ },
+ {
+  "claim_id": "CLM-COMM-063",
+  "statement": "A BBS ethnic minority socio-economic survey (October 2026) faced complaints that certificate-holding families were excluded, illustrating how identity verification affects counts.",
+  "subject": "census method",
+  "claim_type": "allegation",
+  "event_date": "2026-10",
+  "verification_status": "reported",
+  "confidence": "low",
+  "confidence_rationale": "Plains example; single report.",
+  "contradictory_evidence": null,
+  "assessed_by": "A02",
+  "evidence": [
+   {
+    "source_id": "SRC-COMM-036",
+    "direction": "supports",
+    "excerpt": "[paraphrase] Koch families excluded despite presenting certificates.",
+    "page_reference": null
+   }
+  ]
+ }
+]

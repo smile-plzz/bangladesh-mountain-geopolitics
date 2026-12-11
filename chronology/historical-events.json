@@ -1,1 +1,762 @@
-[]
+[
+  {
+    "event_id": "EVT-1713-HIST-01",
+    "start_date": "1713",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Mughal-Chakma cotton tribute arrangement",
+    "event_type": "economic",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1760-HIST-01",
+    "start_date": "1760",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Chittagong ceded to East India Company",
+    "event_type": "political",
+    "location_id": "LOC-BD-CTG",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1776-HIST-01",
+    "start_date": "1776",
+    "end_date": "1787",
+    "date_precision": "range",
+    "title": "Chakma resistance under Ranu Khan",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1787-HIST-01",
+    "start_date": "1787",
+    "end_date": "1789",
+    "date_precision": "range",
+    "title": "Jan Baksh Khan settlement with Company",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1860-HIST-01",
+    "start_date": "1860",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Great Kuki raid",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1860-HIST-02",
+    "start_date": "1860",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "CHT made separate district",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1867-HIST-01",
+    "start_date": "1867",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Superintendent upgraded to Deputy Commissioner",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1884-HIST-01",
+    "start_date": "1880",
+    "end_date": "1884",
+    "date_precision": "range",
+    "title": "Three chiefs' circles take effect",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1881-HIST-01",
+    "start_date": "1881",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Frontier Police Regulation",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1900-HIST-01",
+    "start_date": "1900-01-17",
+    "end_date": "1900-05-01",
+    "date_precision": "range",
+    "title": "CHT Regulation 1900",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1920-HIST-01",
+    "start_date": "1920",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Backward Tract status",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1935-HIST-01",
+    "start_date": "1935",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Excluded area under GoI Act 1935",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1947-HIST-01",
+    "start_date": "1947-08-15",
+    "end_date": "1947-08-21",
+    "date_precision": "range",
+    "title": "Partition: CHT awarded to Pakistan",
+    "event_type": "political",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1953-HIST-01",
+    "start_date": "1953",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Karnaphuli Paper Mills established",
+    "event_type": "economic",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1956-HIST-01",
+    "start_date": "1956",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Pakistan constitution retains excluded area",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1957-HIST-01",
+    "start_date": "1957",
+    "end_date": "1963",
+    "date_precision": "range",
+    "title": "Kaptai dam construction",
+    "event_type": "economic",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1962-HIST-02",
+    "start_date": "1960",
+    "end_date": "1964",
+    "date_precision": "range",
+    "title": "Kaptai reservoir flooding and displacement",
+    "event_type": "humanitarian",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1962-HIST-01",
+    "start_date": "1962",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "1962 constitution 'tribal area'",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1964-HIST-02",
+    "start_date": "1964",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Bara Parang exodus to India",
+    "event_type": "humanitarian",
+    "location_id": "LOC-IN-ARU",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1964-HIST-01",
+    "start_date": "1964-01-10",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Removal of 'tribal area' status",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1971-HIST-01",
+    "start_date": "1971-03-26",
+    "end_date": "1971-12-16",
+    "date_precision": "range",
+    "title": "Liberation War in the CHT",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1972-HIST-01",
+    "start_date": "1972-02",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "Hill delegation's four demands to Mujib",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1972-HIST-02",
+    "start_date": "1972-02-15",
+    "end_date": "1972-03-07",
+    "date_precision": "range",
+    "title": "PCJSS founded",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1972-HIST-03",
+    "start_date": "1972-10-31",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Larma objects to Article 6 'Bengalee' amendment",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1972-HIST-04",
+    "start_date": "1972-11-04",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Constitution adopted",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1973-HIST-01",
+    "start_date": "1973-01-07",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Shanti Bahini formed",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1976-HIST-01",
+    "start_date": "1976",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Armed insurgency begins",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1976-STATE-01",
+    "start_date": "1976-10-21",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "CHT Development Board Ordinance promulgated",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1977-STATE-01",
+    "start_date": "1977",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Start of Operation Dabanol",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1979-HIST-01",
+    "start_date": "1979",
+    "end_date": "1985",
+    "date_precision": "range",
+    "title": "State transmigration of Bengali settlers",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1980-HIST-01",
+    "start_date": "1980-03-25",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Kaukhali (Kalampati) killings",
+    "event_type": "military",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-1983-HIST-01",
+    "start_date": "1983-11-10",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "M.N. Larma killed; PCJSS split",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1983-ORG-01",
+    "start_date": "1983-11-10",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Killing of M.N. Larma",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1985-HIST-02",
+    "start_date": "1985",
+    "end_date": "1989",
+    "date_precision": "range",
+    "title": "Ershad-PCJSS talks",
+    "event_type": "diplomatic",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1985-HIST-01",
+    "start_date": "1985-04-29",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Priti faction surrender",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1985-ORG-01",
+    "start_date": "1985-04-29",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Priti group surrender",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1986-HIST-01",
+    "start_date": "1986",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Massacres and flight to Tripura",
+    "event_type": "humanitarian",
+    "location_id": "LOC-IN-TRI",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1989-STATE-01",
+    "start_date": "1989",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Only Hill District Council elections held",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1989-HIST-01",
+    "start_date": "1989",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Hill District Councils created",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1989-HIST-02",
+    "start_date": "1989-05",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "Langadu reprisal killings",
+    "event_type": "communal",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-1991-HIST-01",
+    "start_date": "1991-05",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "CHT Commission 'Life is Not Ours'",
+    "event_type": "humanitarian",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1992-HIST-01",
+    "start_date": "1992-04-10",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Logang massacre",
+    "event_type": "communal",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-1992-HIST-02",
+    "start_date": "1992-07",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "BNP government committee formed",
+    "event_type": "diplomatic",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1992-HIST-03",
+    "start_date": "1992-08-10",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "PCJSS unilateral ceasefire",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1993-HIST-01",
+    "start_date": "1993-11-17",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Naniarchar killings",
+    "event_type": "communal",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-1994-HIST-01",
+    "start_date": "1994",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Refugee repatriation agreement",
+    "event_type": "humanitarian",
+    "location_id": "LOC-IN-TRI",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1996-HIST-01",
+    "start_date": "1996-06-12",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Kalpana Chakma abduction",
+    "event_type": "political",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-1996-HIST-02",
+    "start_date": "1996-10",
+    "end_date": "1996-12",
+    "date_precision": "range",
+    "title": "National Committee formed; talks begin",
+    "event_type": "diplomatic",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1997-HIST-01",
+    "start_date": "1997-03-09",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Tripura refugee return agreement",
+    "event_type": "humanitarian",
+    "location_id": "LOC-IN-TRI",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1997-STATE-01",
+    "start_date": "1997-12-02",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "CHT Accord signed",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1997-HIST-02",
+    "start_date": "1997-12-02",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "CHT Accord signed",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1998-ORG-01",
+    "start_date": "1998-02-09",
+    "end_date": "1998-02-28",
+    "date_precision": "range",
+    "title": "Shanti Bahini arms surrender",
+    "event_type": "military",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1998-HIST-01",
+    "start_date": "1998-02-10",
+    "end_date": "1998-03-05",
+    "date_precision": "range",
+    "title": "Shanti Bahini arms surrender",
+    "event_type": "military",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1998-HIST-02",
+    "start_date": "1998-05",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "Regional Council Act enacted",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1998-STATE-01",
+    "start_date": "1998-05-24",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "CHT Regional Council Act enacted",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-1998-STATE-02",
+    "start_date": "1998-07-15",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Ministry of CHT Affairs established",
+    "event_type": "administrative",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-1998-HIST-03",
+    "start_date": "1998-12-26",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "UPDF founded",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-1998-ORG-02",
+    "start_date": "1998-12-26",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Founding of UPDF",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2001-STATE-01",
+    "start_date": "2001-07-17",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Land Dispute Settlement Commission Act",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2001-HIST-01",
+    "start_date": "2001-07-17",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Land Commission Act",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2001-STATE-02",
+    "start_date": "2001-09-01",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Operation Uttoron replaces Operation Dabanol",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2003-HIST-01",
+    "start_date": "2003",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Regulation amended by Act 38",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2010-ORG-01",
+    "start_date": "2007",
+    "end_date": "2010",
+    "date_precision": "range",
+    "title": "PCJSS (M.N. Larma) split",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-2009-STATE-01",
+    "start_date": "2009-07-29",
+    "end_date": "2009-09",
+    "date_precision": "month",
+    "title": "Brigade and 35 camps withdrawal announced",
+    "event_type": "military",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2010-STATE-01",
+    "start_date": "2010-04-13",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "High Court declares CHTRC Act unconstitutional",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2010-HIST-01",
+    "start_date": "2010-04-13",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "HC declares RC Act unconstitutional",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2010-STATE-02",
+    "start_date": "2010-12-08",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "BDR renamed Border Guard Bangladesh",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2011-HIST-01",
+    "start_date": "2011-06",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "Fifteenth Amendment Article 23A",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2015-STATE-01",
+    "start_date": "2015-01-07",
+    "end_date": "2015-03-23",
+    "date_precision": "range",
+    "title": "MoHA 11-point CHT directive",
+    "event_type": "administrative",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2015-MMR-01",
+    "start_date": "2015-08-26",
+    "end_date": "2015-08-26",
+    "date_precision": "day",
+    "title": "BGB-Arakan Army exchange of fire, Thanchi",
+    "event_type": "armed_clash",
+    "location_id": "LOC-BD-BAN",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2016-HIST-01",
+    "start_date": "2016",
+    "end_date": null,
+    "date_precision": "year",
+    "title": "Land Commission Act amended",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2016-STATE-01",
+    "start_date": "2016-10-06",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Land Commission Act amended",
+    "event_type": "legal",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2016-HIST-02",
+    "start_date": "2016-11-22",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Appellate Division: Regulation in force",
+    "event_type": "legal",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2017-ORG-01",
+    "start_date": "2017-11",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "UPDF (Democratic) split",
+    "event_type": "political",
+    "location_id": "LOC-BD-CHT",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2018-ORG-01",
+    "start_date": "2018-05-03",
+    "end_date": "2018-05-04",
+    "date_precision": "range",
+    "title": "Naniarchar killings",
+    "event_type": "political",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-2020-MMR-01",
+    "start_date": "2020-11",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "AA-military informal ceasefire",
+    "event_type": "ceasefire",
+    "location_id": "LOC-MM-RAK",
+    "verification_status": "reported"
+  }
+]

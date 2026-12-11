@@ -1,0 +1,262 @@
+[
+  {
+    "actor_id": "ACT-PCJSS",
+    "name": "Parbatya Chattagram Jana Samhati Samiti",
+    "category": "political_party",
+    "description": "Main CHT regional party; signatory of 1997 Accord; led by J.B. (Santu) Larma.",
+    "origin": "Founded under M.N. Larma 1972/73 (contested).",
+    "start_date": "1972",
+    "end_date": "",
+    "objectives": "Full Accord implementation; demilitarisation; land rights; constitutional recognition.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-001,002,011,012",
+    "aliases": [
+      "JSS",
+      "PCJSS (Santu Larma)",
+      "Jana Samhati Samiti"
+    ]
+  },
+  {
+    "actor_id": "ACT-SHANTI-BAHINI",
+    "name": "Shanti Bahini",
+    "category": "armed_organisation",
+    "description": "Armed wing of PCJSS during insurgency.",
+    "origin": "Formed 1973 per Banglapedia.",
+    "start_date": "1973",
+    "end_date": "1998-02",
+    "objectives": "Autonomy for CHT.",
+    "historical_status": "disbanded",
+    "evidence_notes": "CLM-ORG-003,009,010,011",
+    "aliases": [
+      "Peace Force"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCJSS-PRITI",
+    "name": "PCJSS Priti (Preeti) group",
+    "category": "armed_organisation",
+    "description": "Faction led by Priti Kumar Chakma that split from Larma group.",
+    "origin": "1982/83 split.",
+    "start_date": "1982",
+    "end_date": "1985-04",
+    "objectives": "Not documented here.",
+    "historical_status": "defunct",
+    "evidence_notes": "CLM-ORG-004,006",
+    "aliases": [
+      "Preeti group"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCJSS-MNL",
+    "name": "PCJSS (M.N. Larma)",
+    "category": "political_party",
+    "description": "Reformist breakaway from PCJSS.",
+    "origin": "2007 reformists / 2010 split (contested).",
+    "start_date": "2007",
+    "end_date": "",
+    "objectives": "Autonomy; Accord implementation.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-034,035,037",
+    "aliases": [
+      "JSS (MN Larma)",
+      "PCJSS-Reformist"
+    ]
+  },
+  {
+    "actor_id": "ACT-UPDF",
+    "name": "United People's Democratic Front",
+    "category": "political_party",
+    "description": "Regional party opposing the 1997 Accord; led by Prasit Bikash Khisa. Accused by state and PCJSS of armed activity and extortion, which it denies.",
+    "origin": "Formed 26 Dec 1998 by PCP, PGP, HWF members.",
+    "start_date": "1998-12-26",
+    "end_date": "",
+    "objectives": "Full autonomy for CHT.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-018 to 033",
+    "aliases": [
+      "UPDF (Prasit)",
+      "UPDF (main faction)"
+    ]
+  },
+  {
+    "actor_id": "ACT-UPDF-D",
+    "name": "UPDF (Democratic)",
+    "category": "political_party",
+    "description": "Breakaway from UPDF.",
+    "origin": "Nov 2017 under Tapan Jyoti Chakma (killed May 2018).",
+    "start_date": "2017-11",
+    "end_date": "",
+    "objectives": "Not documented in retrieved sources.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-038,039,041",
+    "aliases": [
+      "UPDF (Ganatantrik)",
+      "UPDF-Gonotantrik"
+    ]
+  },
+  {
+    "actor_id": "ACT-KNF",
+    "name": "Kuki-Chin National Front",
+    "category": "armed_organisation",
+    "description": "Armed group in Bandarban/Rangamati founded by Nathan Bawm; claims to represent six small communities; not representative of the Bawm community, whose leaders reject it.",
+    "origin": "NGO origins 2008/2012; public 2022.",
+    "start_date": "2008",
+    "end_date": "",
+    "objectives": "Kuki-Chin Territorial Council / autonomy for 7-9 upazilas.",
+    "historical_status": "active (reportedly banned)",
+    "evidence_notes": "CLM-ORG-052 to 078",
+    "aliases": [
+      "KNF",
+      "Bawm Party"
+    ]
+  },
+  {
+    "actor_id": "ACT-KNA",
+    "name": "Kuki-Chin National Army",
+    "category": "armed_organisation",
+    "description": "Armed wing of KNF.",
+    "origin": "Active since 2022.",
+    "start_date": "2022",
+    "end_date": "",
+    "objectives": "As KNF.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-055",
+    "aliases": [
+      "KNA"
+    ]
+  },
+  {
+    "actor_id": "ACT-JAFHS",
+    "name": "Jama'atul Ansar Fil Hindal Sharqiya",
+    "category": "armed_organisation",
+    "description": "Banned Islamist militant outfit; RAB alleged it trained with KNF.",
+    "origin": "Formed by ex-members of banned groups (per RAB).",
+    "start_date": "2019",
+    "end_date": "",
+    "objectives": "Not covered.",
+    "historical_status": "banned",
+    "evidence_notes": "CLM-ORG-057,058,059",
+    "aliases": []
+  },
+  {
+    "actor_id": "ACT-PEC-KNF",
+    "name": "Peace Establishment Committee (Bandarban)",
+    "category": "civil_society",
+    "description": "18-member committee convened by BHDC chairman to negotiate with KNF.",
+    "origin": "Formed May/June 2023.",
+    "start_date": "2023-05-29",
+    "end_date": "2024-04-04",
+    "objectives": "Return of KNF to normal life.",
+    "historical_status": "suspended",
+    "evidence_notes": "CLM-ORG-061,062,063",
+    "aliases": [
+      "Shanti Pratishtha Committee"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCP",
+    "name": "Pahari Chhatra Parishad",
+    "category": "civil_society",
+    "description": "Hill students' body; name used by both UPDF- and PCJSS-aligned bodies.",
+    "origin": "Pre-Accord.",
+    "start_date": "",
+    "end_date": "",
+    "objectives": "Student politics.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-084,086",
+    "aliases": [
+      "PCP",
+      "Hill Students' Council"
+    ]
+  },
+  {
+    "actor_id": "ACT-PGP",
+    "name": "Pahari Gana Parishad",
+    "category": "civil_society",
+    "description": "Hill people's council; pre-Accord.",
+    "origin": "Pre-Accord.",
+    "start_date": "",
+    "end_date": "",
+    "objectives": "",
+    "historical_status": "unknown",
+    "evidence_notes": "CLM-ORG-084",
+    "aliases": [
+      "Hill People's Council"
+    ]
+  },
+  {
+    "actor_id": "ACT-HWF",
+    "name": "Hill Women's Federation",
+    "category": "civil_society",
+    "description": "Women's organisation aligned with UPDF.",
+    "origin": "Pre-Accord.",
+    "start_date": "",
+    "end_date": "",
+    "objectives": "",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-084,085",
+    "aliases": [
+      "HWF"
+    ]
+  },
+  {
+    "actor_id": "ACT-GJF",
+    "name": "Ganatantrik Jubo Forum",
+    "category": "civil_society",
+    "description": "UPDF youth wing.",
+    "origin": "",
+    "start_date": "",
+    "end_date": "",
+    "objectives": "",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-049,085",
+    "aliases": [
+      "Democratic Youth Forum"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCNP",
+    "name": "Parbatya Chattogram Nagorik Parishad",
+    "category": "civil_society",
+    "description": "Bengali residents' platform.",
+    "origin": "",
+    "start_date": "",
+    "end_date": "",
+    "objectives": "Repeal 1900 Regulation; land rights; restore camps.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-079,082",
+    "aliases": [
+      "Nagorik Porishad"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCSOA",
+    "name": "Parbatya Chattogram Samo-Odhikar Andolon",
+    "category": "civil_society",
+    "description": "Bengali organisation.",
+    "origin": "",
+    "start_date": "2013",
+    "end_date": "",
+    "objectives": "Equal rights; merit recruitment.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-080,081",
+    "aliases": [
+      "SOA"
+    ]
+  },
+  {
+    "actor_id": "ACT-PBCP",
+    "name": "Parbattya Bangalee Chhatra Parishad",
+    "category": "civil_society",
+    "description": "Bengali student body.",
+    "origin": "",
+    "start_date": "2013",
+    "end_date": "",
+    "objectives": "",
+    "historical_status": "unknown",
+    "evidence_notes": "CLM-ORG-081",
+    "aliases": [
+      "PBCP"
+    ]
+  }
+]

@@ -1,0 +1,1838 @@
+[
+  {
+    "claim_id": "CLM-MMR-001",
+    "statement": "The Arakan Army was formed in April 2009 in Myanmar's northern borderlands, with early recruits drawn from Rakhine workers in Kachin State's jade mines and with support from the Kachin Independence Army.",
+    "subject": "AA origins",
+    "claim_type": "fact",
+    "event_date": "2009-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "An academic chapter, Crisis Group and ACLED agree on the 2009 founding and the Kachin connection.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-005",
+        "direction": "supports",
+        "excerpt": "The AA was formed as recently as April 2009.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "The Arakan Army formed in the borderlands of China in 2009 but began shifting its forces into Rakhine in early 2014.",
+        "page_reference": "p.1 fn1"
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ACLED states the AA was formed in 2009 with support from the Kachin Independence Army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-002",
+    "statement": "The AA began moving forces into Rakhine State in early 2014.",
+    "subject": "AA origins",
+    "claim_type": "fact",
+    "event_date": "2014",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single institutional source (Crisis Group) consulted for the date; consistent with the 2015 border clash.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "began shifting its forces into Rakhine in early 2014",
+        "page_reference": "p.1 fn1"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-003",
+    "statement": "In August 2015 BGB personnel and armed men identified as AA members exchanged fire in Thanchi upazila, Bandarban; one BGB member was injured, and the Army and BGB reinforced the area.",
+    "subject": "AA presence on CHT border (2015)",
+    "claim_type": "fact",
+    "event_date": "2015-08-26",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One contemporaneous Dhaka report accessed; the AA identification came from a local council chairman and later official statements. Other outlets (not opened) carry similar accounts.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-048",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Exchange of fire near a BGB camp in Thanchi upazila; one BGB trooper injured; additional army and BGB troops flown in; local council chairman said the shootout was with the Arakan Army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-004",
+    "statement": "Fighting between the AA and the Myanmar military escalated from 2018, and a de facto ceasefire with Japanese mediation took effect in November 2020; it was never formalised.",
+    "subject": "2018-2020 war and informal ceasefire",
+    "claim_type": "fact",
+    "event_date": "2020-11",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Peer-reviewed academic chapter; widely known, but only one source opened for this run.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-005",
+        "direction": "supports",
+        "excerpt": "a de facto ceasefire was declared in November 2020 with Japanese mediation",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-005",
+    "statement": "After the February 2021 coup, while the informal ceasefire held, the AA and its political wing the ULA built judicial, taxation, dispute-resolution and security functions in Rakhine, including a Justice Department established by a law of August 2021.",
+    "subject": "ULA/AA administration",
+    "claim_type": "fact",
+    "event_date": "2021-08",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Academic chapter (2023) and ANU policy brief (2026) independently describe the same institutions; the 2026 brief names the justice department as the strongest service.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-005",
+        "direction": "supports",
+        "excerpt": "The AA/ULA have filled a vacuum created by a withdrawing state",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The ULA/AA's justice department is its strongest service; a humanitarian aid coordination office was set up in 2022.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-006",
+    "statement": "Renewed AA-military fighting in 2022 was halted by an informal humanitarian truce in November 2022.",
+    "subject": "2022 fighting and truce",
+    "claim_type": "fact",
+    "event_date": "2022-11",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "RFA and Myanmar Now independently date the truce to November 2022.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The 13 November 2023 attacks ended a humanitarian ceasefire brokered a year earlier, in November 2022.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The assaults ended an informal ceasefire that had held in Rakhine State since November 2022.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-007",
+    "statement": "On 13 November 2023 the AA attacked Border Guard Police posts in Rathedaung and Minbya townships, ending the November 2022 truce and opening a western front of Operation 1027, which the Three Brotherhood Alliance (of which the AA is a member) had launched in northern Shan State on 27 October 2023.",
+    "subject": "Operation 1027 western front",
+    "claim_type": "fact",
+    "event_date": "2023-11-13",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Two independent outlets reported the attacks the same day; consistent with later ACLED and Crisis Group accounts.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Coordinated AA attacks on junta targets in Rathedaung and Minbya townships; first targets were two border guard stations in Rathedaung around 5:30am.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Attacks on border guard police outposts and convoys in Rathedaung and Minbya were part of Operation 1027, begun 27 October in northern Shan State.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-008",
+    "statement": "The AA said it took full control of Paletwa township in southern Chin State in mid-January 2024 (14 January); Paletwa lies on the Kaladan river about 20 km from the Bangladesh border, and the AA still held it at the end of 2025.",
+    "subject": "Capture of Paletwa",
+    "claim_type": "fact",
+    "event_date": "2024-01-14",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Initial claim was the AA's own (military did not comment), but subsequent RFA and ACLED reporting confirms continued AA control.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-004",
+        "direction": "supports",
+        "excerpt": "There is not a single military council camp left in the entire Palewa area.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-042",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Paletwa listed among Chin State townships under rebel control, held by the Arakan Army.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The AA controls Paletwa township in Chin State, which borders India.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-009",
+    "statement": "Between 4 and 7 February 2024, 330 Myanmar nationals (302 Border Guard Police, plus army, immigration personnel, family members and civilians) crossed into Bangladesh during AA fighting and were repatriated by sea on 15 February 2024; on 5 February two people were killed inside Bangladesh by mortar shells fired from Myanmar in the Ghumdhum area of Naikhongchhari upazila, Bandarban.",
+    "subject": "Border spillover, February 2024",
+    "claim_type": "fact",
+    "event_date": "2024-02-15",
+    "verification_status": "reported",
+    "confidence": "high",
+    "confidence_rationale": "Official BGB figures carried by multiple Dhaka outlets (derivative of one official account); one opened.",
+    "contradictory_evidence": "Outlets differ on the exact date of the Ghumdhum deaths (5 or 6 February).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 330 repatriated on 15 February 2024: 302 BGP members, 4 BGP family members, 2 army personnel, 18 immigration personnel, 4 civilians; two killed inside Bangladesh on 5 February by mortar shells in the Ghumdum border area of Bandarban.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-010",
+    "statement": "The AA stated that on 8 December 2024 it seized the last military outpost in Maungdaw township, giving it control of the full (about 271 km) Bangladesh-Myanmar border; AP could not independently confirm the claim at the time.",
+    "subject": "Fall of Maungdaw",
+    "claim_type": "official_statement",
+    "event_date": "2024-12-08",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "The statement is verified as made (AP wire). Its content is corroborated by subsequent reporting (see CLM-MMR-011).",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-002",
+        "direction": "supports",
+        "excerpt": "The situation in Maungdaw could not be independently confirmed.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-002",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] AA spokesperson said the group seized the last army outpost in Maungdaw on Sunday, giving full control of the 271 km border with Bangladesh.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-011",
+    "statement": "Since December 2024 the AA has controlled the entire Myanmar side of the Bangladesh-Myanmar border, including all areas from which Rohingya fled in 2017.",
+    "subject": "AA control of the border",
+    "claim_type": "fact",
+    "event_date": "2024-12",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Crisis Group, ACLED and the Bangladesh government (which said the border was held by non-state actors) independently agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "the Arakan Army, which now controls all the areas from which Rohingya refugees fled in 2017.",
+        "page_reference": "p.i"
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The AA has secured the full border with Bangladesh.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-009",
+        "direction": "supports",
+        "excerpt": "It is now controlled by non-state actors like the Arakan Army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-012",
+    "statement": "On 20 December 2024 the AA captured the Myanmar military's Western Regional Military Command headquarters at Ann, the second regional command to fall to resistance forces, and took two brigadier generals prisoner.",
+    "subject": "Fall of Western Command, Ann",
+    "claim_type": "fact",
+    "event_date": "2024-12-20",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "RFA (relaying the AA) and Crisis Group independently confirm; no military denial located.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-003",
+        "direction": "supports",
+        "excerpt": "At around 12 in the afternoon we managed to completely capture the whole headquarters.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Ann was the second regional command to fall to resistance forces; the first, in Shan State, fell in August 2024.",
+        "page_reference": "p.1 fn2"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-013",
+    "statement": "By late 2025 the AA controlled 14 of Rakhine's 17 townships plus Paletwa; the military retained only Sittwe, Kyaukphyu and Manaung.",
+    "subject": "AA territorial extent",
+    "claim_type": "fact",
+    "event_date": "2025-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "ACLED, AFP (citing conflict monitors) and the ANU policy brief agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "The AA controls all but three townships in Rakhine state",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-046",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Conflict monitors put AA control at 14 of Rakhine State's 17 townships.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The Myanmar Armed Forces hold only Sittwe, Kyaukpyu and Man Aung.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-014",
+    "statement": "From late 2024 the AA extended operations, with allied local resistance forces, into Magway, Bago and Ayeyarwady regions, which Crisis Group interprets as building a buffer zone and weakening the military's blockade rather than seeking to topple the regime.",
+    "subject": "AA expansion beyond Rakhine",
+    "claim_type": "fact",
+    "event_date": "2024-2025",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Crisis Group and two ACLED products independently report the expansion; the motive is Crisis Group's interpretation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "the group's primary goals are to build up a buffer zone of allied resistance forces around the periphery of Rakhine State",
+        "page_reference": "p.2"
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "ACLED already records more than 300 events",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-015",
+    "statement": "The Myanmar military launched 'Operation 4926' on 4 September 2026 to retake territory from the AA; by 1 October 2026 it had not regained significant territory, and strikes had spread to towns away from the front, including a 28 September 2026 strike in Kyauktaw township that killed at least 50 people.",
+    "subject": "2026 military counter-offensive",
+    "claim_type": "fact",
+    "event_date": "2026-09-04",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single institutional source (ACLED); casualty figures aggregated from reporting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-025",
+        "direction": "supports",
+        "excerpt": "the military has incurred battlefield losses without, to date, regaining significant territory.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Operation 4926 launched 4 September 2026; 28 September strikes in Kyauktaw township killed at least 50 and injured 57.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-016",
+    "statement": "As of the research cut-off (8 December 2026), no source retrieved in this run reports the fall of Sittwe or Kyaukphyu to the AA; fighting for both continued.",
+    "subject": "2026 front line",
+    "claim_type": "fact",
+    "event_date": "2026-12",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Based on absence of reports in sources retrieved and on ACLED (October 2026) and ANU (March 2026); Irrawaddy reporting from December 2026 could not be opened.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] As of March 2026 the military held only Sittwe, Kyaukpyu and Man Aung.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-025",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] ACLED expected further fighting in the coming months.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-017",
+    "statement": "The ANU Myanmar Research Centre estimates that between one and two and a half million people live under ULA/AA control.",
+    "subject": "Population under AA control",
+    "claim_type": "estimate",
+    "event_date": "2026-03",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Wide range from a single policy brief; no census since 2014 and heavy displacement.",
+    "contradictory_evidence": "Crisis Group judges Rakhine's population plausibly less than half of the 3.2 million of 2014.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Population under ULA/AA control estimated at one to two and a half million.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-018",
+    "statement": "The ULA/AA civil administration, called the Arakkha (Arakan) People's Revolutionary Government, uses the 17 Rakhine townships plus Paletwa as units; it has extended taxation from businesses to households and faces shortages of skilled staff, low pay and inherited corruption.",
+    "subject": "ULA/AA administration",
+    "claim_type": "fact",
+    "event_date": "2026-03",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One academic policy brief; consistent with DMG and RFA reporting seen in search results but not opened.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Taxes began with businesses and have expanded to households; staffing shortages, weak pay and inherited corruption flagged as problems.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-019",
+    "statement": "The AA said in August 2025 that it would not allow the military's planned election to take place in areas it controlled.",
+    "subject": "AA and the 2025-26 election",
+    "claim_type": "official_statement",
+    "event_date": "2025-08-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Statement by the AA spokesperson reported by AFP; verified as said.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-046",
+        "direction": "supports",
+        "excerpt": "It is certain that the Rakhine people are not interested in the elections.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-020",
+    "statement": "Myanmar's military-run election was held in three phases on 28 December 2025, 11 January 2026 and 25 January 2026, and was condemned by the UN, HRW and the US State Department as neither free nor fair.",
+    "subject": "Myanmar election",
+    "claim_type": "fact",
+    "event_date": "2025-12-28",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One commentary source opened; dates consistent with an Irrawaddy item seen in search results.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-047",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Elections held in three phases: 28 December 2025, 11 January 2026 and 25 January 2026; condemned as neither free nor fair.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-021",
+    "statement": "In August 2025 the AA announced a plan to upgrade Paletwa to a district under its administration; Khumi and other Chin organisations rejected the move as lacking local consent.",
+    "subject": "Paletwa administration dispute",
+    "claim_type": "fact",
+    "event_date": "2025-08-11",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet (Mizzima content via BNI); the AA did not respond to the outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-043",
+        "direction": "supports",
+        "excerpt": "Just as Rakhine State should be governed by Rakhine people, Chin State should be governed by Chin people",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-022",
+    "statement": "Chin resistance is split between the Chinland Council, led by the Chin National Front/Chin National Army, and the Chin Brotherhood alliance; the two clashed in 2024 (including over Matupi), and the AA is allied with and supports the Chin Brotherhood.",
+    "subject": "Chin factional split",
+    "claim_type": "fact",
+    "event_date": "2023-12 to 2025",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "DVB, ACLED, ANU and EastMojo independently describe the split and AA alignment with the Chin Brotherhood.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-041",
+        "direction": "supports",
+        "excerpt": "So far, efforts to unite the two factions of the Chin resistance have been unsuccessful.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The AA has a tactical alliance with the Chin Brotherhood; the Chinland Council rejects AA rule.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The AA is allied with the Chin Brotherhood and opposes the Chinland Council, which is led by the Chin National Army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-023",
+    "statement": "The Chinland Council accused the AA of forcibly recruiting Paletwa residents, and civil society groups accuse it of restricting religious and educational freedoms; the AA denied forced recruitment.",
+    "subject": "AA conduct in Paletwa",
+    "claim_type": "allegation",
+    "event_date": "2024",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Allegations from a rival political actor and civil society; no independent investigation located.",
+    "contradictory_evidence": "AA denial reported in search results (not opened).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-041",
+        "direction": "supports",
+        "excerpt": "The Chinland Council accused the AA of ignoring the harmony among ethnic groups by forcibly recruiting Paletwa residents.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Civil society groups accuse the AA of forced recruitment and restrictions on religious and educational freedoms.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-024",
+    "statement": "By December 2024 Chin and allied armed groups claimed to control 80-85% of Chin State's land area, with Paletwa the township held by the AA.",
+    "subject": "Chin State control",
+    "claim_type": "estimate",
+    "event_date": "2024-12-23",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Armed groups' own estimate relayed by RFA.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-042",
+        "direction": "supports",
+        "excerpt": "It can be said that 80-85% of Chin state has been completely liberated.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-025",
+    "statement": "The ANU brief judges that ULA/AA relations with some local Chin groups in Paletwa improved from 2025, but relations with the CNF and Chinland Council did not.",
+    "subject": "AA-Chin relations",
+    "claim_type": "interpretation",
+    "event_date": "2026-03",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Analytic judgment from one academic policy brief.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Some improvement with local Chin groups in Paletwa since 2025; relations with the CNF and Chinland Council have not improved.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-026",
+    "statement": "In June 2024 a Lawngtlai (Mizoram) civil society body, the Central Young Lai Association, announced restrictions on goods, especially fuel, moving from Mizoram to Rakhine via Paletwa, saying it aimed to weaken the AA.",
+    "subject": "Mizoram-Paletwa supply route",
+    "claim_type": "fact",
+    "event_date": "2024-06-24",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One regional outlet; statements of the organisation itself.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-044",
+        "direction": "supports",
+        "excerpt": "This is being allowed on humanitarian grounds.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-027",
+    "statement": "On 22 December 2024, after an informal consultation in Bangkok, Foreign Affairs Adviser Touhid Hossain said the border was controlled by non-state actors such as the AA and that Bangladesh, as a state, could not engage with them.",
+    "subject": "Dhaka's December 2024 position",
+    "claim_type": "official_statement",
+    "event_date": "2024-12-22",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "State news agency and an independent daily report the same words; verified as said.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-009",
+        "direction": "supports",
+        "excerpt": "As a state, we cannot engage with them.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Adviser said talks with the Arakan Army are not possible because it is a non-state actor.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-028",
+    "statement": "The Foreign Affairs Adviser cited an added influx of about 60,000 people from Myanmar in the preceding couple of months (late 2024).",
+    "subject": "Arrivals, late 2024",
+    "claim_type": "official_statement",
+    "event_date": "2024-12-22",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Official figure reported by one outlet; not independently counted.",
+    "contradictory_evidence": "UNHCR biometric counts for that period were not located.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Article states an added influx of 60,000 people from Myanmar in the last couple of months.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-029",
+    "statement": "The interim government appointed Khalilur Rahman as High Representative on the Rohingya issue in November 2024, and he held talks with AA political-wing counterparts in February 2025, with little follow-up by mid-2025.",
+    "subject": "Dhaka-AA contacts 2025",
+    "claim_type": "fact",
+    "event_date": "2025-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Crisis Group, relying on sources with knowledge of the meetings; not officially confirmed at the time.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "In February, he held talks with counterparts from the Arakan Army's political wing.",
+        "page_reference": "p.11"
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "there has been little follow-up to the initial meeting between Khalilur Rahman and the Arakan Army in February.",
+        "page_reference": "p.18"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-030",
+    "statement": "In April-May 2025 the interim government first signalled agreement in principle to a UN-supervised humanitarian aid route into Rakhine (Foreign Affairs Adviser, 27 April) and then, after criticism, the National Security Adviser said no 'corridor' had been agreed and described the idea as a 'humanitarian channel'.",
+    "subject": "Humanitarian corridor debate",
+    "claim_type": "fact",
+    "event_date": "2025-04-27 to 2025-05-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Prothom Alo and an independent column agree on the sequence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-011",
+        "direction": "supports",
+        "excerpt": "Corridor has a specific meaning. He used the term 'humanitarian channel', which signifies something entirely different.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-012",
+        "direction": "supports",
+        "excerpt": "This is not a 'corridor'—it is a humanitarian channel.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-031",
+    "statement": "The Bangladesh Army stated that it would not compromise on the corridor, national security and sovereignty, and the BNP and Jamaat-e-Islami opposed a corridor decided by an unelected government.",
+    "subject": "Opposition to the corridor",
+    "claim_type": "official_statement",
+    "event_date": "2025-05",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Reported by an independent column and noted by Crisis Group.",
+    "contradictory_evidence": "Crisis Group judges the criticism was linked less to the corridor than to the dispute over election timing (CLM-MMR-032).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-012",
+        "direction": "supports",
+        "excerpt": "The Army will not compromise on issues related to the corridor, national security, and national sovereignty.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Political parties in Bangladesh and the country's army chief have also begun to speak out against the corridor",
+        "page_reference": "p.21"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-032",
+    "statement": "Crisis Group assesses that a formal corridor needed the military regime's approval and was very unlikely, that criticism of it was tied to tensions over the election date, and that informal cross-border aid negotiated with the AA was the only feasible option.",
+    "subject": "Corridor feasibility",
+    "claim_type": "interpretation",
+    "event_date": "2025-06-18",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Analytic judgment of one institutional source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "it should keep pursuing talks with the Arakan Army about informal cross-border assistance – now the only feasible option.",
+        "page_reference": "p.22"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-033",
+    "statement": "Crisis Group reports that Bangladeshi security agencies have long kept ties with both Rohingya armed groups and the AA, that sources say DGFI 'orchestrated' the November 2024 truce among Rohingya armed groups, and that the agencies tolerated or supported recruitment; DGFI officials denied backing forced recruitment.",
+    "subject": "Bangladesh security agencies and Rohingya armed groups",
+    "claim_type": "allegation",
+    "event_date": "2022-2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Detailed but rests on anonymous interviews in one institutional report; the denial is recorded by the same report.",
+    "contradictory_evidence": "DGFI officials denied backing forced recruitment or that it took place (ICG p.12). Bangladesh authorities publicly denied militant activity in the camps (reported in Dhaka media; not opened). BGB denied ties to ARSA and RSO (CLM-MMR-034).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Bangladeshi security agencies, which have long maintained relations with both Rohingya armed groups and the Arakan Army, have backed the “unity” campaign.",
+        "page_reference": "p.i"
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "contradicts",
+        "excerpt": "officials from the Directorate General of Forces Intelligence (DGFI), the military intelligence agency, denied backing forced recruitment or even that it had taken place.",
+        "page_reference": "p.12"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-034",
+    "statement": "In September 2025 the ULA accused the BGB of backing ARSA and RSO; the BGB called the accusations misleading and said it had cracked down on both groups.",
+    "subject": "ULA-BGB accusations",
+    "claim_type": "allegation",
+    "event_date": "2025-09-29",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Competing statements by two parties to a dispute; no independent evidence either way located.",
+    "contradictory_evidence": "BGB denial (SRC-MMR-028).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ULA accused BGB of backing ARSA and RSO.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-028",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] BGB called the accusations misleading, denied ties and cited arrests including of ARSA's leader.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-035",
+    "statement": "On 5 November 2025 shots were exchanged at the border in Ukhiya upazila (Cox's Bazar): the BGB says three armed AA members crossed the zero line and fired at a BGB post and it answered with warning shots; ACLED describes BGB firing small arms at an AA post; the AA denied crossing or firing.",
+    "subject": "November 2025 border firing",
+    "claim_type": "fact",
+    "event_date": "2025-11-05",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "An exchange of fire is reported by BGB and ACLED; who initiated it is disputed. The AA denial is known only from a search summary of DMG.",
+    "contradictory_evidence": "AA denial (DMG, not opened).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-027",
+        "direction": "supports",
+        "excerpt": "three armed AA members, armed with automatic weapons, deliberately crossed the zero line and fired three shots.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] In November, Bangladesh Border Guards fired small arms at an AA post.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-036",
+    "statement": "Since the AA took Maungdaw, it has repeatedly detained Bangladeshi fishermen in the Naf river and the Bay of Bengal, with BGB negotiating returns (for example 24 men returned on 19 August 2026); trawler owners and BGB counted 328 fishermen taken over 11 months to November 2025.",
+    "subject": "Fishermen detentions",
+    "claim_type": "fact",
+    "event_date": "2024-12 to 2026-08",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Pattern corroborated by several Dhaka outlets; the cumulative tally is unofficial and internally inconsistent.",
+    "contradictory_evidence": "The bdnews24 sub-figures (189 returned, 164 held) do not sum to 328.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-021",
+        "direction": "supports",
+        "excerpt": "Efforts are continuing to bring back the remaining detained fishermen safely",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-022",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Trawler owners and BGB reported 328 fishermen abducted over 11 months.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-037",
+    "statement": "Trade through Teknaf land port was halted from 12 April 2025, which port officials and traders attributed to AA demands for 'tax' on cross-border goods.",
+    "subject": "Teknaf trade halt",
+    "claim_type": "fact",
+    "event_date": "2025-04-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet opened; the cause is attributed by traders and officials, and another outlet attributed restrictions to the junta.",
+    "contradictory_evidence": "A Dhaka Tribune report (not opened) attributed the restriction to the Myanmar government.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-045",
+        "direction": "supports",
+        "excerpt": "Why should we pay taxes to a rebel group?",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-038",
+    "statement": "On 8 November 2026 State Minister for Foreign Affairs Shama Obaed Islam said the BNP-led government had formed a committee on a national Rohingya strategy and was 'establishing contact and holding discussions with the Arakan Army'.",
+    "subject": "Dhaka-AA talks 2026",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-08",
+    "verification_status": "reported",
+    "confidence": "high",
+    "confidence_rationale": "Two outlets carry the same quotation, both derived from New Age; verified as said with high likelihood, content (the nature of talks) unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-031",
+        "direction": "supports",
+        "excerpt": "we are talking to the Myanmar government as well as establishing contact and holding discussions with the Arakan Army.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-032",
+        "direction": "supports",
+        "excerpt": "The government has formed a committee to formulate a national strategy on the Rohingya issue.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-039",
+    "statement": "The ANU brief (March 2026) judged that relations between Bangladesh and the ULA/AA had deteriorated sharply and become hostile, with Dhaka demanding an inclusive administration and a repatriation plan.",
+    "subject": "Bangladesh-AA relations",
+    "claim_type": "interpretation",
+    "event_date": "2026-03-16",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Analytic judgment by one academic source.",
+    "contradictory_evidence": "Dhaka's November 2026 statement indicates renewed contact (CLM-MMR-038).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Relations with Bangladesh have deteriorated sharply and are now hostile.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-040",
+    "statement": "In a December 2021 interview the AA commander-in-chief Twan Mrat Naing said the AA recognised the human and citizen rights of the Rohingya and needed very good ties with Bangladesh.",
+    "subject": "AA stated position on Rohingya",
+    "claim_type": "official_statement",
+    "event_date": "2021-12-19",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Interview published by Prothom Alo; verified as said, but conduct since 2024 is disputed (see CLM-MMR-049 to 053).",
+    "contradictory_evidence": "Critics argue the AA leadership's language denies Rohingya identity (Prothom Alo op-ed, not opened).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-049",
+        "direction": "supports",
+        "excerpt": "We recognise the human rights and citizen rights of the Rohingyas.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-049",
+        "direction": "supports",
+        "excerpt": "It is very true that we have to maintain very good ties with Bangladesh.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-041",
+    "statement": "The Rohingya exodus that began on 25 August 2017 brought more than 740,000 people (UNHCR: over 742,000 by July 2019; Crisis Group: close to 750,000) into Bangladesh, after ARSA attacks and the Myanmar military's crackdown.",
+    "subject": "2017 exodus",
+    "claim_type": "fact",
+    "event_date": "2017-08-25",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "UNHCR and Crisis Group figures agree within a few per cent; UNHCR page not opened directly.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "the military responded with a brutal crackdown, forcing close to 750,000 Rohingya to flee to Bangladesh.",
+        "page_reference": "p.3"
+      },
+      {
+        "source_id": "SRC-MMR-051",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Over 742,000 refugees fled to Bangladesh since 25 August 2017 (as of 31 July 2019).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-042",
+    "statement": "UNHCR recorded 1,206,528 registered Rohingya refugees in Bangladesh as of 30 September 2026, 97% in 33 camps in Ukhiya and Teknaf and 3% on Bhasan Char, where a September 2026 exercise found 26,775 people present.",
+    "subject": "Refugee population 2026",
+    "claim_type": "fact",
+    "event_date": "2026-09-30",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary UNHCR operational document.",
+    "contradictory_evidence": "Other outlets cite 1.3 million (unregistered arrivals included); Daily Star/ANN commentary cites 1,182,755 as of January 2026.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-020",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Population as of 30 September: 1,206,528 registered refugees, 97% in 33 camps in Ukhiya and Teknaf, 3% on Bhasan Char; 26,775 refugees present on Bhasan Char.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-043",
+    "statement": "UNHCR said in July 2025 that about 150,000 Rohingya had arrived in roughly 18 months, the largest movement into Bangladesh since 2017, of whom nearly 121,000 had been biometrically identified by the end of June 2025.",
+    "subject": "New arrivals 2024-25",
+    "claim_type": "official_statement",
+    "event_date": "2025-07-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "UNHCR briefing (primary) and UN News report.",
+    "contradictory_evidence": "Crisis Group cites UN officials estimating up to 200,000 since early 2024 (CLM-MMR-045).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-019",
+        "direction": "supports",
+        "excerpt": "Among the new arrivals, nearly 121,000 had been biometrically identified by the end of June",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-018",
+        "direction": "supports",
+        "excerpt": "This is the largest movement of Rohingya refugees into Bangladesh since 2017,",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-044",
+    "statement": "As of September 2026 UNHCR had biometrically enrolled 155,560 new arrivals (40,903 families) since January 2025; on 15 September 2026 Bangladesh's Refugee Relief and Repatriation Commissioner asked for enrolment to be suspended over eligibility concerns.",
+    "subject": "New arrivals enrolment 2026",
+    "claim_type": "fact",
+    "event_date": "2026-09-30",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary UNHCR document.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-020",
+        "direction": "supports",
+        "excerpt": "bringing the total to 155,560 people (40,903 families) since January 2025.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-045",
+    "statement": "Crisis Group reported UN officials' estimate that arrivals since the start of 2024 could be as high as 200,000, and that about 400,000 Rohingya remain in Rakhine, mostly in AA-controlled areas.",
+    "subject": "Arrivals estimate; Rohingya remaining in Rakhine",
+    "claim_type": "estimate",
+    "event_date": "2025-06",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Estimates relayed by one institutional source; no census access.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Some 400,000 Rohingya are still thought to reside in Rakhine State, most of them in Arakan Army-controlled areas.",
+        "page_reference": "p.5"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-046",
+    "statement": "Funding for the response has fallen: UNHCR's Bangladesh operation was 46% funded at 30 September 2026, and a September 2026 survey found global acute malnutrition among camp children at 14.6% (8.6% in 2024).",
+    "subject": "Aid and nutrition",
+    "claim_type": "fact",
+    "event_date": "2026-09-30",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary UNHCR document citing a named nutrition survey.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-020",
+        "direction": "supports",
+        "excerpt": "[paraphrase] As of 30 September the UNHCR Bangladesh operation was 46% funded; global acute malnutrition reached 14.6%, up from 13.9% in 2025 and 8.6% in 2024.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-047",
+    "statement": "In April-May 2024 thousands of Rohingya homes were destroyed in Buthidaung township and satellite imagery shows more than 30 villages almost totally razed; Rohingya residents blame the AA, which denies responsibility.",
+    "subject": "Buthidaung destruction 2024",
+    "claim_type": "allegation",
+    "event_date": "2024-04 to 2024-05",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Destruction is established by satellite analysis cited by Crisis Group and reported by Fortify Rights; responsibility is attributed by residents and denied by the AA.",
+    "contradictory_evidence": "AA denial recorded by Crisis Group.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "satellite images show that more than 30 villages in the area were almost totally razed.",
+        "page_reference": "p.5"
+      },
+      {
+        "source_id": "SRC-MMR-016",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Fortify Rights reports widespread arson in Buthidaung in May 2024.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-048",
+    "statement": "On 5 August 2024 a drone and mortar attack on Rohingya gathered on the Myanmar bank of the Naf river in Maungdaw township killed many civilians (Fortify Rights: more than 100 over 5-6 August); Fortify Rights attributes it to the AA, Amnesty does not assign definitive responsibility, and the AA and ULA denied responsibility.",
+    "subject": "Naf riverbank attack, August 2024",
+    "claim_type": "allegation",
+    "event_date": "2024-08-05",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Mass-casualty event established by multiple rights groups and media; attribution disputed.",
+    "contradictory_evidence": "AA said the deaths occurred outside its territory; the ULA's preliminary report denied responsibility; the AA suggested the military or aligned groups were responsible (Amnesty).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-016",
+        "direction": "supports",
+        "excerpt": "There is no excuse for indiscriminate and disproportionate attacks on civilians.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-017",
+        "direction": "contextualises",
+        "excerpt": "The Arakan Army must allow an independent, impartial and effective investigation",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-049",
+    "statement": "Human Rights Watch and Fortify Rights report that on 2 May 2024 AA fighters killed scores of fleeing Rohingya villagers in a village of Buthidaung township (HRW: more than 170 killed or missing, about 90 of them children) and later held survivors in a camp with restricted movement; the AA denies war crimes and says it targeted only military personnel and Rohingya armed groups.",
+    "subject": "Buthidaung killings, 2 May 2024",
+    "claim_type": "allegation",
+    "event_date": "2024-05-02",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two independent rights organisations with separate interviews agree on the core account; no on-site access and the AA disputes it.",
+    "contradictory_evidence": "AA denial in a letter to HRW; AA says it would facilitate credible inquiries.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-014",
+        "direction": "supports",
+        "excerpt": "Today, the massacre's survivors are effectively detained by the Arakan Army",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-015",
+        "direction": "supports",
+        "excerpt": "[paraphrase] AA forces stopped a group of fleeing villagers, ordered them to sit and opened fire; 15 interviews conducted March-November 2025.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-014",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] In a letter to HRW, the AA said its fighters only targeted military personnel or members of Rohingya armed groups.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-050",
+    "statement": "HRW (July 2025) reports that Rohingya under AA control in Buthidaung faced movement permits, curfews, confiscation of land and property, arbitrary detention, forced labour and forced recruitment of boys.",
+    "subject": "Conditions under AA rule",
+    "claim_type": "allegation",
+    "event_date": "2024-2025",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "HRW's 12 interviews are consistent with Crisis Group's interviews on arbitrary arrests; no on-site verification.",
+    "contradictory_evidence": "AA has pledged inclusive governance; its response to this release was not carried.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-013",
+        "direction": "supports",
+        "excerpt": "Life under the Arakan Army's control was incredibly restrictive,",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "“They are abducting, killing many people, accusing them of being members of ARSA”, a refugee told Crisis Group.",
+        "page_reference": "p.6"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-051",
+    "statement": "Crisis Group notes that the AA has also incorporated Rohingya into lower levels of its administration, allowed some displaced people to return to Maungdaw and Buthidaung, and that communal relations appear better in central Rakhine where Rohingya armed groups are absent.",
+    "subject": "Mixed AA record",
+    "claim_type": "fact",
+    "event_date": "2025-03",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Based on interviews in one institutional report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "the group has incorporated Rohingya into the lower rungs of its administration and permitted some of those displaced by fighting to return to their homes",
+        "page_reference": "p.6"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-052",
+    "statement": "Crisis Group reports that AA leaders regularly used inflammatory language about the conflict, that many Rohingya reciprocated with derogatory terms, and that hate speech became common on both sides from 2024.",
+    "subject": "Rhetoric and communal relations",
+    "claim_type": "interpretation",
+    "event_date": "2024",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One institutional source; consistent with rights-group reporting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Hate speech on social media quickly became commonplace on both sides of the ethnic divide.",
+        "page_reference": "p.5"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-053",
+    "statement": "The Rohingya Solidarity Organisation (RSO) was formed in 1982 and was widely considered defunct as an armed group by the late 1990s; ARSA, created after the 2012 communal violence, launched its first attacks in October 2016 and further attacks in August 2017.",
+    "subject": "RSO and ARSA origins",
+    "claim_type": "fact",
+    "event_date": "1982-2017",
+    "verification_status": "reported",
+    "confidence": "high",
+    "confidence_rationale": "Crisis Group, drawing on its own earlier reporting; widely documented.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "the Rohingya Solidarity Organisation (RSO), which formed in 1982 but by the late 1990s was widely considered defunct as an armed group.",
+        "page_reference": "p.3"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-054",
+    "statement": "From late 2022 Bangladeshi authorities acted against ARSA in the camps while a revived RSO, allegedly backed by security forces, fought ARSA for control of the camps through 2023-2024.",
+    "subject": "Camp turf war",
+    "claim_type": "allegation",
+    "event_date": "2022-2024",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "The turf war is well reported; the alleged security-force backing rests on refugees, the AA and analysts cited by Crisis Group.",
+    "contradictory_evidence": "DGFI denials (CLM-MMR-033).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "The dormant RSO also re-emerged – with the alleged backing of the security forces",
+        "page_reference": "p.3"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-055",
+    "statement": "In 2024 the Myanmar military forcibly recruited Rohingya men under its conscription law and cut deals with Rohingya armed groups; the RSO coordinated with the military around Maungdaw and, with the Arakan Rohingya Army, ran a largely forced recruitment drive in the camps (about 2,000 recruited, per Crisis Group).",
+    "subject": "Rohingya mobilisation for the military, 2024",
+    "claim_type": "fact",
+    "event_date": "2024",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Crisis Group, Amnesty and Fortify Rights independently report military conscription and RSO-military coordination; the recruitment figure is an estimate.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "The military forcibly recruited Rohingya men into militia units, worked with community leaders to attract volunteers and cut deals with Rohingya armed groups",
+        "page_reference": "p.i"
+      },
+      {
+        "source_id": "SRC-MMR-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The military is forcibly conscripting Rohingya men under a nationwide military service law.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-016",
+        "direction": "supports",
+        "excerpt": "The RSO and the military have mutual contact and movement in broad daylight.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-056",
+    "statement": "On 8 November 2024 the four largest Rohingya armed groups (RSO, ARSA, Arakan Rohingya Army, Rohingya Islamic Mahaz) reached an informal camp truce ('mission harmony') and loose commitment to fight the AA; average monthly camp violence fell from 34 incidents and seven killings (January 2023-October 2024) to 15 and two.",
+    "subject": "Mission harmony truce",
+    "claim_type": "fact",
+    "event_date": "2024-11-08",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One institutional source citing a monitoring organisation and protection-sector data.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "On 8 November, they reached an informal agreement, dubbed “mission harmony”, that amounts to a truce in the camps",
+        "page_reference": "p.7"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-057",
+    "statement": "A camp 'unity' rally on 25 December 2024 drew tens of thousands and used religious language framing the fight in Rakhine as 'jihad'; humanitarian officials estimated recruitment into Rohingya armed groups in the following months at up to 3,000-4,000.",
+    "subject": "Unity rally and recruitment",
+    "claim_type": "estimate",
+    "event_date": "2024-12-25 to 2025-03",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Crowd and recruitment figures are estimates relayed by one institutional source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Some humanitarian agency officials monitoring recruitment say the number may be as high as 3,000 to 4,000.",
+        "page_reference": "p.8"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-058",
+    "statement": "ACLED recorded more than 70 clashes between the AA and Rohingya armed groups from November 2023 to September 2025, against three in the preceding two years.",
+    "subject": "AA-Rohingya armed group clashes",
+    "claim_type": "fact",
+    "event_date": "2023-11 to 2025-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "ACLED dataset count; subject to access limits.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "ACLED records more than 70 clashes between the AA and Rohingya armed groups",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-059",
+    "statement": "Bangladesh's RAB arrested ARSA leader Ataullah Abu Ammar Jununi in Narayanganj district in March 2025 and charged him with illegal entry, sabotage and terrorist activities; Crisis Group reports ARSA then stepped up attacks on AA positions.",
+    "subject": "Arrest of ARSA leader",
+    "claim_type": "fact",
+    "event_date": "2025-03-18",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "bdnews24 and Crisis Group (citing the New York Times) independently report the arrest.",
+    "contradictory_evidence": "Outlets differ by a day on the arrest date (17 or 18 March).",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-030",
+        "direction": "supports",
+        "excerpt": "RAB has filed two cases with Siddhirganj Police Station on charges of illegal entry, sabotage, and terrorist activities.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "This campaign began after Bangladesh arrested the group’s leader, Attaullah Abu Ammar Jununi, on the southern outskirts of Dhaka on 18 March.",
+        "page_reference": "p.10"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-060",
+    "statement": "ACLED assessed in December 2025 that the Myanmar military was successfully supporting an insurgency in the Bangladesh refugee camps to pressure AA rule and inflame Rakhine-Rohingya tensions; Crisis Group reported a May 2025 regime emissary promising weapons to Rohingya armed group leaders.",
+    "subject": "Junta support for Rohingya armed groups",
+    "claim_type": "allegation",
+    "event_date": "2025",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Analytic judgments by two institutions resting on undisclosed or anonymous sourcing.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The junta is successfully supporting an insurgency in the Bangladesh refugee camps to pressure the AA.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "During these talks, the man promised that Naypyitaw would provide weapons if the armed groups could build up their forces sufficiently.",
+        "page_reference": "p.10"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-061",
+    "statement": "Fighting between the AA and ARSA/RSO in 2025 sent stray fire into Teknaf and Ukhiya; the AA chief accused Bangladeshi officials of aiding ARSA and RSO, which the BGB called misleading.",
+    "subject": "Spillover and accusations, 2025",
+    "claim_type": "fact",
+    "event_date": "2025-10 to 2025-11",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One Dhaka outlet with local testimony; accusations recorded as attributed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-029",
+        "direction": "supports",
+        "excerpt": "Clashes occur in Myanmar at different times, but not inside Bangladesh.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-062",
+    "statement": "In November 2022 over 270 Kuki-Chin (mainly Bawm) people from the CHT crossed into Lawngtlai district, Mizoram, fleeing Bangladesh security operations against the KNF's armed wing; the Mizoram cabinet decided to provide temporary shelter and food.",
+    "subject": "Bawm flight to Mizoram 2022",
+    "claim_type": "fact",
+    "event_date": "2022-11-20 to 2022-11-22",
+    "verification_status": "reported",
+    "confidence": "high",
+    "confidence_rationale": "Official Mizoram figures and cabinet decision reported by a regional outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-037",
+        "direction": "supports",
+        "excerpt": "The Mizoram cabinet on Tuesday decided to extend humanitarian aid to the Kuki-Chin people",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-063",
+    "statement": "A KNF leader alleged in November 2022 that the Bangladesh army cooperated with the Arakan Army against the KNF's armed wing.",
+    "subject": "KNF allegation of Army-AA cooperation",
+    "claim_type": "allegation",
+    "event_date": "2022-11",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Single partisan claim relayed without corroboration.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] A KNF leader alleged the army cooperated with the Arakan Army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-064",
+    "statement": "By July 2024 nearly 2,000 Zo (mostly Bawm) people from the CHT were sheltering in Mizoram; Chief Minister Lalduhoma told the Prime Minister the state could not push them back, while a Mizo organisation alleged BSF pushbacks of new arrivals.",
+    "subject": "Bawm refugees in Mizoram 2024",
+    "claim_type": "fact",
+    "event_date": "2024-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Official estimate and chief minister's statement via one regional outlet; pushback figures are an NGO claim.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-038",
+        "direction": "supports",
+        "excerpt": "could not push back or deport Zo ethnic people from Bangladesh's Chittagong Hill Tracts",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-065",
+    "statement": "Mizoram's Home Department recorded about 29,575 Myanmar refugees in the state, alongside more than 2,000 people from Bangladesh (2025 figures; publication date uncertain).",
+    "subject": "Refugees in Mizoram",
+    "claim_type": "fact",
+    "event_date": "2025-08-20",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Official figures relayed by a regional outlet; date ambiguity.",
+    "contradictory_evidence": "Other official statements cited 33,505 Myanmar-origin displaced persons in March 2025.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-039",
+        "direction": "supports",
+        "excerpt": "a total of 29,575 Myanmar refugees are living in different parts of Mizoram.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-066",
+    "statement": "By mid-2025 nearly 300 Bawm families had returned from Mizoram to Bandarban, according to the Bawm Social Council (the Army cited 122 families returning to Ruma upazila), facing severe food shortages.",
+    "subject": "Bawm returns 2025",
+    "claim_type": "fact",
+    "event_date": "2025-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet; community and army figures differ in scope.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-040",
+        "direction": "supports",
+        "excerpt": "The main crisis now is food,",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-067",
+    "statement": "At an Army Headquarters briefing on 31 July 2025, Brig Gen Md Nazim-ud-Daula said a connection between the KNF and the Arakan Army was 'not surprising' given ethnic and ideological similarities.",
+    "subject": "Army statement on KNF-AA link",
+    "claim_type": "official_statement",
+    "event_date": "2025-07-31",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said (published report of the briefing). The content is a separate claim (CLM-MMR-069).",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-034",
+        "direction": "supports",
+        "excerpt": "It is not surprising that there is a connection between KNF and Arakan Army, given their ethnic and ideological similarities.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-068",
+    "statement": "The AA spokesperson rejected the Bangladesh Army's suggestion of KNF-AA links as unfounded and accused the Bangladesh Army of supporting Muslim armed groups.",
+    "subject": "AA denial of KNF link",
+    "claim_type": "official_statement",
+    "event_date": "2025-08",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Headline seen directly; body content known only from a search summary.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-035",
+        "direction": "supports",
+        "excerpt": "[paraphrase] AA refutes Bangladesh army's allegation of KNF-AA links (headline); spokesperson called charges that the AA supplies arms to the KNF unfounded.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-069",
+    "statement": "That the Arakan Army supplies weapons to, trains, or coordinates operations with the KNF or other CHT armed groups.",
+    "subject": "Alleged AA-CHT armed group link",
+    "claim_type": "allegation",
+    "event_date": "2022-2026",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Rests on official remarks without evidence, anonymous intelligence sources and partisan claims; denied by the AA; no independent documentation in the institutional sources reviewed (Crisis Group, ACLED, ANU, HRW, Fortify Rights).",
+    "contradictory_evidence": "AA denial (CLM-MMR-068); Prothom Alo notes no independently verifiable information has been made public.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-034",
+        "direction": "supports",
+        "excerpt": "It is not surprising that there is a connection between KNF and Arakan Army, given their ethnic and ideological similarities.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Unnamed intelligence sources allege KNF and UPDF members trained together at a camp in Rakhine under the AA.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-033",
+        "direction": "contradicts",
+        "excerpt": "no specific and independently verifiable information has yet been made public",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-035",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] AA spokesperson called the arms-supply charge unfounded.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-070",
+    "statement": "In December 2026 Home Minister Salahuddin Ahmed said the KNF receives support, training and weapons across the border from 'two countries' and several organisations, without naming them.",
+    "subject": "Home Minister on KNF foreign support",
+    "claim_type": "official_statement",
+    "event_date": "2026-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Statement relayed by Prothom Alo; verified as said with reasonable confidence; content unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-033",
+        "direction": "supports",
+        "excerpt": "the home minister did not name the two countries or the organisations concerned",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-071",
+    "statement": "A Daily Sun report (6 December 2026), citing unnamed intelligence sources, alleged that KNF and UPDF members trained together at a camp in Rakhine under the AA.",
+    "subject": "Alleged KNF-UPDF training in Rakhine",
+    "claim_type": "allegation",
+    "event_date": "2026-12-06",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Anonymous sourcing; the outlet reportedly could not reach any of the groups; source not opened directly.",
+    "contradictory_evidence": "UPDF, KNF and AA comment not obtained; AA has denied KNF links previously.",
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KNF and UPDF trained together at a camp in Rakhine under the AA, according to unnamed intelligence sources.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-072",
+    "statement": "Within the independent institutional sources reviewed for this report, the documented AA links that bear on the CHT are: its alliance with the Chin Brotherhood in Chin State, the AA's 2015 presence on the Bandarban border, and its de facto control of the border; none documents an operational AA-KNF or AA-UPDF relationship.",
+    "subject": "Assessment of documented links",
+    "claim_type": "interpretation",
+    "event_date": "2026-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "A06 assessment from the absence of documentation in Crisis Group, ACLED, ANU, HRW and Fortify Rights; absence of evidence is not evidence of absence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] ACLED describes the AA's tactical alliance with the Chin Brotherhood; no KNF or CHT armed group link is described.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-033",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Only AA connection noted is the Chin Brotherhood's alliance with the AA; no direct KNF-AA link reported.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-073",
+    "statement": "Rohingya armed groups and criminal networks in the camps are involved to varying degrees in the illicit economy, especially the methamphetamine ('yaba') trade with Myanmar.",
+    "subject": "Illicit economy",
+    "claim_type": "fact",
+    "event_date": "2023-2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One institutional source drawing on its earlier reporting; structural description only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "all these groups, in addition to ARSA and the RSO, are involved to some degree in the illicit economy, particularly the thriving trade with Myanmar in methamphetamine tablets known as yaba.",
+        "page_reference": "p.3"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-074",
+    "statement": "Rohingya leaving AA-held Buthidaung reported paying smugglers 800,000 to 1.25 million kyat per person, and UNHCR counted at least 9,195 Rohingya departing by boat in 2024, 91% from Myanmar.",
+    "subject": "Smuggling of people",
+    "claim_type": "fact",
+    "event_date": "2024-2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "HRW interview data and UNHCR figure cited by Crisis Group.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-013",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Smuggling journeys cost 800,000 to 1.25 million kyat (US$380-595) per person.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "at least 9,195 Rohingya fled by boat in 2024, more than double the number in 2023",
+        "page_reference": "p.5 fn25"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-075",
+    "statement": "Crisis Group judges that the AA's proto-state depends to some extent on trade with Bangladesh and India because of the military's blockade, and recommends Dhaka allow more informal trade in food, construction materials and farm inputs.",
+    "subject": "Trade dependence",
+    "claim_type": "interpretation",
+    "event_date": "2025-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Analytic judgment of one institutional source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "To some extent, it is reliant on trade with these countries for its proto-state to function.",
+        "page_reference": "p.2"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-076",
+    "statement": "The AA controls every township on the route of India's Kaladan Multi-Modal Transit Transport Project except Sittwe, and Kyaukphyu hosts Chinese oil and gas pipeline terminals and planned deep-sea port infrastructure.",
+    "subject": "Strategic infrastructure",
+    "claim_type": "fact",
+    "event_date": "2025",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "ACLED and Crisis Group.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] The AA controls every township on the Kaladan project route except Sittwe.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "Kyaukphyu, which hosts important Chinese energy infrastructure, including an oil terminal and oil and natural gas pipelines.",
+        "page_reference": "p.1 fn3"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-077",
+    "statement": "Crisis Group judges it plausible that Rakhine's population is now less than half of the 3.2 million counted or estimated in 2014.",
+    "subject": "Rakhine population",
+    "claim_type": "estimate",
+    "event_date": "2025-06",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Explicitly a plausibility judgment.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "It is plausible that the state’s population is less than half of the 3.2 million counted or estimated during the 2014 census",
+        "page_reference": "p.1 fn2"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-MMR-078",
+    "statement": "A Rakhine-based outlet's editorial (December 2024) argued that the AA must be part of any repatriation process.",
+    "subject": "Rakhine perspective on repatriation",
+    "claim_type": "interpretation",
+    "event_date": "2024-12-24",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Opinion from a Rakhine outlet; recorded as a perspective.",
+    "contradictory_evidence": null,
+    "assessed_by": "A06",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-050",
+        "direction": "supports",
+        "excerpt": "the ethnic armed group must be part of any repatriation process",
+        "page_reference": null
+      }
+    ]
+  }
+]

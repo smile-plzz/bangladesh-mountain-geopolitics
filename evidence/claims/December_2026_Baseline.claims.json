@@ -1,0 +1,1580 @@
+[
+  {
+    "claim_id": "CLM-BASE-001",
+    "statement": "PCJSS's report dated 2 December 2026 states that two-thirds of the Accord's terms, including fundamental aspects, remain unimplemented.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary document opened; this is PCJSS's own headline wording.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "two-thirds of its terms--including fundamental aspects--remain unimplemented to this day.",
+        "page_reference": "p.5 (Preface)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-002",
+    "statement": "The PCJSS report does not give a numeric count of implemented, partially implemented and unimplemented clauses; its headline figure is the proportion 'two-thirds'.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Full text of the English PDF searched by A10; no clause tally found. A Bangla edition or press briefing could contain one (see CLM-BASE-005).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Preface lists key implemented and unimplemented aspects in prose; no numeric tally of the 72 clauses appears in the English text.",
+        "page_reference": "pp.5-7"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-003",
+    "statement": "Of the 72 Accord clauses, the PCJSS report discusses 44 individually and does not separately assess 28 (A10 count from accord_provisions.json).",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Derived by A10 from the project tracker built from SRC-BASE-001; reproducible with Python.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Section-by-section headings cover A.1-A.4, selected B, C and D clauses; 28 tracker rows are 'not_assessed'.",
+        "page_reference": "pp.3-4 (Contents)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-004",
+    "statement": "In PCJSS's own clause-level verdicts (A10 count from the tracker), of the 44 clauses discussed PCJSS rates 23 not implemented, 11 partially implemented, 4 implemented, 2 not implemented/partially (mixed sub-clauses), 2 inadequately implemented, 1 not fully implemented and 1 unclear.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Machine classification of first attributed sentence per section, with two manual overrides (A04). Classification errors are possible; counts depend on the parser's rules.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] e.g. A.1: 'It is the view of the PCJSS that this provision remains unimplemented.'",
+        "page_reference": "p.9 and passim"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-005",
+    "statement": "The Daily Star attributes to PCJSS part-level counts: of 35 Hill District Council provisions, 16 fully, 4 partially and 15 not implemented; of 14 Regional Council provisions, 4 fully, 6 partially and 4 not implemented.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "One outlet; the figures do not appear in the English PDF text and do not match A10's tracker counts, so their origin is unclear.",
+    "contradictory_evidence": "A10 tracker counts for Part B (of 16 discussed: 10 not, 5 partial, 1 implemented) and Part C (of 6 discussed: 3 not, 3 partial) differ.",
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS: HDC 35 provisions - 16 fully, 4 partially, 15 not; Regional Council 14 - 4 fully, 6 partially, 4 not implemented.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-006",
+    "statement": "The government position on each clause, as quoted in the PCJSS report, is (A10 count of 44 discussed clauses): 29 implemented, 7 under implementation, 6 partially implemented, 1 mixed and 1 unclear.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Government text seen only as quoted by PCJSS (DA1-2); government source document not located.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Each section opens 'The government's latest statement is that this provision has been implemented' or similar.",
+        "page_reference": "passim"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-007",
+    "statement": "On 10 September 2026 the Minister for CHT Affairs, Sa Ching Prue, told Parliament that 65 of the Accord's 72 clauses had been fully implemented at different times.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-09-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "As a statement: UNB report, consistent with the Daily Star and Dhaka Tribune summaries of the government figure; parliamentary record not seen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-003",
+        "direction": "supports",
+        "excerpt": "Of the 72 clauses of the Chittagong Hill Tracts Peace Accord, 65 have been fully implemented at different times.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-005",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Government says 65 of the 72 articles fully implemented and work continues on the rest.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-008",
+    "statement": "At the 25th session of the UN Permanent Forum on Indigenous Issues (April 2026), the Secretary of the Ministry of CHT Affairs stated that 65 clauses were fully implemented, 3 partially and 4 under implementation.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-04-28",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "State news agency report; statement text not seen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-004",
+        "direction": "supports",
+        "excerpt": "Of the 72 clauses, 65 have already been fully implemented, three partially implemented and four remain under implementation.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-009",
+    "statement": "The government's claim that 65 of 72 clauses are fully implemented has not been independently verified; no independent clause-level audit was located.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "unverified",
+    "confidence": "medium",
+    "confidence_rationale": "Absence finding: no independent audit found in this run; tracker 'independent_assessment' fields are empty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-003",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Minister gives aggregate figure without listing which clauses.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "contradicts",
+        "excerpt": "two-thirds of its terms--including fundamental aspects--remain unimplemented to this day.",
+        "page_reference": "p.5"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-010",
+    "statement": "The government and PCJSS assessments differ on at least 39 of the 44 clauses PCJSS discusses; they agree on 4 (B.4(d), D.12, D.13, D.19), all rated implemented.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Tracker comparison (39 'disputed' rows; 1 'unclear'); depends on parser classification.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] D.12 and 13: government and PCJSS both state these provisions implemented.",
+        "page_reference": "p.45"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-011",
+    "statement": "The two sets of figures are not interchangeable: the government counts 72 clauses as units with 'fully implemented' as the label, while PCJSS judges implementation by whether functions, powers and outcomes (e.g. land restitution, elections, camp withdrawal) have been delivered.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "A10 reading of definitions in SRC-BASE-001 compared with the bare aggregate in SRC-BASE-003/004.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "The government's view that this provision has been `fully implemented' is not correct.",
+        "page_reference": "p.11 (A.4)"
+      },
+      {
+        "source_id": "SRC-BASE-003",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Minister: implementation involves several ministries; remaining provisions under way.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-012",
+    "statement": "A paper presented at a regional dialogue in Chattogram on 28 November 2026 cited the government figure of 65 of 72 provisions fully implemented.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-28",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single report; paper's author and status not identified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Government figure cited in a paper at a regional dialogue in Chattogram, 28 November: 65 of 72 fully implemented.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-013",
+    "statement": "The Daily Star reports the PCJSS report was released on 29 November 2026, although the document is dated 2 December 2026.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-11-29",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single report; PDF metadata (last modified 26 Nov) is consistent with pre-release preparation but does not prove release date.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Report released 29 November ahead of the 29th anniversary.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "contextualises",
+        "excerpt": "Published and circulated ... from Kalyanpur, Rangamati, on 2 December 2026.",
+        "page_reference": "p.67"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-014",
+    "statement": "PCJSS (MN Larma faction), at a Khagrachhari press conference on 30 November 2026, said 25 clauses were fully implemented, 18 partially and 29 awaiting implementation.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-30",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet; statement attributed to a named organising secretary reading a written statement. Note: a different organisation from the PCJSS that issued SRC-BASE-001.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] JSS-MN Larma: 25 fully implemented, 18 partially, 29 still awaiting implementation; rejects the government's 65-of-72 claim.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-015",
+    "statement": "The 25/18/29 breakdown circulating in coverage is the MN Larma faction's figure, not a figure in the Santu Larma-led PCJSS's 2 December 2026 report.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "A10 comparison of SRC-BASE-006 with the full text of SRC-BASE-001.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Figures given by PCJSS (MN Larma) at Tetultola, Khagrachhari.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] No numeric tally in report.",
+        "page_reference": "pp.5-7"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-016",
+    "statement": "The PCJSS report states that 101 of more than 500 temporary military camps have been withdrawn and calls 'Operation Uttoron' de facto military rule.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "As a PCJSS statement, primary text; camp numbers themselves not independently verified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "the withdrawal of 101 camps out of more than 500 temporary military camps",
+        "page_reference": "p.5"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-017",
+    "statement": "The PCJSS report objects to three CHT committees formed on 10 September 2026 (national, executive, consultative), arguing that the executive committee's terms of reference frame the CHT as a security, terrorism and separatism issue and open the Accord to revision.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-09-10",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "the government views the CHT issue not as a political matter, but rather through the lens of security, terrorism, and separatism.",
+        "page_reference": "p.7"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-018",
+    "statement": "Home Minister Salahuddin Ahmed said the committees aim at a mutually acceptable solution and that reassessing the Accord was a BNP election pledge.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Reported by one independent outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Home Minister: committees aim for mutually acceptable solution; reassessing the Accord was a BNP election pledge.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-019",
+    "statement": "PCJSS states the Land Dispute Resolution Commission has not resolved a single land dispute.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "PCJSS position as reported; not independently checked.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS: commission has not resolved a single land dispute in 27 years.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-020",
+    "statement": "On the 29th anniversary (2 December 2026) PCJSS held a rally in Bandarban at which speakers said full implementation remained pending and the Regional Council was being bypassed.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One independent outlet; consistent with PCJSS report content.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-008",
+        "direction": "supports",
+        "excerpt": "the full implementation of the Peace Accord remained pending even 29 years after its signing.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-021",
+    "statement": "A Dhaka discussion on 2 December 2026 organised by PCJSS and the Bangladesh Adivasi Forum adopted four demands, including cancelling the three September committees, reconstituting the Accord Implementation Monitoring Committee, removing the non-Indigenous state minister, and a time-bound implementation plan.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet; speakers named.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four-point charter: cancel three committees; form monitoring committee; withdraw non-Indigenous state minister; time-bound plan.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-022",
+    "statement": "The Ministry of CHT Affairs marked the anniversary with a Dhaka seminar on 'Bangladeshi nationalism' at which the minister said the greatest achievement is that all are Bangladeshis; BSS reported no implementation percentages from it.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "State agency report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-009",
+        "direction": "supports",
+        "excerpt": "[paraphrase] CHT Minister Sa Ching Prue: greatest achievement is that the people are all Bangladeshis; credited Ziaur Rahman.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-023",
+    "statement": "No anniversary message from the President or Prime Minister for 2 December 2026 was located in this run.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Absence of evidence in searches; messages may exist in Bangla or unindexed outlets.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-009",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Ministry seminar reported; no PM/President message referenced.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-024",
+    "statement": "No UPDF statement on the 2026 anniversary or the implementation dispute was located in this run.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Absence of evidence; UPDF has historically opposed the Accord, but no 2026 statement was retrieved.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-005",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Background piece names no UPDF statement.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-025",
+    "statement": "No December 2026 statement by a Bengali residents' or settler organisation on the Accord was located; the latest directly read is a December 2024 CHT citizens' forum demand to amend provisions it considers unconstitutional.",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "fact",
+    "event_date": "2024-12-02",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Gap; the 2024 item is context only (DA1-3).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-010",
+        "direction": "contextualises",
+        "excerpt": "No agreement or law can supersede the constitution, as all laws and agreements must fall under its framework.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-026",
+    "statement": "On 11 November 2026 the Home Minister told Parliament that over five years armed groups carried out 372 attacks in the CHT, killing 316 people (308 civilians, 8 security personnel).",
+    "subject": "Case A: Accord implementation dispute",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-11",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "As a statement, reported by UNB (FE copy) and consistent with Prothom Alo; figures are government data, not independently verified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-048",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 372 attacks; 316 killed (308 civilians, 8 security personnel); 485 injured.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Home Minister to Parliament, 11 Nov: 8 security personnel killed, 308 civilians dead.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-027",
+    "statement": "On Thursday 3 December 2026, personnel of the Army and BGB escorting supplies for a border road construction project came under armed attack in the Hatichhara area near the Bangladesh-India-Myanmar tri-junction.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-03",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "ISPR and BGB accounts and multiple outlets with own reporting agree on date, general area and purpose of movement.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Convoy carrying fuel and supplies for border road project ambushed near the tri-junction.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-026",
+        "direction": "supports",
+        "excerpt": "A gunfight between security forces and the KNF broke out there on Thursday.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Hatichhara Para area of Bilaichhari bordering Bandarban, where Bangladesh, Myanmar and Mizoram meet.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-028",
+    "statement": "Four security personnel were killed: one Army corporal (reported 3 Dec) and three BGB members (bodies recovered on the morning of 4 Dec).",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-03",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "ISPR (Army death) and BGB (three deaths) plus consistent reporting by independent outlets; official sources, but undisputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-017",
+        "direction": "supports",
+        "excerpt": "The bodies of three out of four Border Guard Bangladesh (BGB) personnel who went missing",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-021",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four bodies recovered: one soldier Thursday, three BGB Friday morning.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four killed in ambush on Thursday.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-029",
+    "statement": "Initial reports on 3 December gave one killed and six missing (four BGB members and two civilian drivers); after 4 December, three remained missing (one BGB member and two civilian drivers).",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Sequence consistent across ISPR-derived and BGB-derived reports.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Six missing: four BGB members and two local residents.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] BGB: three dead, one lance naik missing; two drivers missing.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-030",
+    "statement": "The location is reported inconsistently: ISPR-derived reports place it in Ruma upazila, Bandarban, or at 'Dhupani Chhara' near the Bandarban-Rangamati border; BGB-derived and later reports place it in Bilaichhari upazila, Rangamati; one report names 'Betchhari, Bilaichhari'.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-03",
+    "verification_status": "contested",
+    "confidence": "high",
+    "confidence_rationale": "High confidence that the accounts differ; the precise administrative location remains unresolved at upazila level.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-012",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Hatichhara border area, Ruma upazila, Bandarban (ISPR).",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-013",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ISPR: Dhupani Chhara near Bandarban-Rangamati border, about 4pm.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bilaichhari is administratively Rangamati; some areas fall under Bandarban-based commands.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-046",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Attack at Betchhari, Bilaichhari.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-031",
+    "statement": "A BGB-derived report explains the discrepancy: Bilaichhari is administratively part of Rangamati, but parts of it fall under security commands based in Bandarban's Ruma.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-04",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Plausible reconciling explanation from one report; not confirmed by an administrative source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bilaichhari administratively Rangamati; some areas under Ruma Army Zone and Ruma BGB Battalion.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-032",
+    "statement": "ISPR attributed the exchange of fire to the Kuki-Chin National Front (KNF), as reported by derivative outlets.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-03",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "ISPR release not seen directly; multiple outlets repeat it (derivative = one source).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-012",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ISPR: soldier killed in gunfight between security forces and KNF.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Killed in gunfight with KNF; ISPR press release issued Thursday night.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-033",
+    "statement": "bdnews24 reports that ISPR named both KNF and UPDF members; other ISPR-derived reports mention only KNF.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-03",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Original ISPR text not seen; accounts of its contents differ.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-013",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ISPR: armed members of KNF and UPDF.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-012",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] ISPR: gunfight with KNF (no UPDF).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-034",
+    "statement": "Allegations that a joint KNF-UPDF group of about 25 carried out the attack, and that Arakan Army members were involved, come from unnamed intelligence, security or local sources; they are unverified.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2026-12-03",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Anonymous sourcing only; no documentary evidence; UPDF and AA responses not found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Joint KNF-UPDF group allegedly ambushed; AA members also allegedly involved, per sources.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-018",
+        "direction": "supports",
+        "excerpt": "A joint armed group of KNF and UPDF members allegedly ambushed them, according to intelligence sources.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Anonymous security official alleges AA support and that a section of UPDF helped.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-035",
+    "statement": "No UPDF response to the allegation of involvement was located up to 8 December 2026.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Absence of evidence after targeted searches.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-043",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] UPDF role presented as an allegation by an anonymous official; no UPDF comment.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-036",
+    "statement": "The Arakan Army had earlier (reported August 2025) rejected Bangladeshi army allegations of KNF-AA links; no AA response specific to the December 2026 incident was located.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2025-08",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Headline-only access; date unconfirmed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-050",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Headline: AA refutes Bangladesh army's allegation of KNF-AA links.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-033",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PTI: the Arakan Army denies claims that it trained or armed the KNF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-037",
+    "statement": "The BGB Director General said the attack was pre-planned, that others may have assisted the KNF, and that BGB had informally contacted the Arakan Army for information.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "As a statement: reported by Prothom Alo (two articles) and bdnews24 from a press conference.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] DG: attack pre-planned; outside assistance possible; BGB informally asked AA for information.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] DG said others may have assisted KNF; informal contact with AA.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-038",
+    "statement": "The BGB Director General vowed that those responsible 'will have to pay' and that appropriate action would be taken against the KNF or whoever was involved.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "bdnews24 original plus Prothom Alo report of the same briefing.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-021",
+        "direction": "supports",
+        "excerpt": "We are fully prepared to take appropriate action as a remedy for the three dead bodies we found here",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] DG warned of strict action.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-039",
+    "statement": "On 4 December a video circulated on a Facebook page purportedly run by the KNF's armed wing showing the three missing persons alive and handcuffed; BGB said the footage came from an unverified source and was being verified.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-04",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Several outlets describe the video; its existence is corroborated but its authenticity and origin were not confirmed by authorities at the time.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Video shows three people in handcuffs; BGB: 'Unconfirmed sources have reported' the capture.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Video on a page purportedly run by KNA shows all three alive in handcuffs.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] BGB ADG: video from unverified source being verified.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-040",
+    "statement": "In a further video message (reported 5 December), the KNF set conditions for releasing the hostages, including release of detained Bawm community members and bilateral talks, and said it would not accept money; reports variously count three or four conditions.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-05",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Several outlets describe the conditions; KNF message not viewed by A10; count differs between PTI (three) and Bangladeshi outlets (four).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-033",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PTI: release detained Bawm; accept previous KNF conditions via bilateral talks; no ransom.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-035",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four conditions in a video; two described: freeing detained community members, bilateral talks.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KNF announced four demands on social media; demanded release of 76 Bom detainees.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-041",
+    "statement": "The KNF has not, in any source located, issued a statement explaining the 3 December attack itself; its communications concern the captives and conditions.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Several outlets note no KNF statement on the attack; FE says the KNF 'claimed responsibility' without citing a statement.",
+    "contradictory_evidence": "SRC-BASE-035 states the KNF 'claimed responsibility' but does not quote a claim.",
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Apart from the captive video, no KNF statement about the attack.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No statement from the KNF about the attack.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-042",
+    "statement": "An early bdnews24 report of the BGB DG's briefing said one civilian driver had been shot and was unlikely to survive; later reports and the video indicate all three captives were alive.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-04",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Early account superseded by later reporting; source of the early claim unclear.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-021",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Pickup driver shot, very little chance of survival.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-047",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Bawm negotiators: all three hostages alive (8 Dec contacts).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-043",
+    "statement": "An anonymous member of the autopsy team told bdnews24 that the three BGB members' bodies showed sharp-weapon and gunshot injuries; no official medical statement was located.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2026-12-04",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Single anonymous source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Anonymous autopsy-team member: sharp-weapon injuries and gunshot wounds.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-044",
+    "statement": "Home Minister Salahuddin Ahmed said on 5 December that authorities had identified several organisations and two countries supporting the KNF, without naming them or citing evidence.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-05",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as a statement: reported by bdnews24/FE, Prothom Alo, AFP and the Daily Star.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-028",
+        "direction": "supports",
+        "excerpt": "We have identified several organisations and two countries supporting them.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Home Minister: two countries and several organisations assisted KNF.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] AFP: alleged 'two countries' assisting, without details.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-045",
+    "statement": "The content of the Home Minister's 'two countries' allegation is unverified: no documentary or independent evidence has been published, and the countries are unnamed.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2026-12-05",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "DA1-5: recorded as official statement only; content not supported by any evidence in the public record.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] He declined to name the countries; no evidence cited.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-046",
+    "statement": "The State Minister for Foreign Affairs said two countries were reportedly backing the KNF and that the government was reviewing evidence.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] State Minister for Foreign Affairs: two countries reportedly backing KNF; evidence under review.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-047",
+    "statement": "The Home Minister described the attack as premeditated and vowed 'proper revenge'.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-05",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Prothom Alo and bdnews24/FE.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-034",
+        "direction": "supports",
+        "excerpt": "We will take proper revenge, Insha Allah.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] He described the attack as premeditated.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-048",
+    "statement": "Jamaat-e-Islami's Secretary General called the attack extremely alarming and a threat to sovereignty and demanded rescue of the missing; NCP expressed anger and demanded rescue and justice.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-04",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "UNB report of party statements (paraphrased).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-027",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Jamaat: attack 'extremely alarming'; demands all-out rescue; NCP demands rescue and justice.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-049",
+    "statement": "NCP's student wing Jatiya Chhatra Shakti held a protest at Dhaka University on 5 December; its leaders alleged cross-border activity from Myanmar and India and an Awami League destabilisation plan.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2026-12-05",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Statement verified as reported by UNB; allegations' content unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-032",
+        "direction": "supports",
+        "excerpt": "Not an inch of Bangladesh's land will be surrendered to any hegemonic or occupying force.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-050",
+    "statement": "No BNP party statement (as distinct from government statements) on the attack was located; the BNP-led government's position was expressed through ministers.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Absence of evidence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-029",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Government reiterated 'zero tolerance' towards terrorism.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-051",
+    "statement": "The Bawm Social Council, at an emergency meeting in Bandarban on 7 December, decided the Bawm community would not take responsibility for KNF activities, condemned the attack, demanded unconditional release of the three hostages and formed a four-member committee to contact the KNF.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-07",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Prothom Alo, bdnews24 and Dhaka Tribune each report the meeting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-040",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bawm will not take responsibility for KNF; four-member committee formed.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-041",
+        "direction": "supports",
+        "excerpt": "We have one demand: the three hostages must be released unconditionally by [Tuesday].",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-044",
+        "direction": "supports",
+        "excerpt": "We, the Bom community, have full faith and confidence in Bangladesh's independence and sovereignty. We are Bangladeshis.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-052",
+    "statement": "Bawm leaders said ordinary Bawm people faced harassment and criminal cases after the 2023-2025 violence and should not be blamed for KNF actions.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "bdnews24; consistent with bdnews24 8 Dec feature.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Innocent Bawm faced harassment and cases after 2023-2025 violence.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-046",
+        "direction": "supports",
+        "excerpt": "\"People may look normal, but everyone is afraid,\" said a Bawm community representative.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-053",
+    "statement": "Police records reported by Prothom Alo show 30 cases filed against KNF over five years, with charge sheets in only four, and at least 199 people arrested on suspicion of KNF links, about 76 in custody.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "District police data via one outlet; bdnews24 gives a similar 198 arrested.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 30 cases, charge sheets in 4; 199 arrested; about 76 in custody.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-046",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 198 community members arrested; about 78-80 bailed.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-054",
+    "statement": "The Bandarban Hill District Council condemned the attack and called for the hostages' safe rescue.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bandarban HDC chair condemned attack; called for safe rescue and coordinated operations.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-055",
+    "statement": "The government formed a team on 6 December to negotiate with the KNF for the hostages' release; BGB said talks were under way through several channels including local intermediaries.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-06",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Daily Star, FE and AFP agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-037",
+        "direction": "supports",
+        "excerpt": "We formed a team yesterday, and discussions with them are continuing.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-035",
+        "direction": "supports",
+        "excerpt": "[paraphrase] BGB official: talks through several channels incl. local intermediaries.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Authorities said government opened negotiations with KNF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-056",
+    "statement": "BGB warned that the KNF would bear full responsibility for any harm to the captives.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-06",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "AFP and Daily Star report the BGB statement.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-039",
+        "direction": "supports",
+        "excerpt": "The KNF will bear full responsibility if any harm comes to them.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-043",
+        "direction": "supports",
+        "excerpt": "The abducted BGB member and two civilians must be returned alive, in good health and unharmed,",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-057",
+    "statement": "The Home Minister said the government would not heed calls to withdraw the army from the CHT.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-06",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Daily Star and FE/bdnews24.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-037",
+        "direction": "supports",
+        "excerpt": "We will not pay heed to calls for the withdrawal of the army.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-038",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No position on demands that could undermine sovereignty.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-058",
+    "statement": "A security source told the Daily Star the hostages had likely been taken into Myanmar; this has not been confirmed.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2026-12-07",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Anonymous source; widely repeated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Hostages believed taken to Myanmar, per a security source.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-013",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Authorities fear the six may have been taken across the Myanmar border.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-059",
+    "statement": "As of 8 December 2026 the BGB member and two civilian drivers remained in captivity; Bawm negotiators reported contact with the KNF on 8 December and said all three were alive.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Daily Star (published 9 Dec) relays negotiators' account; army did not confirm condition.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-047",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bawm negotiators: all three hostages alive; contact made Tuesday.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] As of report, whereabouts unknown; no breakthrough.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-060",
+    "statement": "Military operations continued alongside talks; the Army Chief visited a Bandarban camp and told troops to stay on highest alert (reported 8 December).",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet; no operational detail recorded per safety rules.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-045",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Army ops and talks to go on together; Army Chief urged highest alert.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-061",
+    "statement": "No criminal case had been filed over the 3 December killings and abductions as of the bdnews24 report of 8 December; police said one was being prepared.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-046",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No case filed yet over Dec 3 killings; police preparing one.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-062",
+    "statement": "Security personnel and local representatives quoted in reports suggest opposition to border road construction may be a motive; this is speculative.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "hypothesis",
+    "event_date": "2026-12-05",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Anonymous or unnamed sources; no KNF statement on motive.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Opposition to border road construction may be a factor, per some security personnel.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Unnamed law enforcement believe aim may have been obstructing road construction.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-063",
+    "statement": "Reports give the security-force death toll in CHT armed attacks over five years as 12 including the four of 3 December, nine of them in KNF attacks.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "estimate",
+    "event_date": "2026-12-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Prothom Alo compilation; bdnews24 similar; differs from the Home Minister's 11 Nov figure of 8 (before this attack).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 12 security personnel killed over five years, nine in KNF attacks.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Death toll over five years rises to 12.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-064",
+    "statement": "International wire coverage (AFP, PTI) described all four dead as 'soldiers', conflating Army and BGB personnel.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-07",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Directly read.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four soldiers were killed in an ambush.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-065",
+    "statement": "The ISPR, BGB and police original releases on the incident were not located; all official accounts in this file are as reported by media.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "fact",
+    "event_date": "2026-12-08",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Research-process fact.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-016",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Original ISPR release not opened.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-020",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Original BGB statements not opened.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-BASE-066",
+    "statement": "In June 2022 the KNF claimed on Facebook a killing of three people in Bilaichhari; victims' community organisation called them innocent Tripuras; police did not confirm responsibility.",
+    "subject": "Case B: Hatichhara Para incident",
+    "claim_type": "allegation",
+    "event_date": "2022-06-21",
+    "verification_status": "disputed_attribution",
+    "confidence": "low",
+    "confidence_rationale": "Background: KNF self-claim versus community statement; no judicial finding.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-052",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KNF claimed attack on a JSS armed wing camp; Tripura welfare organisation said victims were innocent.",
+        "page_reference": null
+      }
+    ]
+  }
+]

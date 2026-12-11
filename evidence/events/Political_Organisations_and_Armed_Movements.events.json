@@ -1,0 +1,367 @@
+[
+  {
+    "event_id": "EVT-1983-ORG-01",
+    "title": "Killing of M.N. Larma",
+    "event_type": "political",
+    "start_date": "1983-11-10",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD-CHT",
+    "summary": "PCJSS founder killed.",
+    "established_facts": "Date agreed.",
+    "competing_accounts": "Attributed to Priti group by Banglapedia.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-PCJSS",
+        "involvement_type": "victim_organisation",
+        "attribution_status": "established"
+      },
+      {
+        "actor_id": "ACT-PCJSS-PRITI",
+        "involvement_type": "alleged_perpetrator",
+        "attribution_status": "disputed"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-1985-ORG-01",
+    "title": "Priti group surrender",
+    "event_type": "military",
+    "start_date": "1985-04-29",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD-CHT",
+    "summary": "Priti faction surrendered.",
+    "established_facts": "April 1985.",
+    "competing_accounts": null,
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-PCJSS-PRITI",
+        "involvement_type": "surrendered",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-1998-ORG-01",
+    "title": "Shanti Bahini arms surrender",
+    "event_type": "military",
+    "start_date": "1998-02-09",
+    "end_date": "1998-02-28",
+    "date_precision": "range",
+    "location_id": "LOC-BD-KHA",
+    "summary": "Phased disarmament under Accord.",
+    "established_facts": "Planned phases.",
+    "competing_accounts": "Date 9/10 Feb; totals unknown.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "reported",
+    "participants": [
+      {
+        "actor_id": "ACT-SHANTI-BAHINI",
+        "involvement_type": "disarmed",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-1998-ORG-02",
+    "title": "Founding of UPDF",
+    "event_type": "political",
+    "start_date": "1998-12-26",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD",
+    "summary": "UPDF founded in Dhaka.",
+    "established_facts": "Agreed.",
+    "competing_accounts": null,
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-UPDF",
+        "involvement_type": "founded",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2010-ORG-01",
+    "title": "PCJSS (M.N. Larma) split",
+    "event_type": "political",
+    "start_date": "2007",
+    "end_date": "2010",
+    "date_precision": "range",
+    "location_id": "LOC-BD-CHT",
+    "summary": "Reformist split.",
+    "established_facts": "Split occurred.",
+    "competing_accounts": "2007 vs 2010.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "contested",
+    "participants": [
+      {
+        "actor_id": "ACT-PCJSS-MNL",
+        "involvement_type": "founded",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2017-ORG-01",
+    "title": "UPDF (Democratic) split",
+    "event_type": "political",
+    "start_date": "2017-11",
+    "end_date": null,
+    "date_precision": "month",
+    "location_id": "LOC-BD-CHT",
+    "summary": "Breakaway from UPDF.",
+    "established_facts": "Agreed.",
+    "competing_accounts": null,
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-UPDF-D",
+        "involvement_type": "founded",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2018-ORG-01",
+    "title": "Naniarchar killings",
+    "event_type": "political",
+    "start_date": "2018-05-03",
+    "end_date": "2018-05-04",
+    "date_precision": "range",
+    "location_id": "LOC-BD-RAN",
+    "summary": "Killing of PCJSS-MNL leader and five incl. UPDF-D leader.",
+    "established_facts": "Six killed.",
+    "competing_accounts": "Attribution disputed.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "disputed_attribution",
+    "participants": [
+      {
+        "actor_id": "ACT-UPDF",
+        "involvement_type": "accused",
+        "attribution_status": "disputed"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2022-ORG-01",
+    "title": "RAB operation vs JAFHS/KNF",
+    "event_type": "military",
+    "start_date": "2022-10-10",
+    "end_date": "2022-11",
+    "date_precision": "range",
+    "location_id": "LOC-BD-BAN",
+    "summary": "Anti-militancy drive.",
+    "established_facts": "Arrests.",
+    "competing_accounts": "Link alleged by RAB.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "reported",
+    "participants": [
+      {
+        "actor_id": "ACT-KNF",
+        "involvement_type": "target",
+        "attribution_status": "officially_alleged"
+      },
+      {
+        "actor_id": "ACT-JAFHS",
+        "involvement_type": "target",
+        "attribution_status": "officially_alleged"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2023-ORG-01",
+    "title": "KNF-PEC talks",
+    "event_type": "political",
+    "start_date": "2023-05-29",
+    "end_date": "2024-04-04",
+    "date_precision": "range",
+    "location_id": "LOC-BD-BAN",
+    "summary": "Peace talks, suspended after robberies.",
+    "established_facts": "Two direct rounds, two MoUs.",
+    "competing_accounts": null,
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-KNF",
+        "involvement_type": "negotiator",
+        "attribution_status": "established"
+      },
+      {
+        "actor_id": "ACT-PEC-KNF",
+        "involvement_type": "negotiator",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2024-ORG-01",
+    "title": "Ruma/Thanchi bank robberies",
+    "event_type": "military",
+    "start_date": "2024-04-02",
+    "end_date": "2024-04-03",
+    "date_precision": "range",
+    "location_id": "LOC-BD-BAN",
+    "summary": "Raids, weapons seized, manager abducted.",
+    "established_facts": "Events agreed.",
+    "competing_accounts": "Ruma loss; release.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-KNF",
+        "involvement_type": "alleged_perpetrator",
+        "attribution_status": "officially_alleged"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2024-ORG-02",
+    "title": "Post-robbery operation and Bawm arrests",
+    "event_type": "military",
+    "start_date": "2024-04-06",
+    "end_date": null,
+    "date_precision": "range",
+    "location_id": "LOC-BD-BAN",
+    "summary": "Operation and mass arrests.",
+    "established_facts": "142 arrested per Amnesty.",
+    "competing_accounts": "Figures vary.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "reported",
+    "participants": [
+      {
+        "actor_id": "ACT-KNF",
+        "involvement_type": "target",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2025-ORG-01",
+    "title": "Khagrachhari/Guimara unrest",
+    "event_type": "communal",
+    "start_date": "2025-09-19",
+    "end_date": "2025-09-28",
+    "date_precision": "range",
+    "location_id": "LOC-BD-KHA",
+    "summary": "Unrest and killings.",
+    "established_facts": "Deaths reported.",
+    "competing_accounts": "Army blames UPDF; PCJSS blames settlers/army.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "contested",
+    "participants": [
+      {
+        "actor_id": "ACT-UPDF",
+        "involvement_type": "accused",
+        "attribution_status": "officially_alleged"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2026-ORG-01",
+    "title": "Panchhari UPDF-D killing",
+    "event_type": "political",
+    "start_date": "2026-03-27",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD-KHA",
+    "summary": "Coordinator shot.",
+    "established_facts": "Killing.",
+    "competing_accounts": "UPDF denies.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "disputed_attribution",
+    "participants": [
+      {
+        "actor_id": "ACT-UPDF",
+        "involvement_type": "accused",
+        "attribution_status": "denied_by_actor"
+      },
+      {
+        "actor_id": "ACT-UPDF-D",
+        "involvement_type": "victim_organisation",
+        "attribution_status": "established"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2026-ORG-02",
+    "title": "Rangamati UPDF youth leader killing",
+    "event_type": "political",
+    "start_date": "2026-04-17",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD-RAN",
+    "summary": "Youth leader shot.",
+    "established_facts": "Killing.",
+    "competing_accounts": "JSS denies.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "disputed_attribution",
+    "participants": [
+      {
+        "actor_id": "ACT-PCJSS",
+        "involvement_type": "accused",
+        "attribution_status": "denied_by_actor"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-2026-ORG-03",
+    "title": "Hatichhara attack",
+    "event_type": "military",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "date_precision": "day",
+    "location_id": "LOC-BD-BAN",
+    "summary": "Four security personnel killed, three abducted.",
+    "established_facts": "Casualties confirmed.",
+    "competing_accounts": "Upazila disputed; see A10.",
+    "civilian_impact": null,
+    "state_response": null,
+    "investigation": null,
+    "verification_status": "corroborated",
+    "participants": [
+      {
+        "actor_id": "ACT-KNF",
+        "involvement_type": "alleged_perpetrator",
+        "attribution_status": "officially_alleged"
+      }
+    ]
+  }
+]

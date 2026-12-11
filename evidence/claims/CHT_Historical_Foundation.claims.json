@@ -1,0 +1,2054 @@
+[
+  {
+    "claim_id": "CLM-HIST-001",
+    "statement": "In the Mughal period Chakma chiefs paid tribute in cotton and were otherwise left largely to their own affairs; the East India Company initially continued collecting cotton 'tributes' through contractors.",
+    "subject": "Pre-colonial Mughal-Chakma relations",
+    "claim_type": "fact",
+    "event_date": "1713/1760",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Three independent scholarly accounts agree on cotton tribute and limited interference; details of dates differ.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Chakmas paid some revenue in cotton and were otherwise left uninterfered with.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] In 1713 Farrukhsiyar allowed Chakma chief Jalal Khan to trade with the plains in exchange for a voluntary cotton tribute.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "somewhat following the Mughals tradition, the British authorities had collected cotton \"tributes\" from the Chakma and Marma chiefs through Bengali contractors.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-002",
+    "statement": "Chakraborty dates the first Mughal-Chakma trade-for-cotton arrangement to 1713 under Emperor Farrukhsiyar.",
+    "subject": "Mughal-Chakma relations",
+    "claim_type": "fact",
+    "event_date": "1713",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single academic source accessed; other secondary accounts reportedly give 1715 (not accessed).",
+    "contradictory_evidence": "Secondary accounts seen only in search results give 1715.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1713 permission by Farrukhsiyar to Jalal Khan in exchange for cotton tribute.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-003",
+    "statement": "The Chittagong area, including the hills, was ceded to the East India Company in 1760.",
+    "subject": "Company rule",
+    "claim_type": "fact",
+    "event_date": "1760",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Two independent reference/academic sources agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-005",
+        "direction": "supports",
+        "excerpt": "[paraphrase] In 1760 the area was ceded to the East India Company.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Region came under the East India Company in 1760.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-004",
+    "statement": "Company demands for cash rather than cotton and higher rents provoked armed Chakma resistance led by Ranu Khan from 1776; expeditions in 1777-1781 failed to subdue it.",
+    "subject": "Chakma resistance",
+    "claim_type": "fact",
+    "event_date": "1776/1787",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two independent historians agree on 1776 resistance; Chowdhury dates its start to 1772.",
+    "contradictory_evidence": "Chowdhury (SRC-HIST-009) says resistance began in 1772.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1776 revolt under Ranu Khan; three expeditions 1777-1781 failed.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Ranu Khan led guerrilla resistance from 1776.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "contradicts",
+        "excerpt": "hill peoples' resistance to the British began in 1772",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-005",
+    "statement": "The date on which the Chakma chief (Jan Baksh Khan / Juan Baksh) came to terms with the Company is contested: 1787 (Chakraborty) or February 1789 (van Schendel).",
+    "subject": "Company-Chakma settlement",
+    "claim_type": "fact",
+    "event_date": "1787/1789",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Two credible historians give different dates.",
+    "contradictory_evidence": "See evidence.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Jan Baksh Khan came to terms and agreed to pay regular revenue in 1787.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Agreement signed in Kolkata in February 1789.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-006",
+    "statement": "In 1860, following a major Kuki raid, the hill region was separated from Chittagong district as the Chittagong Hill Tracts under a Superintendent; the post became Deputy Commissioner in 1867.",
+    "subject": "1860 annexation",
+    "claim_type": "fact",
+    "event_date": "1860",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Several independent sources agree on the 1860 separation; Act XXII of 1860 is widely cited but its text was not seen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "Accordingly, the CHT was made a district in 1860 for civil and revenue administration",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Under British control the Hill Tracts became a separate district in 1860.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "In 1860 the Chittagong Hill Tracts was made an administrative district",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-007",
+    "statement": "Historians differ on the motive for the 1860 separation: Chowdhury says it was a direct response to the 'Great invasion of Kukis'; Harun-or-Rashid presents it as a revenue-collection measure leaving traditional governance intact.",
+    "subject": "1860 annexation",
+    "claim_type": "interpretation",
+    "event_date": "1860",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Two attributed interpretations; not mutually exclusive.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "It was directly in response to this invasion that the government was forced to separate the CHT",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "purported to enhance revenue collection without effecting any real changes in the traditional system of governance of the region.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-008",
+    "statement": "The division into three chiefs' circles (Chakma, Bohmong, Mong) is variously dated: boundary gazetted 1880 and effective 1884 (Chowdhury), or 1881 in common secondary accounts.",
+    "subject": "Circles",
+    "claim_type": "fact",
+    "event_date": "1880/1884",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Circles' existence is well attested; exact year differs between sources.",
+    "contradictory_evidence": "1881 date is found in secondary/encyclopaedic sources seen only in search results.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "The boundary was gazetted in 1880 but only took effect in 1884.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] British made Chakma, Bohmong and Mong chiefs responsible for tax collection in central, south and north.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-009",
+    "statement": "The Chittagong Hill Tracts Frontier Police Regulation of 1881 created a separate police force for the region.",
+    "subject": "1881 Frontier Police",
+    "claim_type": "fact",
+    "event_date": "1881",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Appellate Division recital and an academic paper agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "a separate force was created by the Chittagong Frontier Police Regulation, 1881.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1881 Frontier Police Regulations created a special tribal-manned police force.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-010",
+    "statement": "The Chittagong Hill-tracts Regulation 1900 (Regulation I of 1900) is dated 17 January 1900 and empowers rules on dividing the Tracts into circles and mauzas, chiefs' and headmen's powers and restriction of land transfer; it came into force on 1 May 1900.",
+    "subject": "CHT Regulation 1900",
+    "claim_type": "fact",
+    "event_date": "1900-01-17",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Official consolidated text; commencement date from a legal commentary.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] s.18(2) allows rules for sub-division into circles and mauzas, powers of chiefs and headmen, and to regulate or restrict transfer of land.",
+        "page_reference": "s.18"
+      },
+      {
+        "source_id": "SRC-HIST-027",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Regulation came into force on 1 May 1900.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-011",
+    "statement": "Under the 1900 Rules the CHT was administered through three chiefs' circles divided into 33 blocks (Chakma 9, Bohmong 18, Mong 6), with mauza headmen adjudicating disputes.",
+    "subject": "CHT Regulation 1900",
+    "claim_type": "fact",
+    "event_date": "1900",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Appellate Division recital; Chowdhury says the 1892 33-taluk division was abandoned by the Regulation, so the figure's period is unclear.",
+    "contradictory_evidence": "Chowdhury (SRC-HIST-009) describes 33 taluks created in 1892 and abandoned in 1900.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "under Chakma Chief 9 blocks, Bohmong",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "contradicts",
+        "excerpt": "In 1892, the hill chiefs' circles were further divided into 33 taluk",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-012",
+    "statement": "The Rules under the Regulation required the Deputy Commissioner's permission for outsiders to enter or reside, and rule 51 allowed expulsion of 'undesirables'.",
+    "subject": "Entry restrictions",
+    "claim_type": "fact",
+    "event_date": "1900",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Rules text not seen; one academic account plus AI's description of restricted migration.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "under rule 51, according to which the DC had the power to expel anybody who was found to be undesirable",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Under a special status during the British rule of the sub-continent, migration to the area was virtually prohibited",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-013",
+    "statement": "Under the 1919 reforms the CHT was classed as a 'Backward Tract' (Chowdhury dates the declaration to 1920); the Appellate Division recital attributes the 'backward tracts' label to the Government of India Act 1909.",
+    "subject": "1920 excluded status",
+    "claim_type": "fact",
+    "event_date": "1920",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Substance agreed, date/label differ; GoI Act 1919 text not accessed.",
+    "contradictory_evidence": "SC recital gives 1909.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "the CHT was already declared a \"Backward Tract\" in 1920.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "contradicts",
+        "excerpt": "In the Government of India Act, 1909, CHT Regulation was termed as `backward tracts'",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-014",
+    "statement": "The Government of India Act 1935 placed the CHT in the 'excluded area' category ('totally excluded area' per Chowdhury), outside the franchise.",
+    "subject": "1935 status",
+    "claim_type": "fact",
+    "event_date": "1935",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Judicial recital and academic thesis agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "in the Government of India Act, 1935, it was termed as `excluded area'",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "changed the \"Backward Tract\" status further to that of a \"totally excluded area\"",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-015",
+    "statement": "Chowdhury argues exclusion isolated hill peoples from anti-colonial politics, leaving them without elected representatives at partition.",
+    "subject": "1935 status",
+    "claim_type": "interpretation",
+    "event_date": "1935-1947",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attributed interpretation of one scholar.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "they were to remain isolated from anti-colonialist nationalist movements",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-016",
+    "statement": "Historians dispute whether colonial rule protected the hills: Harun-or-Rashid presents the Regulation as meant to prevent outside influx, while Amnesty (drawing on Mohsin) stresses forest reservation of about a quarter of the area and treatment of Paharis as 'squatters'.",
+    "subject": "Colonial protectionism debate",
+    "claim_type": "interpretation",
+    "event_date": "1860-1947",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Competing attributed interpretations.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "intending to prevent external influx, particularly from the side of the Bangalis.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "contradicts",
+        "excerpt": "came to be treated as \"squatters\" on their own traditional lands.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-017",
+    "statement": "At partition in August 1947 the CHT, with a reported non-Muslim population above 97%, was awarded to Pakistan; local leaders raised the Indian flag at Rangamati on 15 August 1947.",
+    "subject": "1947 partition",
+    "claim_type": "fact",
+    "event_date": "1947-08",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Indian journalism, PCJSS and Amnesty agree on award and flag-raising; population share from one source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] CHT had over 97% non-Muslim population; Indian flag hoisted in Rangamati on 15 August 1947.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Jumma leaders raised Indian flag at Rangamati 15 August; CHT declared part of Pakistan 17 August.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "the Chittagong Hill Tracts was \"awarded\" to Pakistan",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-018",
+    "statement": "The date Pakistani forces lowered the Indian flag at Rangamati is contested: 17 August 1947 (EastMojo) or 21 August 1947 (PCJSS).",
+    "subject": "1947 partition",
+    "claim_type": "fact",
+    "event_date": "1947-08",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Two non-archival sources disagree.",
+    "contradictory_evidence": "See evidence.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Baluch Regiment pulled down the flag on 17 August.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Pakistani forces lowered the flag on 21 August 1947.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-019",
+    "statement": "The award of the CHT to Pakistan is attributed in commemorative accounts to 'economic contiguity' with Chittagong.",
+    "subject": "1947 partition",
+    "claim_type": "interpretation",
+    "event_date": "1947",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single journalistic source; Radcliffe papers not consulted.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] CHT assigned to East Pakistan on grounds of economic contiguity with Chittagong district.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-020",
+    "statement": "Pakistan's 1956 constitution kept the excluded status and the 1962 constitution designated a 'tribal area'; the Constitution (First Amendment) removed the 'tribal area' definition with effect from 10 January 1964.",
+    "subject": "1962/1964 removal of special status",
+    "claim_type": "fact",
+    "event_date": "1964-01-10",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Appellate Division judgment; amendment Act cited as 1963 or 1964 in different sources but effective date consistent.",
+    "contradictory_evidence": "Amnesty 2000 dates the amendment 1963.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "the definition of \"Tribal Area\" was omitted on and from 10.1.1964.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "the Chittagong Hill Tracts lost its special status and autonomy under an amendment to the Pakistan Constitution in 1963.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-021",
+    "statement": "The Appellate Division found that despite the 1964 deletion the CHT continued to be administered under Regulation 1 of 1900 until 26 March 1971.",
+    "subject": "1964-1971 administration",
+    "claim_type": "fact",
+    "event_date": "1964/1971",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Judicial finding.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "the CHT was regulated and administered in accordance with Regulation 1 of 1900 and it continued till 26th March, 1971.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-022",
+    "statement": "Rule 34 amendments of 1971 and 1979 lifted most restrictions on land settlements and leases to outsiders.",
+    "subject": "Land rules",
+    "claim_type": "fact",
+    "event_date": "1971/1979",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One detailed study citing several others.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "amendments to Rule 34 of the CHT Regulation in 1971 and 1979",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-023",
+    "statement": "The Karnaphuli Paper Mills were established in 1953 with World Bank assistance and drew heavily on hill bamboo and forests.",
+    "subject": "Karnaphuli Paper Mills",
+    "claim_type": "fact",
+    "event_date": "1953",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One academic source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "established under financial assistance from the World Bank in 1953, the Karnaphuli Paper Mills",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-024",
+    "statement": "Kaptai dam dates vary across sources: construction began 1957 (1956 per Bertocci); completion is given as 1960, 1961, 1962 (power plant operation) or 1963.",
+    "subject": "Kaptai Dam",
+    "claim_type": "fact",
+    "event_date": "1957/1963",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Period agreed; endpoints differ.",
+    "contradictory_evidence": "See evidence.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "the completion of a dam at Kaptai near Rangamati between 1957 and 1963",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-017",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Construction began 1956 and finished 1961.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Dam completed in 1960.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "when the power plant started its operation in January 1962",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-025",
+    "statement": "The Kaptai reservoir displaced about 100,000 people, mostly Chakma (Bertocci notes a preliminary estimate of 80,000).",
+    "subject": "Kaptai displacement",
+    "claim_type": "estimate",
+    "event_date": "1960-1964",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Many independent sources converge on ~100,000.",
+    "contradictory_evidence": "Preliminary estimate 80,000 (SRC-HIST-017).",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Some 100,000 people lost their homes and prime agricultural lands.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "a wide displacement of people to the extent of a hundred thousand",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] About 100,000 people fled, mostly Chakmas (Bara Parang).",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] More than 100,000 moved; preliminary estimates said 80,000.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-026",
+    "statement": "The reservoir inundated about 54,000 acres, around 40% of cultivable land (of the CHT per most sources; of Rangamati district per Amnesty 2013).",
+    "subject": "Kaptai land loss",
+    "claim_type": "estimate",
+    "event_date": "1960s",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Figure widely repeated; denominator differs.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "inundated 54,000 acres or 40% of the cultivable lands of the CHT region",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "At least 54,000 acres of settled cultivable land",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 54,000 acres, about 40% of cultivable lands of Rangamati district.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-027",
+    "statement": "Figures for the total area submerged by Kaptai conflict widely: 254-256 square miles, 'over 400 square miles', 655 or 1,306 sq km, or 1,036 sq km.",
+    "subject": "Kaptai submerged area",
+    "claim_type": "estimate",
+    "event_date": "1960s",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Sources mix lake area, seasonal extent and land submerged.",
+    "contradictory_evidence": "See evidence.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 254 square miles.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Over 400 square miles of land were submerged",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-016",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1,306 sq km submerged; elsewhere 655 sq km.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1,036 sq km flooded.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-028",
+    "statement": "Around 40,000 displaced Chakma went to India, many in 1964, later resettled in Arunachal Pradesh.",
+    "subject": "Kaptai exodus",
+    "claim_type": "estimate",
+    "event_date": "1964",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Several sources agree on ~40,000.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "over 40,000 Chakma tribals crossed the border into India",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-009",
+        "direction": "supports",
+        "excerpt": "there were around 5,000 Chakma families (consisting of about 40,000 people) who could not resettle themselves",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-029",
+    "statement": "Compensation for Kaptai was inadequate; resettlement land (20,000-22,000 acres) was under 40% of what was flooded.",
+    "subject": "Kaptai compensation",
+    "claim_type": "fact",
+    "event_date": "1960s",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Independent sources agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Compensation for lost land was inadequate",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Resettlement land 20,000-22,000 acres, under 40% of flooded land.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-016",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Promised compensation never delivered.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-030",
+    "statement": "Several authors treat Kaptai as an origin of the conflict: Amnesty says the origin of the problems 'is believed to be' the dam; Harun-or-Rashid calls it the beginning of marginalisation; Jhala situates it in Cold War US-aided development.",
+    "subject": "Kaptai interpretations",
+    "claim_type": "interpretation",
+    "event_date": "1957-1964",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attributed interpretations.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "The origin of the problems in the Chittagong Hill Tracts is believed to be the completion of a dam at Kaptai",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-018",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Dam framed by Cold War alliance with US firms and aid, harming indigenous peoples.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-031",
+    "statement": "During 1971 some influential hill figures supported Pakistan while others felt excluded, creating a perception that hill people opposed independence.",
+    "subject": "1971",
+    "claim_type": "interpretation",
+    "event_date": "1971",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty synthesis.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Some influential figures in the tribal population supported Pakistan while others complained of being excluded from participation in the war of independence.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-032",
+    "statement": "PCJSS alleges killings of hill people by Mukti Bahini forces in December 1971 (e.g. 16 at Panchari, 22 at Kukichara).",
+    "subject": "1971",
+    "claim_type": "allegation",
+    "event_date": "1971-12",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Party's own account, no independent corroboration found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Lists killings at Panchari (5 Dec 1971, 16) and Kukichara (14 Dec 1971, 22) attributed to Mukti Bahini.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-033",
+    "statement": "In February 1972 a hill delegation led by M.N. Larma asked Sheikh Mujibur Rahman for autonomy with a legislature, retention of the 1900 Regulation, continuation of chiefs' offices and a ban on non-hill influx; the demands were rejected.",
+    "subject": "1972 demands",
+    "claim_type": "fact",
+    "event_date": "1972-02",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Amnesty and PCJSS agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "In February 1972, a tribal delegation called on Prime Minister Sheikh Mujibur Rahman to accept four basic demands",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 15 Feb 1972 four-point charter to Mujib.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-034",
+    "statement": "Mohsin, citing a delegation member, reports Mujib advised hill people to adopt Bengali identity; this is a second-hand oral account.",
+    "subject": "1972 demands",
+    "claim_type": "allegation",
+    "event_date": "1972",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single oral source through Mohsin, quoted by Amnesty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Quoting Mohsin: Mujib rejected demands, advising adoption of Bengali identity, citing interview with delegation member.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-022",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Original source of the account (not accessed).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-035",
+    "statement": "PCJSS's founding date is contested: 15 February 1972 or 7 March 1972.",
+    "subject": "PCJSS founding",
+    "claim_type": "fact",
+    "event_date": "1972",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Credible sources disagree.",
+    "contradictory_evidence": "See evidence.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS founded 15 February 1972.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Formed 15 February 1972.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "contradicts",
+        "excerpt": "On 7 March 1972 Manobendra Narayan Larma, together with his bother Bodhi Priyo Larma, formed",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-036",
+    "statement": "On 31 October 1972 the Constituent Assembly adopted an Article 6 amendment that citizens be known as Bengalis; Larma objected that his people had never considered themselves Bengalis and reportedly walked out.",
+    "subject": "1972 Constitution",
+    "claim_type": "fact",
+    "event_date": "1972-10-31",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Translated debate record and legal commentary; walkout from one source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Larma: 'We have never considered ourselves Bengalis'.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Larma proposed 'Bangladeshies' and walked out when amendment adopted.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-037",
+    "statement": "The Constitution adopted on 4 November 1972 made no special provision for the CHT.",
+    "subject": "1972 Constitution",
+    "claim_type": "fact",
+    "event_date": "1972-11-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Multiple sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Constitution adopted 4 November 1972.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "the 1972 Constitution of Bangladesh made no provision for any special status for the Chittagong Hill Tracts.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-038",
+    "statement": "Shanti Bahini, PCJSS's armed wing, was formed in 1972-73 (7 January 1973 per Banglapedia) and became militarily active in the mid-1970s, from early 1976.",
+    "subject": "Shanti Bahini",
+    "claim_type": "fact",
+    "event_date": "1973/1976",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Agreement on period; exact dates vary.",
+    "contradictory_evidence": "Amnesty 2000 says formed 1972.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Declared formed 7 January 1973; began armed operations early 1976.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "did not become militarily active until mid-1970s",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-039",
+    "statement": "Harun-or-Rashid interprets the CHT issue as non-violent under Mujib and turning violent under Zia and Ershad's military regimes with planned settlement.",
+    "subject": "Insurgency causes",
+    "claim_type": "interpretation",
+    "event_date": "1972-1990",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attributed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "the CHT issue did not take a violent form during the Mujib era",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-040",
+    "statement": "About 400,000 Bengali settlers were brought into the CHT through a state-organised transmigration programme in 1979-85 as part of counter-insurgency.",
+    "subject": "Settler programme",
+    "claim_type": "estimate",
+    "event_date": "1979/1985",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Several sources converge, but all trace to Adnan/advocacy estimates; no official figure.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "approximately 400,000 Bengali settlers (`political migrants') were brought in from outside the CHT through a massive transmigration programme during 1979-85",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] At least 400,000 settlers transferred.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Hundreds of thousands resettled 1980-85.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-041",
+    "statement": "Reported incentives to settlers differ: 5 acres and 85 kg rice per family per month (Harun-or-Rashid) or 7.5 acres (PCJSS).",
+    "subject": "Settler programme",
+    "claim_type": "estimate",
+    "event_date": "1979",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Inconsistent figures.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "85 kg rice per family per month16 and 5 acres of land",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] 7.5 acres per family promised.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-042",
+    "statement": "The settlement programme was not made public and hill people were not consulted; Adnan described it as executed with the secrecy of a covert military operation.",
+    "subject": "Settler programme",
+    "claim_type": "fact",
+    "event_date": "1979-1985",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty and Adnan & Dastidar.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "and executed with the precision and secrecy of a covert military operation.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "Paharis were forcibly displaced from their lands by the security forces",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-043",
+    "statement": "An estimated 30-50% of transmigrated settlers left within a few years, replaced by self-propelled migrants.",
+    "subject": "Settler programme",
+    "claim_type": "estimate",
+    "event_date": "1980s",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single study.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "Approximately 30-50 per cent of the Bengali settlers brought in through",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-044",
+    "statement": "Bengali share of CHT population rose from about 3% (1941) to 6% (1951), 12% (1961), 41% (1981) and 49% (1991) per a PCJSS-compiled census table; Amnesty gives 9% (1951), 11.5% (1974), ~34% (1980).",
+    "subject": "Demography",
+    "claim_type": "estimate",
+    "event_date": "1941-1991",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Census-based but compiled by a party; Amnesty figures differ.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "As can be seen, in 1941 Bangali population was only 2.94% as against 97.06% of hill people.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "contradicts",
+        "excerpt": "By 1974, the percentage of the non-tribals had increased to 11.5.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-045",
+    "statement": "Adnan & Dastidar argue land redistribution to settlers was critical in precipitating the conflict; Bhumitra Chakma (2025) frames it as 'right-peopling' demographic engineering.",
+    "subject": "Historiography",
+    "claim_type": "interpretation",
+    "event_date": "1979-1985",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attributed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "were critical in precipitating the ethnic and political conflict in the CHT.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-021",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Resettlement as 'right-peopling' and 'unpeopling' pathways to territorial control.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-046",
+    "statement": "On or about 25 March 1980 at Kaukhali (Kalampati), Rangamati, the army reportedly fired on lined-up unarmed villagers after an ambush reportedly killed 22 soldiers.",
+    "subject": "Kaukhali 1980",
+    "claim_type": "allegation",
+    "event_date": "1980-03-25",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty reports it; Adnan & Dastidar date a Kaukhali massacre to 1979; primary investigations not found.",
+    "contradictory_evidence": "Adnan & Dastidar list Kaukhali massacre in 1979.",
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "The army retaliated by deliberately firing on two groups of unarmed tribal people killing a number of villagers after they were ordered to line up.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "contradicts",
+        "excerpt": "Longadu and Kaukhali in 1979",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-047",
+    "statement": "Kaukhali death toll estimates from tribal sources range from 50 to over 200; no official figure located.",
+    "subject": "Kaukhali 1980",
+    "claim_type": "estimate",
+    "event_date": "1980",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Only estimates.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "estimates from tribal sources vary from 50 to over 200.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-048",
+    "statement": "Official figures cited by Amnesty put insurgency deaths at more than 8,500 including about 2,500 civilians.",
+    "subject": "Casualties",
+    "claim_type": "official_statement",
+    "event_date": "1976-1997",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Official source not seen; repeated by Amnesty and press.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "Official figures indicate that more than 8,500 rebels, soldiers and civilians have been killed",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Insurgency claimed more than 8,500 lives.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-049",
+    "statement": "M.N. Larma was killed on 10 November 1983 in intra-party conflict; the movement split into Larma and Priti factions.",
+    "subject": "1983 split",
+    "claim_type": "fact",
+    "event_date": "1983-11-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Multiple sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Assassinated 10 Nov 1983; split into Larma and Preeti factions.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Assassinated 10 November 1983.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "killed in an intra-party conflict in 1983.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-050",
+    "statement": "The Priti faction surrendered on 29 April 1985; about 300 fighters accepted a rehabilitation package.",
+    "subject": "1985 surrender",
+    "claim_type": "fact",
+    "event_date": "1985-04-29",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Preeti group surrendered 29 April 1985.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "resulted in the surrender of some 300 \"Priti Faction\" fighters",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-051",
+    "statement": "Talks with the Ershad government (six rounds per PCJSS) were followed by the 1989 creation of three elected district councils with two-thirds hill majorities and hill chairs.",
+    "subject": "1985-1989 talks",
+    "claim_type": "fact",
+    "event_date": "1985-1989",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty and PCJSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Six rounds with Ershad government.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "resulted in the establishment of three district elected councils",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-052",
+    "statement": "Amnesty reported massacres in 1986 and tens of thousands of hill people sought refuge in India, especially 1980-early 1990s.",
+    "subject": "1986 refugees",
+    "claim_type": "fact",
+    "event_date": "1986",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty and Adnan & Dastidar.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "tens of thousands of Pahari people sought refuge in India.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-015",
+        "direction": "supports",
+        "excerpt": "in Khagrachhari, Dighinala and Panchhari in 1986",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-053",
+    "statement": "In May 1989 at Langadu VDP members reportedly killed hill villagers in reprisal; the government called it a spontaneous outburst and said 39 were charged.",
+    "subject": "Langadu 1989",
+    "claim_type": "allegation",
+    "event_date": "1989-05",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty report including government response.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-011",
+        "direction": "supports",
+        "excerpt": "In May 1989 members of the Village Defence Party (VDP) were reported to have tortured and killed non-combatant tribal villagers in Langadu",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-054",
+    "statement": "On 10 April 1992 at Logang cluster village, Panchari, Khagrachhari, villagers were killed and houses burned; Amnesty reported settlers with VDP and Ansars as attackers, while officials described a fight sparked by Shanti Bahini.",
+    "subject": "Logang 1992",
+    "claim_type": "allegation",
+    "event_date": "1992-04-10",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Killings acknowledged by officials; responsibility disputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-011",
+        "direction": "supports",
+        "excerpt": "Bengali settlers together with the Village Defence Party (VDP), a civilian force with official status, and the paramilitary Ansars to attack Logong at around noon on 10 April 1992.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-055",
+    "statement": "Logang death toll claims range from 12-13 (official/defence) through 138 bodies seen by the district council chairman, 'more than 200' (visitors' joint statement), 'hundreds' (Amnesty reports) to over 1,000 (indigenous organisations).",
+    "subject": "Logang 1992",
+    "claim_type": "estimate",
+    "event_date": "1992-04-10",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Amnesty could not verify.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-011",
+        "direction": "supports",
+        "excerpt": "Offical statements about the incident refer to 13 dead and 14 missing.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-011",
+        "direction": "supports",
+        "excerpt": "Logong where he saw 138 bodies ready for cremation.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-040",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Organisations say over 1,000 killed.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-056",
+    "statement": "No Logang inquiry report has been published.",
+    "subject": "Logang 1992",
+    "claim_type": "fact",
+    "event_date": "1992-2010",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Press report of demands; inquiry existence not confirmed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-040",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No investigation report was published in 18 years.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Trials still demanded in 2016.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-057",
+    "statement": "PCJSS declared a unilateral ceasefire in August 1992 (10 Aug per PCJSS) which held until the Accord; the Khaleda Zia government formed a committee in July 1992 (13 rounds per PCJSS).",
+    "subject": "1992 ceasefire",
+    "claim_type": "fact",
+    "event_date": "1992-08-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Amnesty and PCJSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "In August 1992, PCJSS declared a unilateral cease-fire for three months which remained in force indefinitely until the signing of the peace accord.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 10 Aug 1992 ceasefire; 13 rounds with BNP government.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-058",
+    "statement": "On 17 November 1993 at Naniarchar, Rangamati, Hill Students' Council demonstrators were killed; Amnesty reported army firing and settler attacks, while the government said rival student groups clashed and police fired in self-defence.",
+    "subject": "Naniarchar 1993",
+    "claim_type": "allegation",
+    "event_date": "1993-11-17",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Both accounts recorded by Amnesty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-012",
+        "direction": "supports",
+        "excerpt": "the army appears to have perpetrated the killings.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-012",
+        "direction": "contradicts",
+        "excerpt": "\"at least 15 people were killed and scores injured when two rival student groups",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-059",
+    "statement": "Naniarchar death toll: government 13 then 20; media ~23; local rights groups ~30; Amnesty list of 29 hill dead.",
+    "subject": "Naniarchar 1993",
+    "claim_type": "estimate",
+    "event_date": "1993-11-17",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Evolving figures.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-012",
+        "direction": "supports",
+        "excerpt": "Amnesty International has obtained a list of 29 dead tribal persons",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-060",
+    "statement": "A one-person inquiry under retired judge Habibur Rahman was announced for Naniarchar; its findings were not known by February 1994.",
+    "subject": "Naniarchar 1993",
+    "claim_type": "fact",
+    "event_date": "1993-11-18",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-012",
+        "direction": "supports",
+        "excerpt": "one-person inquiry commission under retired Supreme Court judge Habibur Rahman",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-061",
+    "statement": "Kalpana Chakma, Hill Women's Federation organizer, was abducted on 12 June 1996 by men believed to be security personnel; the inquiry report was not made public.",
+    "subject": "1996 abduction",
+    "claim_type": "allegation",
+    "event_date": "1996-06-12",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty; attribution not judicially established.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Abducted 12 June 1996 by plain-clothed personnel believed to be from nearby army camp; inquiry findings not public.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-062",
+    "statement": "Refugee repatriation from Tripura began under a 1994 agreement; after a 9 March 1997 agreement all some 64,000 refugees returned.",
+    "subject": "Refugees",
+    "claim_type": "fact",
+    "event_date": "1994-1998",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "All of the tribal refugees in the Indian state of Tripura - some 64,000 people - have returned",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-063",
+    "statement": "The Hasina government formed a National Committee chaired by the Chief Whip (Abul Hasnat Abdullah) in October 1996; talks began December 1996 (seven rounds per PCJSS).",
+    "subject": "Negotiations",
+    "claim_type": "fact",
+    "event_date": "1996",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Amnesty, BSS, PCJSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "established a committee in October that year chaired by the Chief Whip",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Abdullah, then chief whip, signed for government.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-064",
+    "statement": "The Accord was signed on 2 December 1997 between the National Committee and PCJSS, signed by Abul Hasnat Abdullah and J.B. (Santu) Larma.",
+    "subject": "1997 Accord",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text plus multiple sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-003",
+        "direction": "supports",
+        "excerpt": "a Regional Council will",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Signed 2 Dec 1997 by Abdullah and Santu Larma.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-065",
+    "statement": "The Accord recognised the CHT as a 'tribe-inhabited region' and provided for a Regional Council, strengthened Hill District Councils and a Land Commission headed by a retired justice.",
+    "subject": "1997 Accord",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-003",
+        "direction": "supports",
+        "excerpt": "Both the parties, having considered the Chittagong Hill Tracts region as a tribe-inhabited region",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-003",
+        "direction": "supports",
+        "excerpt": "A Commission (Land Commission) shall be constituted",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-066",
+    "statement": "Arms surrender began 10 February 1998 at Khagrachhari (planned for 9 Feb); about 2,000 fighters had surrendered by 5 March 1998, versus ~2,500 'regulars' projected.",
+    "subject": "1998 surrender",
+    "claim_type": "fact",
+    "event_date": "1998-02-10",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Date corroborated; numbers vary.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "about 2,000 PCJSS fighters surrendered their arms to the government by 5 March 1998",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Rebels surrendered 'yesterday' (10 Feb 1998).",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Planned 9 Feb; about 2,500 regulars expected.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-067",
+    "statement": "The BNP opposition rejected the Accord and staged protests; Hill Students' Council, Hill People's Council and Hill Women's Federation challenged PCJSS's right to sign.",
+    "subject": "Accord opposition",
+    "claim_type": "fact",
+    "event_date": "1997-1999",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-013",
+        "direction": "supports",
+        "excerpt": "The BNP has on occasions staged street protests against the peace accord",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-068",
+    "statement": "The CHT Regional Council Act (Act 12 of 1998) was enacted in May 1998.",
+    "subject": "1998 RC Act",
+    "claim_type": "fact",
+    "event_date": "1998-05",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Text not readable; title/number from listing.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-045",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Listed as Act No. 12 of 1998 on bdlaws.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-069",
+    "statement": "UPDF was formed in 1998 by opponents of the Accord seeking full autonomy (26 December 1998 per secondary sources).",
+    "subject": "UPDF",
+    "claim_type": "fact",
+    "event_date": "1998-12-26",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One accessed source plus search-only references.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF formed in 1998 by accord opponents.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-070",
+    "statement": "The Land Dispute Settlement Commission Act 2001 was amended in 2016; PCJSS says the Commission resolved no disputes in 27 years.",
+    "subject": "Land Commission",
+    "claim_type": "fact",
+    "event_date": "2001/2016",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "IDEA plus PCJSS claim.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-038",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Statutory basis 2001 Act as amended 2016.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS: no land disputes resolved in 27 years.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-071",
+    "statement": "The Regulation was amended by Act 38 of 2003, separating civil judicial functions.",
+    "subject": "2003 amendment",
+    "claim_type": "fact",
+    "event_date": "2003",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Official text footnotes.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Footnotes record 2003 Amendment Act No. 38 changes to ss.2, 7, 8, 10.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-072",
+    "statement": "On 13 April 2010 the High Court declared the Regional Council Act 1998 unconstitutional as violating the unitary state, while holding the Accord legal; the ruling was stayed and appeals remain pending.",
+    "subject": "2010 HC ruling",
+    "claim_type": "fact",
+    "event_date": "2010-04-13",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "News report; stay known from search summaries.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] RC Act unconstitutional for violating the unitary state; accord legal.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-047",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Stayed 15 April 2010; appeals pending.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-073",
+    "statement": "The 2011 Fifteenth Amendment recognised 'tribes, minor races, ethnic sects and communities' (Article 23A) rather than indigenous peoples.",
+    "subject": "2011 amendment",
+    "claim_type": "fact",
+    "event_date": "2011-06",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "IDEA and Harun-or-Rashid.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-038",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Article 23A wording.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-010",
+        "direction": "supports",
+        "excerpt": "(Fifteenth Amendment, June 2011)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-074",
+    "statement": "On 22 November 2016 the Appellate Division set aside the High Court's 'dead law' observation, holding the 1900 Regulation in force.",
+    "subject": "2016 judgment",
+    "claim_type": "fact",
+    "event_date": "2016-11-22",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary judgment.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-002",
+        "direction": "supports",
+        "excerpt": "observation that Regulation 1 of 1900 is a dead law.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-075",
+    "statement": "Implementation counts conflict: government 48/72 (2016) and 65/72 (2026); PCJSS 26 (2016) and about two-thirds unimplemented (2026).",
+    "subject": "Accord implementation",
+    "claim_type": "official_statement",
+    "event_date": "2016/2026",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Both parties' statements verified as said; content disputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Govt 48; PCJSS 26.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 65 fully, 3 partial, 4 in progress.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-032",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] PCJSS: two-thirds not fully implemented.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-076",
+    "statement": "In September 2024 violence in Khagrachhari and Rangamati after a mob killing of a Bengali youth left four dead; Section 144 was imposed.",
+    "subject": "2024 violence",
+    "claim_type": "fact",
+    "event_date": "2024-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One national outlet; tolls varied.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-035",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Four dead; Section 144; 102 shops burned at Dighinala.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-077",
+    "statement": "Three committees formed on 10 September 2026 to reassess the Accord; Home Minister says reassessment was a BNP pledge; PCJSS says they sideline the councils.",
+    "subject": "2026 committees",
+    "claim_type": "official_statement",
+    "event_date": "2026-09-10",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single newspaper report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Committees; Home Minister and PCJSS positions.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-078",
+    "statement": "A state-security narrative (Maj Gen retd Akbar) holds that military pressure brought insurgents to negotiate and the Accord resembles 'one country, two systems'.",
+    "subject": "Historiography",
+    "claim_type": "interpretation",
+    "event_date": "1989-2026",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Opinion without evidence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Military dominance led to talks; accord one-sided.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-079",
+    "statement": "Allegations that India's R&AW backed Shanti Bahini after 1975 rest on Bhaumik's interview-based book and are not officially confirmed.",
+    "subject": "Foreign backing allegation",
+    "claim_type": "allegation",
+    "event_date": "1975-1990",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Single book via news report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Book claims R&AW support after 1975 coup.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-080",
+    "statement": "Van Schendel argues the 'Jumma' identity emerged through state formation; Bhumitra Chakma (2010) characterises state policy as ethnocide.",
+    "subject": "Historiography",
+    "claim_type": "interpretation",
+    "event_date": "1992/2010",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Abstract-level only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Questions 'twelve distinct tribes' picture.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HIST-020",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Ethnocide from nation-building, autonomy demand, militarised response.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HIST-081",
+    "statement": "A Bengali-residents' forum (CHT Citizens' Forum) demanded amendment of Accord provisions it calls unconstitutional and discriminatory.",
+    "subject": "Settler perspective",
+    "claim_type": "interpretation",
+    "event_date": "2024-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Report of roundtable.",
+    "contradictory_evidence": null,
+    "assessed_by": "A01",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Demand to amend provisions contradicting Constitution.",
+        "page_reference": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,1988 @@
+[
+  {
+    "claim_id": "CLM-ORG-001",
+    "statement": "PCJSS's own history page states the party was formed on 15 February 1972 under M.N. Larma.",
+    "subject": "PCJSS founding",
+    "claim_type": "official_statement",
+    "event_date": "1972-02-15",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as PCJSS's statement only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-001",
+        "direction": "supports",
+        "excerpt": "Parbatya Chattagram Jana Samhati Samiti (PCJSS) on 15 February 1972 under the leadership of M. N. Larma.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-002",
+    "statement": "PCJSS's founding date is contested: 15 Feb 1972 (PCJSS), 15 Feb 1973 (Banglapedia), 1972 with first conference 24 June 1972 (Wikipedia).",
+    "subject": "PCJSS founding",
+    "claim_type": "fact",
+    "event_date": "1972/1973",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "No primary founding document retrieved.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 15 February 1972.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Founded 15 February 1973.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-008",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Infobox 1972; body 15 February 1973.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-003",
+    "statement": "Banglapedia dates the Shanti Bahini's formation to 1973 (declared 7 January 1973), with operations from 1976.",
+    "subject": "Shanti Bahini",
+    "claim_type": "fact",
+    "event_date": "1973-01-07",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two Banglapedia entries agree; PCJSS gives no date.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-007",
+        "direction": "supports",
+        "excerpt": "was declared to have been formed on 7 January 1973",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Formed 1973; operations from 1976.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-004",
+    "statement": "PCJSS/Shanti Bahini split into Larma and Priti (Preeti) groups, the latter led by Priti Kumar Chakma; dated 24 Oct 1982 (Banglapedia PCJSS entry) or after Larma's death in 1983 (Shanti Bahini entry).",
+    "subject": "Larma-Priti split",
+    "claim_type": "fact",
+    "event_date": "1982/1983",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Factions agreed; date conflicts.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Split 24 October 1982 into Larma group and Priti Group.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-007",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Split after Larma's death.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-005",
+    "statement": "M.N. Larma was killed on 10 November 1983; Banglapedia attributes the killing to the rival group.",
+    "subject": "M.N. Larma",
+    "claim_type": "fact",
+    "event_date": "1983-11-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Two entries agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "supports",
+        "excerpt": "by the rival group on 10 November 1983",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-007",
+        "direction": "supports",
+        "excerpt": "his assassination on 10 November 1983",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-1983-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-006",
+    "statement": "Most of the Priti group surrendered on 29 April 1985 (236 members per one entry).",
+    "subject": "Priti group",
+    "claim_type": "fact",
+    "event_date": "1985-04-29",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two entries agree on April 1985.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-007",
+        "direction": "supports",
+        "excerpt": "Most of the leaders and members of the Shanti Bahini belonging to Preeti group surrendered to the government on 29 April 1985.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-1985-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-007",
+    "statement": "J.B. (Santu) Larma succeeded his brother; Banglapedia says he was elected PCJSS president in 1985.",
+    "subject": "PCJSS leadership",
+    "claim_type": "fact",
+    "event_date": "1983/1985",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Succession agreed; year uncertain.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-007",
+        "direction": "supports",
+        "excerpt": "Bodhipriya Larma, field commander of the Shanti Bahini, was elected president of Jana-Samhati Samiti (1985)",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Santu Larma assumed leadership.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-008",
+    "statement": "The CHT Accord was signed on 2 December 1997 between the Government and PCJSS.",
+    "subject": "1997 Accord",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Agreed by all sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-006",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Signed 2 December 1997.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-001",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Signed 2 December 1997 between government and PCJSS.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-009",
+    "statement": "A four-phase Shanti Bahini arms surrender was announced to begin at Khagrachhari stadium on 9 Feb 1998, Santu Larma leading 600 fighters first, ending 28 Feb; about 2,500 regulars expected.",
+    "subject": "Disarmament",
+    "claim_type": "official_statement",
+    "event_date": "1998-01-15",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Pre-event plan only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-012",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Phases on 9, 16, 22 and 28 February; about 2,500 regulars expected.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-1998-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-010",
+    "statement": "Retrieved sources do not establish the first ceremony date (9 or 10 Feb 1998) or totals surrendered.",
+    "subject": "Disarmament",
+    "claim_type": "fact",
+    "event_date": "1998-02",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "No post-event record opened.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-012",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Totals not disclosed.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-1998-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-011",
+    "statement": "After the Accord the Shanti Bahini disbanded and PCJSS became a mainstream party campaigning for implementation.",
+    "subject": "PCJSS",
+    "claim_type": "fact",
+    "event_date": "1998",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Reference and party agree; rivals allege continued armed members.",
+    "contradictory_evidence": "CLM-ORG-046",
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-008",
+        "direction": "supports",
+        "excerpt": "emerged as a mainstream political party",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Demands full implementation.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-012",
+    "statement": "PCJSS's 2 Dec 2026 statement says two-thirds of Accord provisions are unfulfilled (HDC: 16 of 35 implemented, 4 partly, 15 not).",
+    "subject": "PCJSS stance",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said; government disputes.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-002",
+        "direction": "supports",
+        "excerpt": "two-thirds of its provisions remain unfulfilled.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-013",
+    "statement": "PCJSS states only 101 of 545 temporary camps were withdrawn and 17 new camps set up since 2023-24, some for anti-KNF operations.",
+    "subject": "PCJSS stance",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Figures not independently confirmed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 101 of 545 camps withdrawn; 17 new camps.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-014",
+    "statement": "PCJSS's 2025 report attributes 33 incidents incl. 3 killings to 'army-sponsored' groups, naming UPDF (Prasit).",
+    "subject": "PCJSS vs UPDF",
+    "claim_type": "allegation",
+    "event_date": "2025",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Interested party; UPDF denies.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 33 incidents, 122 people, 3 killings.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-015",
+    "statement": "PCJSS's Jan-Jun 2026 report attributes 12 of 57 incidents to 'army-created armed terrorist groups', including KNF.",
+    "subject": "PCJSS allegations",
+    "claim_type": "allegation",
+    "event_date": "2026-06",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Party figures.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-003",
+        "direction": "supports",
+        "excerpt": "Out of 57 incidents, 12 were perpetrated by army-created armed terrorist groups",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-016",
+    "statement": "The allegation that the army created/sponsors UPDF (and KNF) is unsupported by documentary evidence found.",
+    "subject": "State sponsorship",
+    "claim_type": "allegation",
+    "event_date": "1998-2026",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Allegation only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-003",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Army unleashed these groups.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Military allegedly helped create UPDF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-017",
+    "statement": "Before the Feb 2026 election PCJSS announced participation, UPDF would contest, PCJSS (MN Larma) would field no party candidates.",
+    "subject": "Elections",
+    "claim_type": "official_statement",
+    "event_date": "2025-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single pre-election report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-056",
+        "direction": "supports",
+        "excerpt": "If elections are held, the JSS will take part.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-056",
+        "direction": "supports",
+        "excerpt": "We may support an individual candidate, but not a party.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-018",
+    "statement": "UPDF was announced after a Dhaka conference on 25-26 Dec 1998 by members of PCP, PGP and HWF.",
+    "subject": "UPDF founding",
+    "claim_type": "official_statement",
+    "event_date": "1998-12-26",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Party and reference agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Conference 25-26 December 1998.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Founded 26 December 1998, Prasit Khisa convener.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-1998-ORG-02"
+  },
+  {
+    "claim_id": "CLM-ORG-019",
+    "statement": "UPDF's founding declaration called the JSS politically bankrupt for signing the Accord.",
+    "subject": "UPDF",
+    "claim_type": "official_statement",
+    "event_date": "1998-12",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Quoted by party member; original not retrieved.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-014",
+        "direction": "supports",
+        "excerpt": "has become completely politically bankrupt by signing an accord and surrendering to the ruling Awami League government",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-020",
+    "statement": "UPDF seeks a 'fully autonomous' Hill Tracts by peaceful, democratic means.",
+    "subject": "UPDF aims",
+    "claim_type": "official_statement",
+    "event_date": "1998-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Party site not reachable.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Fully autonomous Hill Tracts through peaceful and democratic means.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-021",
+    "statement": "Prasit Bikash Khisa was founding convener and has been UPDF president since Nov 2006.",
+    "subject": "UPDF leadership",
+    "claim_type": "fact",
+    "event_date": "2006-11",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "2006 date from one source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Elected president November 2006.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-013",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF chief Prasit Bikash Khisha.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-022",
+    "statement": "Accounts of UPDF's founders differ: civic organisations (UPDF) vs young Shanti Bahini guerrillas (Al Jazeera).",
+    "subject": "UPDF founding",
+    "claim_type": "fact",
+    "event_date": "1998",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Not reconciled.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCP, PGP, HWF members.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-013",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Young guerrilla fighters formed UPDF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-023",
+    "statement": "In June 2022 UPDF submitted a 66-page peace proposal via a facilitator; the ministry said it had no formal receipt.",
+    "subject": "UPDF proposal",
+    "claim_type": "fact",
+    "event_date": "2022-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-013",
+        "direction": "supports",
+        "excerpt": "If it is not come to us through formal channel, we cannot comment on it.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-024",
+    "statement": "UPDF says it contested the 2001, 2008, 2014 and 2018 elections.",
+    "subject": "UPDF elections",
+    "claim_type": "official_statement",
+    "event_date": "2025-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Leader's statement.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-056",
+        "direction": "supports",
+        "excerpt": "As a democratic party, the UPDF contested the parliamentary elections held in 2001, 2008, 2014 and 2018.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-025",
+    "statement": "A UPDF vice-president rejected the BNP manifesto on 7 Feb 2026.",
+    "subject": "UPDF 2026",
+    "claim_type": "official_statement",
+    "event_date": "2026-02-07",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Sympathetic outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-015",
+        "direction": "supports",
+        "excerpt": "The root cause of the Chittagong Hill Tracts problem is not economic underdevelopment.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-026",
+    "statement": "UPDF's 2025 rights report alleged 13 extrajudicial killings and 71 abductions and sought UN-led investigation.",
+    "subject": "UPDF allegations",
+    "claim_type": "official_statement",
+    "event_date": "2026-01-08",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Content unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-016",
+        "direction": "supports",
+        "excerpt": "preferably through the United Nations",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-027",
+    "statement": "UPDF denies armed activity, extortion and abduction.",
+    "subject": "UPDF denials",
+    "claim_type": "official_statement",
+    "event_date": "2026-06-26",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Standing denial.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-024",
+        "direction": "supports",
+        "excerpt": "a movement for political rights",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-028",
+    "statement": "The Army blamed UPDF and affiliates for the Sept 2025 Khagrachhari unrest, calling it an orchestrated conspiracy.",
+    "subject": "Khagrachhari 2025",
+    "claim_type": "official_statement",
+    "event_date": "2025-09-28",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said; contested.",
+    "contradictory_evidence": "CLM-ORG-029",
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-046",
+        "direction": "supports",
+        "excerpt": "part of a larger, orchestrated conspiracy",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2025-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-029",
+    "statement": "PCJSS alleges settlers 'backed by the army' attacked Guimara on 28 Sept 2025, three Jumma killed.",
+    "subject": "Khagrachhari 2025",
+    "claim_type": "allegation",
+    "event_date": "2025-09-28",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Contradicts Army account.",
+    "contradictory_evidence": "CLM-ORG-028",
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-004",
+        "direction": "supports",
+        "excerpt": "backed by the army",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2025-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-030",
+    "statement": "The CHT adviser said six 'Jumma Chhatra Janata' representatives were UPDF members; they and UPDF denied it.",
+    "subject": "UPDF/students",
+    "claim_type": "official_statement",
+    "event_date": "2025-09-29",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Claim and denials on record.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-047",
+        "direction": "supports",
+        "excerpt": "all six are from the UPDF",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-047",
+        "direction": "contradicts",
+        "excerpt": "deliberate, insulting, and baseless",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-031",
+    "statement": "ISPR alleged UPDF fired on tourists and law enforcement in Sajek (Oct 2026); no UPDF response reported.",
+    "subject": "UPDF/Army",
+    "claim_type": "official_statement",
+    "event_date": "2026-10-22",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Single official release.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-048",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF members opened fire on tourists and law enforcement in Sajek.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-032",
+    "statement": "ISPR announced an operation against 'UPDF (main faction)' in Rangamati on 24 June 2025.",
+    "subject": "UPDF/Army",
+    "claim_type": "fact",
+    "event_date": "2025-06-24",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Official announcement.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-049",
+        "direction": "supports",
+        "excerpt": "An operation against the UPDF (main faction) began at 4am",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-033",
+    "statement": "RAB arrested a UPDF central leader in 2019 over six 2018 Naniarchar killings; UPDF denied involvement.",
+    "subject": "UPDF",
+    "claim_type": "fact",
+    "event_date": "2019-02-24",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attribution is allegation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-022",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF denied involvement.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-034",
+    "statement": "PCJSS (MN Larma) founding is contested: 2007 reformist breakaway (BenarNews, Wikipedia) vs 2010 split (ICM), with ICM listing a separate 2007 'PCJSS-Reformation'.",
+    "subject": "PCJSS (MNL)",
+    "claim_type": "fact",
+    "event_date": "2007/2010",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Depends on counting of reformist group.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Formed 2007.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Formed 2007.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-018",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] 2007 Reformation; 2010 MN Larma split.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-017",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] 2010 split.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2010-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-035",
+    "statement": "Dissidents formed a counter convening committee (Rupayan Dewan convener, Sudha Sindhu Khisa joint convener).",
+    "subject": "PCJSS (MNL)",
+    "claim_type": "fact",
+    "event_date": "2010",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Snippet only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-058",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Counter convening committee formed.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-036",
+    "statement": "BenarNews reports UPDF actively supported the PCJSS (MN Larma) breakaway.",
+    "subject": "Alignments",
+    "claim_type": "allegation",
+    "event_date": "2007",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF actively supported it.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-037",
+    "statement": "By 2018 PCJSS (MN Larma) and UPDF (Democratic) were described as allied.",
+    "subject": "Alignments",
+    "claim_type": "fact",
+    "event_date": "2018",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Press, 'allegedly allied'.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Shaktimaan Chakma of JSS (MN Larma) was Barma's ally.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Allegedly allied.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-038",
+    "statement": "UPDF (Democratic) broke away in November 2017 under Tapan Jyoti Chakma (Barma).",
+    "subject": "UPDF-D",
+    "claim_type": "fact",
+    "event_date": "2017-11",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Three sources agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-019",
+        "direction": "supports",
+        "excerpt": "broke away under Tapan Jyoti Chakma alias Barma in November last year",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] November 2017.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2017-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-039",
+    "statement": "On 3 May 2018 a PCJSS (MNL) vice-president/upazila chairman was shot dead; on 4 May five, including Tapan Jyoti Chakma, were shot dead en route to his funeral in Naniarchar.",
+    "subject": "Naniarchar 2018",
+    "claim_type": "fact",
+    "event_date": "2018-05-04",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Independent reports agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-020",
+        "direction": "supports",
+        "excerpt": "Five people were shot dead while three others sustained bullet wounds.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2018-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-040",
+    "statement": "Responsibility for the May 2018 killings is disputed; no court finding located.",
+    "subject": "Naniarchar 2018",
+    "claim_type": "fact",
+    "event_date": "2018-05",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Rival accusations only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-020",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Unknown miscreants.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-022",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Rival accusations and UPDF denial.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2018-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-041",
+    "statement": "A UPDF (Democratic) coordinator was shot dead in Panchhari on 27 Mar 2026; UPDF-D blamed UPDF, which denied it.",
+    "subject": "Killings 2026",
+    "claim_type": "fact",
+    "event_date": "2026-03-27",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "Denied.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-023",
+        "direction": "supports",
+        "excerpt": "This happened due to internal issues within their own group.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-003",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS attributes it to UPDF (Prasit).",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2026-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-042",
+    "statement": "ICM partial data: 623 killed in factional clashes, Accord to 19 Dec 2021 (318 UPDF, 203 PCJSS, 86 PCJSS-MNL, 10 UPDF-D, 6 Reformation).",
+    "subject": "Casualties",
+    "claim_type": "estimate",
+    "event_date": "1997-2021",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single compiler, partial.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 623 killed, breakdown as stated.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-043",
+    "statement": "ICM updated count: 627 to 28 Aug 2022.",
+    "subject": "Casualties",
+    "claim_type": "estimate",
+    "event_date": "1997-2022",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Same compiler.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-018",
+        "direction": "supports",
+        "excerpt": "627 people have been killed in the Chittagong Hill Tracts (CHT) in such fratricidal clashes",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-044",
+    "statement": "Law-enforcement data cited by ICM: 670 killed since the Accord (480 ethnic minority, 190 Bengali).",
+    "subject": "Casualties",
+    "claim_type": "estimate",
+    "event_date": "1997-2021",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Second-hand.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 670 killed including 480 ethnic minority and 190 Bengalis.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-045",
+    "statement": "Home Minister told Parliament (11 Nov 2026) armed groups killed 308 civilians and 8 security personnel in five years; 471 extortion incidents.",
+    "subject": "Official figures",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said; not broken down by group.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-050",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 308 civilians, 8 security personnel, 471 extortion incidents.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 97 attacks on security forces.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-046",
+    "statement": "The Ex-Forces Association alleged 120 killed in UPDF-JSS infighting in a year and Tk 1,000-1,200 crore annual extortion.",
+    "subject": "Extortion",
+    "claim_type": "allegation",
+    "event_date": "2026-08-12",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "No methodology.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-051",
+        "direction": "supports",
+        "excerpt": "Everyone in the government knows about this extortion, but no action has been taken.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-047",
+    "statement": "In 2018 security sources described extortion as the main driver of factional violence.",
+    "subject": "Extortion",
+    "claim_type": "allegation",
+    "event_date": "2018-05",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Unnamed sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-019",
+        "direction": "supports",
+        "excerpt": "fighting each other only for narrow self-interest rather than ideological issues",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-048",
+    "statement": "Unnamed intelligence sources estimated BDT 3-4 billion collected yearly by factions.",
+    "subject": "Extortion",
+    "claim_type": "estimate",
+    "event_date": "2021",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "No method.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] BDT 3-4 billion yearly.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-049",
+    "statement": "A UPDF youth-wing central vice-president was shot dead in Rangamati on 17 Apr 2026; UPDF blamed JSS, which denied it.",
+    "subject": "Killings 2026",
+    "claim_type": "fact",
+    "event_date": "2026-04-17",
+    "verification_status": "disputed_attribution",
+    "confidence": "low",
+    "confidence_rationale": "Search summaries only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF blamed JSS; JSS denied.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2026-ORG-02"
+  },
+  {
+    "claim_id": "CLM-ORG-050",
+    "statement": "A UPDF-JSS gunfight was reported in Guimara on 26 June 2026; police alleged the detained UPDF organiser led extortion.",
+    "subject": "Violence 2026",
+    "claim_type": "fact",
+    "event_date": "2026-06-26",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Police and security sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-024",
+        "direction": "supports",
+        "excerpt": "has several cases pending against him",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-051",
+    "statement": "EUAA records 2024-25 kidnappings attributed to UPDF (denied) and killings of UPDF members.",
+    "subject": "Violence 2024-25",
+    "claim_type": "fact",
+    "event_date": "2024-2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Compilation of press.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-027",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Kidnappings attributed to UPDF, which denied.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-052",
+    "statement": "KNF origins conflict: KNDO NGO founded 2012 by Nathan Bawm, renamed KNF 2018, logo 2008 (UNB) vs KCNDO 2008, KNV 2016, KNF 2020 (Wikipedia).",
+    "subject": "KNF origins",
+    "claim_type": "fact",
+    "event_date": "2008-2020",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "No founding document.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KNDO 2012; KNF 2018; logo 2008.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-009",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] 2008 KCNDO; 2016 KNV; 2020 KNF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-053",
+    "statement": "KNF went public on Facebook in 2022, claiming six communities and demanding a separate state of nine upazilas of Rangamati and Bandarban.",
+    "subject": "KNF demands",
+    "claim_type": "fact",
+    "event_date": "2022",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Several sources agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Separate state of nine upazilas announced on Facebook in 2022.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Claimed six ethnic groups.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-054",
+    "statement": "KNF proposed a Kuki-Chin Territorial Council and later sought autonomy for seven upazilas outside HDC/Regional Council jurisdiction.",
+    "subject": "KNF demands",
+    "claim_type": "official_statement",
+    "event_date": "2023-2024",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Newspaper summary.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KTC for seven upazilas.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-055",
+    "statement": "KNA, KNF's armed wing, active since 2022; KNF claims 3,000+, other estimates 50-60.",
+    "subject": "KNA",
+    "claim_type": "estimate",
+    "event_date": "2022-2024",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Self-claim vs estimate.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] KNF claims over 3,000; estimates 50-60.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-056",
+    "statement": "Bawm Social Council leaders deny community links to KNF and in Dec 2026 demanded the hostages' release.",
+    "subject": "Bawm and KNF",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-07",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Directly quoted.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-044",
+        "direction": "supports",
+        "excerpt": "ordinary Bawm people should not be held responsible for the KNF's activities.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-057",
+    "statement": "RAB alleged (4 Nov 2022) JAFHS gave KNF Tk 17 lakh for weapons and trained with KNF support.",
+    "subject": "KNF-JAFHS",
+    "claim_type": "official_statement",
+    "event_date": "2022-11-04",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said; content unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Tk 17 lakh given to KNF, RAB said.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2022-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-058",
+    "statement": "The alleged KNF-JAFHS payment-for-training arrangement rests on RAB statements only.",
+    "subject": "KNF-JAFHS",
+    "claim_type": "allegation",
+    "event_date": "2022",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Single agency.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-039",
+        "direction": "supports",
+        "excerpt": "providing military training to members of Jama'atul Ansar Fil Hindal Sharqiya in exchange for money",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-057",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Monthly payment deal, RAB says.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2022-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-059",
+    "statement": "Law enforcement say the link arose from a Dhaka University friendship of Nathan Bawm and a JAFHS founder.",
+    "subject": "KNF-JAFHS",
+    "claim_type": "allegation",
+    "event_date": "2026-12-05",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Unattributed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Friendship from Dhaka University.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-060",
+    "statement": "KNF's legal status is unclear: AFP says outlawed 2023; the Accord monitoring committee called it terrorist in Aug 2023; no gazette located.",
+    "subject": "KNF status",
+    "claim_type": "fact",
+    "event_date": "2023",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "No legal citation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Outlawed in 2023.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-036",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Called a terrorist organization Aug 2023.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-061",
+    "statement": "Talks with KNF began 29 May 2023; an 18-member Peace Establishment Committee under BHDC chairman Kyaw Shwe Hla Marma formed 9 June 2023 (29 May per Borderlens).",
+    "subject": "KNF talks",
+    "claim_type": "fact",
+    "event_date": "2023-05-29",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Date differs.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Committee formed 9 June 2023.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-033",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Formed May 29, 2023.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2023-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-062",
+    "statement": "KNF agreed to keep peace in a virtual meeting (July 2023); direct talks 5 Nov 2023 and 5 Mar 2024; two MoUs.",
+    "subject": "KNF talks",
+    "claim_type": "fact",
+    "event_date": "2023-2024",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Multiple outlets.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-033",
+        "direction": "supports",
+        "excerpt": "agreed to maintain a peaceful environment",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-034",
+        "direction": "supports",
+        "excerpt": "KNF agreed to refrain from violence during the peace process and collaborate with law enforcement agencies.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2023-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-063",
+    "statement": "Talks were suspended on 4 April 2024 after the bank robberies.",
+    "subject": "KNF talks",
+    "claim_type": "fact",
+    "event_date": "2024-04-04",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Two outlets.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-035",
+        "direction": "supports",
+        "excerpt": "the KNF has closed all avenues of dialogue.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2023-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-064",
+    "statement": "On 2 Apr 2024 attackers in Ruma seized 14 police/Ansar weapons and abducted a bank manager (CID: vault not breached); on 3 Apr about Tk 17.5 lakh was taken in Thanchi.",
+    "subject": "Bank robberies",
+    "claim_type": "fact",
+    "event_date": "2024-04-02",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Independent reports; Ruma cash disputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Vault not breached; Thanchi Tk17.5 lakh.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-038",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 14 weapons seized.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2024-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-065",
+    "statement": "The Home Minister and police attributed the robberies to KNF; no KNF claim found.",
+    "subject": "Bank robberies",
+    "claim_type": "official_statement",
+    "event_date": "2024-04-03",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Official attribution.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-038",
+        "direction": "supports",
+        "excerpt": "The robberies were planned",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Home Minister attributed to KNF.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2024-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-066",
+    "statement": "Accounts of the manager's release conflict (ransom vs RAB rescue).",
+    "subject": "Bank robberies",
+    "claim_type": "fact",
+    "event_date": "2024-04",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Conflicting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-009",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Released after ransom.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] Later rescued.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2024-ORG-01"
+  },
+  {
+    "claim_id": "CLM-ORG-067",
+    "statement": "Amnesty: 142 arrested April 2024; 59 Bawm incl. 3 children still jailed without trial (Dec 2025); 3 died in custody.",
+    "subject": "Bawm detentions",
+    "claim_type": "fact",
+    "event_date": "2025-12-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Independent NGO.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 142 arrested, 59 still detained, three deaths in custody.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2024-ORG-02"
+  },
+  {
+    "claim_id": "CLM-ORG-068",
+    "statement": "IWGIA via EUAA: ~4,000 Bawm displaced 2022-24 and at least 10 extrajudicial killings (Apr-Sep 2024).",
+    "subject": "Bawm impact",
+    "claim_type": "allegation",
+    "event_date": "2022-2024",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Not verified by EUAA.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-028",
+        "direction": "supports",
+        "excerpt": "the authorities assume that the entire community […] are part of, or supporters of, the KNF",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2024-ORG-02"
+  },
+  {
+    "claim_id": "CLM-ORG-069",
+    "statement": "UNB reports 1,979 suspected KNF arrests in one month (May 2025) and 14,000+ detainees; implausible relative to Bawm population.",
+    "subject": "KNF arrests",
+    "claim_type": "estimate",
+    "event_date": "2025-05",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Unexplained.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 1,979 in a month; 14,000 total.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-028",
+        "direction": "contradicts",
+        "excerpt": "[paraphrase] 12,529 Bawm in 2022 census.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-070",
+    "statement": "On 3 Dec 2026 one army corporal and three BGB members were killed at Hatichhara; one BGB member and two drivers missing, reportedly taken by KNF; upazila reported as Ruma or Belaichhari.",
+    "subject": "Hatichhara 2026",
+    "claim_type": "fact",
+    "event_date": "2026-12-03",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Several outlets; location disputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Ruma upazila; four dead.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Belaichhari; four killed.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] BGB unconfirmed: KNF abducted them.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2026-ORG-03"
+  },
+  {
+    "claim_id": "CLM-ORG-071",
+    "statement": "KNF released a video of the captives handcuffed; no written KNF statement found.",
+    "subject": "Hatichhara 2026",
+    "claim_type": "fact",
+    "event_date": "2026-12-05",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "BGB verifying.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Facebook video of captives in handcuffs.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2026-ORG-03"
+  },
+  {
+    "claim_id": "CLM-ORG-072",
+    "statement": "The Home Minister alleged two unnamed countries back KNF; Prothom Alo notes no verifiable public evidence.",
+    "subject": "Foreign backing",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-05",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verified as said only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-040",
+        "direction": "supports",
+        "excerpt": "They stay across the border, receive training there and are supplied with weapons.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-042",
+        "direction": "contradicts",
+        "excerpt": "no specific and independently verifiable information has yet been made public",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-073",
+    "statement": "The claim that foreign states back KNF is unverified.",
+    "subject": "Foreign backing",
+    "claim_type": "allegation",
+    "event_date": "2026-12",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "No evidence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-042",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No conclusive information.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-074",
+    "statement": "BGB said the government opened talks with KNF on the hostages (AFP, 7 Dec 2026).",
+    "subject": "KNF 2026",
+    "claim_type": "fact",
+    "event_date": "2026-12-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Wire.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Government initiated talks with the banned KNF.",
+        "page_reference": null
+      }
+    ],
+    "event_id": "EVT-2026-ORG-03"
+  },
+  {
+    "claim_id": "CLM-ORG-075",
+    "statement": "Claims of a KNF-UPDF alliance and joint training under the AA rest on security sources; unverified.",
+    "subject": "KNF-UPDF",
+    "claim_type": "allegation",
+    "event_date": "2026",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Key source not opened.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-045",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Intelligence officials allege joint training.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-009",
+        "direction": "supports",
+        "excerpt": "[paraphrase] July 2026 reports of strategic alliance.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-076",
+    "statement": "Military officials reportedly said KNF has AA links (2025); BGB contacted AA for information (Dec 2026).",
+    "subject": "KNF-AA",
+    "claim_type": "allegation",
+    "event_date": "2025-2026",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "No evidence.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-009",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Officials said KNF has AA links.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-043",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] BGB contacted the Arakan Army for information.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-077",
+    "statement": "KNF opposed the Regional Council, PCJSS and UPDF; reported 2022 attack on PCJSS in Belaichhari and 2023 clash with UPDF-D in Rowangchhari.",
+    "subject": "KNF rivalries",
+    "claim_type": "fact",
+    "event_date": "2022-2023",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Via summaries.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Opposed JSS and UPDF; 2023 clash with UPDF-D.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-009",
+        "direction": "supports",
+        "excerpt": "[paraphrase] June 2022 Belaichhari attack.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-078",
+    "statement": "The army chief accused KNF of betraying trust in the peace process.",
+    "subject": "KNF talks",
+    "claim_type": "official_statement",
+    "event_date": "2024-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-039",
+        "direction": "supports",
+        "excerpt": "betraying the trust placed in it during the peace process",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-079",
+    "statement": "Parbatya Chattogram Nagorik Porishad called a 13 Oct 2025 Bandarban hartal on eight demands incl. repeal of the 1900 Regulation and restoring 246 camps; postponed.",
+    "subject": "Bengali orgs",
+    "claim_type": "fact",
+    "event_date": "2025-10-13",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-053",
+        "direction": "supports",
+        "excerpt": "over eight demands including the repeal of the Chittagong Hill-Tracts Regulation 1900",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-080",
+    "statement": "Bengali organisations obstructed Oct 2025 Land Commission and Task Force meetings and padlocked the Rangamati HDC; Samo-Odhikar Andolon seeks merit-only recruitment.",
+    "subject": "Bengali orgs",
+    "claim_type": "fact",
+    "event_date": "2025-10",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Press and PCJSS agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-052",
+        "direction": "supports",
+        "excerpt": "We want recruitment purely on merit.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Meetings postponed after threats.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-081",
+    "statement": "In June 2013 SOA, PBCOP and PBCP enforced hartals against a Land Commission Act amendment.",
+    "subject": "Bengali orgs",
+    "claim_type": "fact",
+    "event_date": "2013-06-01",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Contemporary report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-054",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Amendment called one-sided.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-082",
+    "statement": "PCJSS alleges settler organisations aim to cancel the Accord.",
+    "subject": "Bengali orgs",
+    "claim_type": "allegation",
+    "event_date": "2025",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Opposing party.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-004",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Groups aim to cancel the CHT Accord.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-083",
+    "statement": "The Ex-Forces Association demanded Accord review, more camps, and Bengali land rights (Aug 2026).",
+    "subject": "Pro-security orgs",
+    "claim_type": "official_statement",
+    "event_date": "2026-08-12",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Reported demands.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-051",
+        "direction": "supports",
+        "excerpt": "peace must be restored in the CHT at any cost.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-084",
+    "statement": "PCP, PGP and HWF were pre-Accord bodies whose members formed UPDF.",
+    "subject": "Student/youth",
+    "claim_type": "official_statement",
+    "event_date": "1998",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Party and reference.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Hill Students' Council (PCP), Hill People's Council (PGP), HWF.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-085",
+    "statement": "HWF's Sept 2026 conference called for formal talks with UPDF; PCP president and UPDF organiser on stage.",
+    "subject": "Student/youth",
+    "claim_type": "fact",
+    "event_date": "2026-09-13",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-055",
+        "direction": "supports",
+        "excerpt": "adopted a seven-point political proposal",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-ORG-086",
+    "statement": "The label PCP is used by student bodies aligned with both UPDF and PCJSS.",
+    "subject": "Student/youth",
+    "claim_type": "interpretation",
+    "event_date": "2025-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Inference.",
+    "contradictory_evidence": null,
+    "assessed_by": "A03",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-055",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCP president at UPDF-aligned event.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-ORG-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] UPDF accused of abducting PCP students.",
+        "page_reference": null
+      }
+    ]
+  }
+]

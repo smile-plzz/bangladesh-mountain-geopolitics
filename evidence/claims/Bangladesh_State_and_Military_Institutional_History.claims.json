@@ -1,0 +1,1798 @@
+[
+  {
+    "claim_id": "CLM-STATE-001",
+    "statement": "The Bangladesh Army's counter-insurgency campaign in the CHT is commonly called 'Operation Dabanol' (Dabanal, 'wildfire') and is dated from 1977; no retrieved source supports a 1973 start.",
+    "subject": "Operation Dabanol",
+    "claim_type": "fact",
+    "event_date": "1977",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Daily Star 2009 and Hill Voice agree on name; 1977 start in Daily Star and Wikipedia (citing Banglapedia). No primary order seen; 1973 unsupported.",
+    "contradictory_evidence": "Brief's '1973?' start not supported by any retrieved source.",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-015",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Army had been in the hills since 1977 under 'Operation Dabanol'; after the treaty renamed 'Uttaron'.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-020",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Dates the operation 1977-1997.",
+        "page_reference": "lead"
+      },
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Operation Uttoron replaced Operation Dabanol (Wildfire).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-002",
+    "statement": "'Operation Uttoron' (Uttaran, 'upliftment') replaced Operation Dabanol and is dated by PCJSS-aligned and UPR sources to 1 September 2001.",
+    "subject": "Operation Uttoron",
+    "claim_type": "fact",
+    "event_date": "2001-09-01",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Date consistent across Hill Voice, UPR JS17 and Wikipedia, but all trace to PCJSS; no government notification seen. Daily Star 2009 implies renaming after 1997 without a date.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-018",
+        "direction": "supports",
+        "excerpt": "named `Operation Uttoron' (Operation Upliftment) on 01 September 2001.",
+        "page_reference": "para 4"
+      },
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Imposed unilaterally on 1 September 2001, replacing Operation Dabanol.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-015",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Says the operation was renamed 'Uttaron' after the 1997 treaty, no date.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-003",
+    "statement": "The UN Permanent Forum's 2011 study described Operation Uttoron as an executive order conferring rights on the military to intervene in civil matters.",
+    "subject": "Operation Uttoron legal basis",
+    "claim_type": "interpretation",
+    "event_date": "2011-02-18",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Verbatim in UN document; the order itself has never been published, so its content is unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "an executive order conferring rights on the military to intervene in civil matters beyond their proper jurisdiction.",
+        "page_reference": "para 51, p.16"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-004",
+    "statement": "Operation Uttoron remained in force in November 2026: the Home Minister told parliament it was continuing to maintain peace and suppress armed activities.",
+    "subject": "Operation Uttoron 2026",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Statement verified as said (parliamentary written reply reported); its effects not assessed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-049",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Operation Uttaran was continuing to maintain peace and suppress armed activities in the region.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-005",
+    "statement": "The 24th Infantry Division, headquartered at Chattogram Cantonment, is the Army formation responsible for the CHT.",
+    "subject": "24th Infantry Division",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Wikipedia plus the 2009 press conference of the division's GOC on CHT camps and the UN study's reference to the division.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-021",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Division covers the CHT; HQ Chittagong Cantonment.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-016",
+        "direction": "supports",
+        "excerpt": "[paraphrase] GOC 24th Infantry Division briefed on CHT camp withdrawals.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "contextualises",
+        "excerpt": "high-ranking representatives of the 24 Infantry Division, Bangladesh Army, stationed in the greater Chittagong area",
+        "page_reference": "fn 33"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-006",
+    "statement": "The 24th Infantry Division's formation date is uncertain: Wikipedia gives 1976; secondary summaries give 1976 or 1977 from a 1972 brigade.",
+    "subject": "24th Infantry Division origin",
+    "claim_type": "fact",
+    "event_date": "1976",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Only tertiary sources found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-021",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Infobox: active 1976-present.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-007",
+    "statement": "The UN study reported military officials' statement that about one third of the Army was deployed in the CHT, about one tenth of national territory.",
+    "subject": "Army deployment scale",
+    "claim_type": "estimate",
+    "event_date": "2011",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Attributed by UN rapporteur to unnamed military officials; no official figure; dated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "military officials attest to the fact that one third of the army is deployed in the region",
+        "page_reference": "para 50"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-008",
+    "statement": "In 1980 an estimated 30,000 regular and paramilitary troops were stationed in the CHT, with more than 500 army camps estimated during the conflict.",
+    "subject": "Militarisation history",
+    "claim_type": "estimate",
+    "event_date": "1980",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "UN study estimate without primary data.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "In 1980, an estimated 30,000 regular and paramilitary troops were stationed in the region",
+        "page_reference": "para 8"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-009",
+    "statement": "Accord clause D17(a) required phased withdrawal of all temporary Army, Ansar and VDP camps to permanent cantonments, except BDR and six named permanent establishments, with a time-limit to be fixed; Army may be deployed under civil authority.",
+    "subject": "Accord D17",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-001",
+        "direction": "supports",
+        "excerpt": "all the temporary camps of the army, the Ansars and the Village Defence Party (VDP), excepting the Border Security Force (BDR) and permanent army establishment",
+        "page_reference": "Part D cl.17(a)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-010",
+    "statement": "No time-limit for camp withdrawal under D17 has ever been announced.",
+    "subject": "Camp withdrawal timetable",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "UN study, Hill Voice and UPR agree; no government source claims a published timetable.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "no time limit for the withdrawal of military camps has ever been announced.",
+        "page_reference": "para 40"
+      },
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No time-limit has been set for withdrawal.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-011",
+    "statement": "Government/Army figures for camps withdrawn: about 70 (2000), 172 (c.2006, as recorded by PCJSS), about 200 (1998-2008/2009, ISPR and GOC), plus 35 announced in 2009.",
+    "subject": "Camps withdrawn - official figures",
+    "claim_type": "official_statement",
+    "event_date": "2009-07-29",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Statements verified as made; content unverified because no list of camps has been published.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-014",
+        "direction": "supports",
+        "excerpt": "[paraphrase] ISPR: 200 security camps pulled out in phases since the treaty; a brigade and 35 camps to go by September 2009.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-016",
+        "direction": "supports",
+        "excerpt": "[paraphrase] GOC: about 200 camps withdrawn 1998-2008, 35 more this year.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Government spokesperson: 70 camps removed (2000); government claimed 172 (2006).",
+        "page_reference": "2000, 2006 entries"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-012",
+    "statement": "PCJSS and aligned sources give much lower withdrawal figures: 60 of 500 (1999), 31 of about 500 (c.2006), about 74 of 500+ (2011), and 101 of 545 (66 in 1997-99 and 35 in 2009-13) by 2023-24.",
+    "subject": "Camps withdrawn - PCJSS figures",
+    "claim_type": "allegation",
+    "event_date": null,
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Consistent PCJSS line over time but internally inconsistent (UPR says 70 not 66 for 1997-99).",
+    "contradictory_evidence": "Government counts of 172-235.",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Out of 545 temporary camps, 101 withdrawn: 66 in 1997-99, 35 in 2009-13.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-018",
+        "direction": "supports",
+        "excerpt": "only 70 camps were withdrawn during the period of 1997-1999 and 35 temporary camps were withdrawn during 2009-2013.",
+        "page_reference": "para 4"
+      },
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "the number of military camps withdrawn to date is around 74, out of more than 500 (temporary) military camps",
+        "page_reference": "para 40"
+      },
+      {
+        "source_id": "SRC-STATE-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Larma: 60 of 500 removed (1999); PCJSS: about 31 of 500 (2006).",
+        "page_reference": "1999, 2006"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-013",
+    "statement": "Independent/academic estimates fall between: Panday and Jamil put withdrawals at 152 of 543 camps; PAM calculated 66-94% of camps not removed as of 2006.",
+    "subject": "Camps withdrawn - independent",
+    "claim_type": "estimate",
+    "event_date": "2006",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Panday and Jamil not seen directly; via PAM.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-008",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Report: 152 of 543 camps withdrawn; page estimates 66%-94% not removed.",
+        "page_reference": "2006 entry"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-014",
+    "statement": "The government has never published a list of dismantled camps despite PCJSS requests.",
+    "subject": "Camp list transparency",
+    "claim_type": "fact",
+    "event_date": "2011",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "UN study statement; no later list found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "the Government has failed to provide a list of the dismantled camps, despite several requests from PCJSS.",
+        "page_reference": "para 40"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-015",
+    "statement": "PCJSS-aligned sources allege some withdrawn camps were re-established (about 20 during COVID-19) and new camps created during operations against the KNF.",
+    "subject": "Camp re-establishment",
+    "claim_type": "allegation",
+    "event_date": "2020-2024",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Only PCJSS-aligned sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-018",
+        "direction": "supports",
+        "excerpt": "only during COVID-19 pandemic, 20 camps have been re-established.",
+        "page_reference": "para 4"
+      },
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 17 camps set up during operation against KNF in Bandarban.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-016",
+    "statement": "A 13 April 2022 APBn directive reportedly ordered police deployment at the sites of 240 camps withdrawn by the Army; PCJSS says this violates D17(a)-(b).",
+    "subject": "APBn deployment",
+    "claim_type": "allegation",
+    "event_date": "2022-04-13",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Directive not seen; the 240 figure conflicts with PCJSS's own 101-withdrawn count.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-017",
+        "direction": "supports",
+        "excerpt": "[paraphrase] APBN HQ directive: police to be deployed at sites of 240 camps withdrawn by the army.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-018",
+        "direction": "supports",
+        "excerpt": "the government has taken a move to deploy Armed Police Battalion (APBn) in the lands of withdrawn army camps",
+        "page_reference": "para 4"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-017",
+    "statement": "In May 2016 PM Sheikh Hasina said most army camps had been withdrawn, four brigades would remain, and the rest of the camps would be withdrawn.",
+    "subject": "Brigade retention 2016",
+    "claim_type": "official_statement",
+    "event_date": "2016-05-08",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Statement as reported by UNB.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-019",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PM: most CHT army camps withdrawn; four brigades will remain; rest of camps to be withdrawn.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-018",
+    "statement": "The 2009 brigade pullout drew mixed reactions: PCJSS welcomed it and asked to end Operation Uttoron; UPDF demanded all camps go; local BNP, AL and Bengali settler leaders warned of insecurity.",
+    "subject": "Perspectives on withdrawal",
+    "claim_type": "fact",
+    "event_date": "2009-07-30",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single news source.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-015",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Reactions of PCJSS, UPDF, AL, BNP and settler leaders reported.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-019",
+    "statement": "The UN 2011 study stated the army continued to oppose substantive progress on Accord implementation.",
+    "subject": "Army and implementation",
+    "claim_type": "interpretation",
+    "event_date": "2011",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Verified as the rapporteur's assessment; disputed by government.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "the army continues to oppose any substantive progress on the implementation of the Accord.",
+        "page_reference": "para 46"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-020",
+    "statement": "The Army presents its CHT role as stabilising: an ISPR statement (Sept 2025) blamed UPDF-linked groups for orchestrated unrest and said it acted with restraint.",
+    "subject": "Army perspective",
+    "claim_type": "official_statement",
+    "event_date": "2025-09-28",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Statement verified as issued; content unverified and contested.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-052",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Army says UPDF and affiliates incited unrest, Army acted with restraint and protected all communities.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-021",
+    "statement": "TIB's executive director said in December 2025 that the key to peace in the hills lay with the army rather than any government.",
+    "subject": "Civil-military relations",
+    "claim_type": "interpretation",
+    "event_date": "2025-12-02",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Quoted interpretation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-053",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Iftekharuzzaman: key to peace in hill region is in the hands of the army.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-022",
+    "statement": "Bangladesh Rifles (BDR) was renamed Border Guard Bangladesh by the Border Guard Bangladesh Act 2010, passed 8 December 2010 after the 2009 Peelkhana mutiny.",
+    "subject": "BGB",
+    "claim_type": "fact",
+    "event_date": "2010-12-08",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Reported Act and widely corroborated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-023",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Bill renamed BDR; passed 8 December; new law followed the Peelkhana mutiny.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-023",
+    "statement": "The Accord exempts the border force (BDR, now BGB) from the camp-withdrawal provision of D17.",
+    "subject": "BGB under Accord",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-001",
+        "direction": "supports",
+        "excerpt": "excepting the Border Security Force (BDR)",
+        "page_reference": "D17(a)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-024",
+    "statement": "Clauses B24-B25 (hill district police under HDC appointment) are, in the government's words as quoted by PCJSS, 'ongoing'; PCJSS says unimplemented; PAM rated police reform 'No Implementation' through 2007.",
+    "subject": "Police devolution",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Independent PAM rating plus both parties agree it is incomplete.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] B.24-25: government says implementation ongoing; PCJSS says unimplemented.",
+        "page_reference": "B.24-25"
+      },
+      {
+        "source_id": "SRC-STATE-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Police Reform: No Implementation 1998-2007.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-025",
+    "statement": "Ansar and VDP temporary camps are within D17's withdrawal obligation; no figures on their withdrawal specifically were found.",
+    "subject": "Ansar/VDP",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Primary text; absence of data is a gap.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-001",
+        "direction": "supports",
+        "excerpt": "the Ansars and the Village Defence Party (VDP)",
+        "page_reference": "D17(a)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-026",
+    "statement": "The Ministry of CHT Affairs began operating on 15 July 1998 under Accord clause D19, which requires a minister from among the tribal people.",
+    "subject": "MoCHTA",
+    "claim_type": "fact",
+    "event_date": "1998-07-15",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Primary clause plus press.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Ministry began operating 15 July 1998 under the Accord.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-001",
+        "direction": "supports",
+        "excerpt": "A ministry on Chittagong Hill Tracts shall be established on appointing a Minister from among the tribals.",
+        "page_reference": "D19"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-027",
+    "statement": "In 2026 the BNP government appointed a non-hill State Minister for CHT Affairs (Mir Mohammad Helal Uddin), given oversight of administration and law and order in the three districts on 27 August 2026; PCJSS says this violates the Accord.",
+    "subject": "MoCHTA 2026",
+    "claim_type": "fact",
+    "event_date": "2026-08-27",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two reports; PCJSS view attributed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Deputy minister given oversight on 27 August; PCJSS demands his withdrawal.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Mir Mohammad Helal Uddin is State Minister for CHT Affairs.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-028",
+    "statement": "CHT Affairs Minister Dipen Dewan resigned on 1 June 2026 citing health; local BNP figures disputed that reason. Sa Ching Prue (Bandarban MP) was sworn in on 21 August 2026.",
+    "subject": "MoCHTA leadership 2026",
+    "claim_type": "fact",
+    "event_date": "2026-06-01",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Prothom Alo and BSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-032",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Dewan resigned citing health; followers say pressure.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-033",
+        "direction": "supports",
+        "excerpt": "[paraphrase] President administered oath to Sa Ching Prue as CHT Affairs Minister.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-029",
+    "statement": "The CHT Regional Council Act 1998 provides a 22-member council (chair, 12 tribal, 6 non-tribal, 3 women's seats, plus three HDC chairs) indirectly elected by HDC members, with supervisory and coordinating functions.",
+    "subject": "CHTRC powers",
+    "claim_type": "fact",
+    "event_date": "1998-05-24",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-003",
+        "direction": "supports",
+        "excerpt": "The Chairman and other members of the council except the members as mentioned in section 5(1) (f), shall be elected by the Chairmen and other members of the Hill District Councils",
+        "page_reference": "s.6"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-030",
+    "statement": "Section 53 of the CHTRC Act requires the government to consult the Council when making any law concerning the CHT.",
+    "subject": "CHTRC legislative consultation",
+    "claim_type": "fact",
+    "event_date": "1998-05-24",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-003",
+        "direction": "supports",
+        "excerpt": "shall take necessary measures for making the law in consultation with the Council and the concerned Hill District Council",
+        "page_reference": "s.53(1)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-031",
+    "statement": "Section 54 of the CHTRC Act provides for a government-nominated Interim Council until an elected council is formed; because HDC elections have not been held, all CHTRC members have been government appointees.",
+    "subject": "CHTRC interim status",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text plus UN study.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-003",
+        "direction": "supports",
+        "excerpt": "All members including the chairman of the Interim Council shall be nominated by the government",
+        "page_reference": "s.54(2)"
+      },
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "since no elections for the Councils have been held, the current members are all Government appointees.",
+        "page_reference": "para 31"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-032",
+    "statement": "On 13 April 2010 the High Court declared the CHTRC Act 1998 unconstitutional; the Appellate Division stayed the judgment and appeals remain pending per PCJSS (2026).",
+    "subject": "CHTRC legal status",
+    "claim_type": "fact",
+    "event_date": "2010-04-13",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "UN study and PCJSS agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "On 13 April 2010, the High Court of Bangladesh declared the Chittagong Hill Tracts Regional Council Act of 1998 unconstitutional",
+        "page_reference": "para 32"
+      },
+      {
+        "source_id": "SRC-STATE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 13 April 2010 HC verdict stayed by Appellate Division chamber judge; appeals pending.",
+        "page_reference": "A.4"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-033",
+    "statement": "The UN study judged that the Regional Council has not been able to play its role effectively.",
+    "subject": "CHTRC effectiveness",
+    "claim_type": "interpretation",
+    "event_date": "2011",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One independent assessment, dated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "In practice, however, the Regional Council has not been able to play its role effectively.",
+        "page_reference": "para 31"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-034",
+    "statement": "HDC elections have been held only once, in 1989; the councils have since been run by government-nominated interim councils.",
+    "subject": "HDC elections",
+    "claim_type": "fact",
+    "event_date": "1989",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "UN study, LG Reform Commission (2025) and Prothom Alo agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "apart from the first and rather controversial election in 1989, the Councils, until now, have been administered by Government appointees",
+        "page_reference": "para 29"
+      },
+      {
+        "source_id": "SRC-STATE-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] No elections to the Hill District Council since 1989.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Elections have never been held [since the Accord]; run by nominees.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-035",
+    "statement": "The main obstacle to HDC elections is the voter list: the Accord limits voters to permanent residents, and PCJSS rejects lists including non-permanent Bengali settlers.",
+    "subject": "Voter list dispute",
+    "claim_type": "fact",
+    "event_date": null,
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "UN study; Bengali organisations' view on residency under-documented here.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "The issue of the voter list thus remains unresolved.",
+        "page_reference": "para 29"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-036",
+    "statement": "Subjects transferred to HDCs: the UN study says 15 subjects before 1997 and only 5 more after; PCJSS (2020) says 17 of 33 functions transferred; the government claimed 28 subjects each to Rangamati and Khagrachhari and 26 to Bandarban.",
+    "subject": "HDC transferred subjects",
+    "claim_type": "fact",
+    "event_date": "2020",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Counting units differ (subjects vs functions).",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "only another 5 subjects in 3 areas have been transferred since 1998.",
+        "page_reference": "para 28"
+      },
+      {
+        "source_id": "SRC-STATE-041",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Only 17 of 33 functions transferred; official claim 28/28/26 subjects.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-010",
+        "direction": "supports",
+        "excerpt": "[paraphrase] To date only 17 functions transferred, excluding police, land and environment.",
+        "page_reference": "p.5"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-037",
+    "statement": "The interim government dissolved the three HDCs and reconstituted them with nominees by notification of 7 November 2024.",
+    "subject": "HDC 2024",
+    "claim_type": "fact",
+    "event_date": "2024-11-07",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Prothom Alo and Observer.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Councils dissolved, reconstituted in November 2024 with nominees.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Previous councils formed by notification dated November 7, 2024.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-038",
+    "statement": "On 20 August 2026 MoCHTA reconstituted all three HDCs (chair plus 14 members each) 'until further orders'; the Rangamati chair named is the district BNP president.",
+    "subject": "HDC 2026",
+    "claim_type": "fact",
+    "event_date": "2026-08-20",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Observer report; party link from Prothom Alo.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Three HDCs reconstituted; each 14 members plus chair; until further orders.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-032",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Dipon Talukder identified as district BNP president.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-039",
+    "statement": "The Local Government Reform Commission (Feb 2025) said HDC elections could be scheduled after amending the Act and proposed transferring oversight of hill union/upazila bodies to MoCHTA.",
+    "subject": "LG Reform Commission",
+    "claim_type": "official_statement",
+    "event_date": "2025-02-23",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "BSS summary.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-031",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Recommends transfer of control; elections after Act amended.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-040",
+    "statement": "The CHT Development Board was created by Ordinance LXXVII of 21 October 1976 under martial-law proclamations, with a government-appointed chairman; it was re-enacted as the CHTDB Act 2014.",
+    "subject": "CHTDB",
+    "claim_type": "fact",
+    "event_date": "1976-10-21",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary ordinance; 2014 Act via Amnesty.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-005",
+        "direction": "supports",
+        "excerpt": "a Chairman and a Vice-Chairman to be appointed by the Government",
+        "page_reference": "s.4(1)(a)"
+      },
+      {
+        "source_id": "SRC-STATE-010",
+        "direction": "supports",
+        "excerpt": "the government has rather enacted new legislation, the CHT Development Board Act 2014",
+        "page_reference": "p.5-6"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-041",
+    "statement": "The CHTRC Act gives the Council overall supervision of the CHTDB, but Amnesty (2020) says the 2014 Act lets the Board bypass local government bodies.",
+    "subject": "CHTDB vs CHTRC",
+    "claim_type": "interpretation",
+    "event_date": "2020-12-11",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Primary text plus one NGO interpretation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-003",
+        "direction": "supports",
+        "excerpt": "Overall supervision and coordination of the Chittagong Hill Tracts Development Board",
+        "page_reference": "s.22"
+      },
+      {
+        "source_id": "SRC-STATE-010",
+        "direction": "supports",
+        "excerpt": "allows the CHT Development Board to continue its work bypassing the local government bodies.",
+        "page_reference": "p.6"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-042",
+    "statement": "Whether serving Army officers chaired the CHTDB in its early years could not be verified from retrieved sources.",
+    "subject": "CHTDB chair",
+    "claim_type": "hypothesis",
+    "event_date": null,
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Only conflicting tertiary claims.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-005",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Ordinance specifies only government appointment of chairman.",
+        "page_reference": "s.4"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-043",
+    "statement": "The Land Dispute Settlement (Resolution) Commission Act 2001 (Act 53 of 2001) received assent on 17 July 2001; the commission comprises a retired Supreme Court justice as chair, the CHTRC chair or nominee, the HDC chair, the circle chief, and the divisional commissioner.",
+    "subject": "LDRC Act",
+    "claim_type": "fact",
+    "event_date": "2001-07-17",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-004",
+        "direction": "supports",
+        "excerpt": "A retired justice of the Supreme Court of the Bangladesh who shall also be the Chairman of the commission",
+        "page_reference": "s.3(2)(a)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-044",
+    "statement": "Under the original 2001 Act the chairman's decision prevailed where members disagreed, and decisions are final with no appeal.",
+    "subject": "LDRC decision rule",
+    "claim_type": "fact",
+    "event_date": "2001-07-17",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-004",
+        "direction": "supports",
+        "excerpt": "if the decision is not unanimous in that case his decision shall be treated as the decision of the Commission.",
+        "page_reference": "s.7(5)"
+      },
+      {
+        "source_id": "SRC-STATE-004",
+        "direction": "supports",
+        "excerpt": "neither appeal or revision petition can be submitted to any court or any authority",
+        "page_reference": "s.16"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-045",
+    "statement": "The Act exempted reserved forests, the Kaptai hydro area, Betbunia station, state industries and government-recorded land from restoration orders.",
+    "subject": "LDRC jurisdiction",
+    "claim_type": "fact",
+    "event_date": "2001-07-17",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Primary text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-004",
+        "direction": "supports",
+        "excerpt": "this sub-section shall not be applicable in case of Reserved Forests, Kaptai Hydroelectricity Project area",
+        "page_reference": "s.6(1)(c)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-046",
+    "statement": "The Act was amended in 2016 to curb the chairman's discretionary power (cabinet approval 1 Aug 2016; parliament reportedly 6 Oct 2016); Bengali student organisations protested it.",
+    "subject": "LDRC 2016 amendment",
+    "claim_type": "fact",
+    "event_date": "2016-10-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Search summaries only; amendment text unseen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-055",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Cabinet approved amendment cutting chairman's discretionary power; passed by parliament 6 Oct 2016.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-047",
+    "statement": "Rules under section 18 of the Act had still not been framed as of 2022, which the commission and observers say prevents hearings; no source found that rules were notified by December 2026.",
+    "subject": "LDRC rules",
+    "claim_type": "fact",
+    "event_date": "2022-09-08",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Multiple reports to 2022; absence after 2022 is a gap.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Rules not framed 23 years after formation and six after 2016 amendment.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] JSS (MN Larma) demands land commission rules (Dec 2025).",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-048",
+    "statement": "The commission had received about 22,000 applications (22,090 per its secretary in 2019; 22,468 pending in 2022) and had decided none.",
+    "subject": "LDRC caseload",
+    "claim_type": "fact",
+    "event_date": "2022-09-08",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Commission secretary and Prothom Alo.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-043",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 22,090 applications since inception per secretary.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-044",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 22,468 pending (Rangamati 9,941, Khagrachhari 7,975, Bandarban 4,552); none resolved.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-049",
+    "statement": "Commission meetings have repeatedly been postponed after hartals by Bengali organisations, including an October 2025 Rangamati meeting.",
+    "subject": "LDRC obstruction",
+    "claim_type": "fact",
+    "event_date": "2025-10-17",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two Prothom Alo reports.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-045",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Meeting of 19 Oct postponed after hartal call by PCCP.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] October meeting not held due to obstruction by local Bengalis.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-050",
+    "statement": "Bengali organisations object to the commission's composition and Act as discriminatory; their published texts were not retrieved.",
+    "subject": "Bengali perspective on LDRC",
+    "claim_type": "allegation",
+    "event_date": null,
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Attributed second-hand.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-045",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] Protesters alleged discrimination in commission membership.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-051",
+    "statement": "A Home Ministry decision of 7 January 2015 (order dated 18 January) contained 11 decisions, including a month's advance application by foreigners to visit the CHT and that foreigners meet tribal people only in the presence of army, BGB or local administration.",
+    "subject": "MoHA 2015 directive",
+    "claim_type": "fact",
+    "event_date": "2015-01-07",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two Daily Star reports; order not seen; only 5 of 11 decisions described.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Order signed by State Minister, 11 decisions; foreigners must apply a month ahead; talk with tribal people in presence of army/BGB/administration.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-025",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Supervised contact requirement.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-052",
+    "statement": "The directive also told the NGO Affairs Bureau to rename the CHT Commission as having 'no legal ground'.",
+    "subject": "MoHA 2015 directive and CHTC",
+    "claim_type": "fact",
+    "event_date": "2015",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-024",
+        "direction": "supports",
+        "excerpt": "[paraphrase] NGO Affairs Bureau to rename CHT Commission.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-053",
+    "statement": "On 23 March 2015 the State Minister withdrew the one-month advance-application rule for tourists, but retained notification for tourists and 20-day prior permission for researchers; no retrieved source shows later formal withdrawal of the remaining measures.",
+    "subject": "MoHA 2015 partial withdrawal",
+    "claim_type": "fact",
+    "event_date": "2015-03-23",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single report; current status a gap.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-026",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Circular withdrawn; tourists need district permission; researchers must apply 20 days ahead.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-054",
+    "statement": "PCJSS's 2 December 2026 report discusses 44 of the 72 clauses separately; on those, the government (as quoted by PCJSS) says 29 implemented, 6 partially, 7 under implementation, 1 mixed, 1 unclear.",
+    "subject": "Tracker - government",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Computed by A04 from accord_provisions.json; government text seen only as quoted by PCJSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Computed from current_status across 72 rows.",
+        "page_reference": "all"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-055",
+    "statement": "On the same 44 clauses PCJSS says 4 implemented, 11 partially, 23 not implemented, 2 inadequately, 1 not fully, 2 mixed and 1 unclear; the parties agree on only 4 (B4, D12, D13, D19). In 11 clauses the government says 'implemented' and PCJSS 'not implemented'.",
+    "subject": "Tracker - PCJSS",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Computed directly from the project tracker; verified as a count of PCJSS's stated positions.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Computed cross-tabulation.",
+        "page_reference": "all"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-056",
+    "statement": "The government's headline claim is 65 of 72 clauses fully implemented, 3 partially and 4 under implementation (MoCHTA secretary at UNPFII, April 2026; repeated by the minister in parliament, September 2026).",
+    "subject": "Government headline",
+    "claim_type": "official_statement",
+    "event_date": "2026-04-28",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Two independent reports of separate statements.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 65 fully implemented, three partially, four under implementation.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-012",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Minister: 65 of 72 fully implemented at different times.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-057",
+    "statement": "Earlier government figures were 48 implemented, 15 partially and 9 in progress (cited 2016-2020; still on MoCHTA's website per a December 2025 report).",
+    "subject": "Government earlier figures",
+    "claim_type": "official_statement",
+    "event_date": "2016-12-01",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Reported in several outlets; website not opened.",
+    "contradictory_evidence": "The 65/3/4 figure (2026).",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-042",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Government says 48 of 72 implemented.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Ministry website: 48 implemented, 15 partial, 9 not implemented.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-058",
+    "statement": "PCJSS's headline count is 25 implemented, 18 partially and 29 not implemented (2025-2026); earlier PCJSS figures were 26 (2016) and 25/13/34 (c.2018-19); the separate PCJSS (MN Larma) faction gave 24/14/34 in 2025.",
+    "subject": "PCJSS headline",
+    "claim_type": "allegation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Multiple reports of PCJSS positions.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-038",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 25 fully, 18 partially, 29 not implemented.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 25/18/29.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-042",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Larma: 26 of 72.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-039",
+        "direction": "supports",
+        "excerpt": "[paraphrase] MN Larma faction: 24/14/34.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-059",
+    "statement": "The clause-level positions in the PCJSS 2026 report cannot be reconciled with either side's headline figures: the government's 'partially' (6) and 'under implementation' (7) do not match 3 and 4, and PCJSS's 4 'implemented' plus 28 undiscussed clauses do not equal 25.",
+    "subject": "Tracker reconciliation",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "A04 computation; possible parse limits or the PCJSS report quoting older government statements.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-002",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Computed.",
+        "page_reference": "all"
+      },
+      {
+        "source_id": "SRC-STATE-011",
+        "direction": "contextualises",
+        "excerpt": "[paraphrase] 65/3/4.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-060",
+    "statement": "Amnesty (2020), using PCJSS's 2019 report, gave part-level splits: Part A government 4/4 implemented vs PCJSS 0; Part B 24 vs 16 of 35; Part C 6 vs 4 of 14; Part D 12 vs 7 of 19.",
+    "subject": "Part-level counts 2019",
+    "claim_type": "fact",
+    "event_date": "2019-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Derivative of PCJSS report.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-010",
+        "direction": "supports",
+        "excerpt": "While the government claims that 24 have been fully implemented, and 11 are either partially implemented or are in progress, the PCJSS argues that only 16 out of 35 have been implemented.",
+        "page_reference": "p.4"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-061",
+    "statement": "The two sides use different definitions: the government counts a clause implemented once a law is passed or body formed and calls unfinished items 'under implementation'; PCJSS counts only clauses with practical effect (rules framed, powers transferred, bodies functioning).",
+    "subject": "Definitions",
+    "claim_type": "interpretation",
+    "event_date": null,
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Inferred from both sides' statements and Amnesty; neither publishes a formal definition.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-010",
+        "direction": "supports",
+        "excerpt": "the changes have had little impact on the ground in the absence of a constitutional framework acknowledging the special status of the region",
+        "page_reference": "p.2"
+      },
+      {
+        "source_id": "SRC-STATE-042",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Larma: laws passed but no rules framed so cannot be brought into force.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-012",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Minister: implementation involves several ministries; work ongoing on remaining provisions.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-062",
+    "statement": "No independent clause-by-clause assessment of all 72 clauses was found; the closest independent assessments are the Peace Accords Matrix (thematic, to 2007; overall score 49) and the UN 2011 study (selected provisions).",
+    "subject": "Independent assessments",
+    "claim_type": "fact",
+    "event_date": "2026-12-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Absence-of-evidence finding after targeted searches.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Overall implementation score 49.00 after 10 years.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "it is not possible to provide a detailed account of the status of implementation of each provision of the Accord in the present study.",
+        "page_reference": "para 23"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-063",
+    "statement": "PAM rated disarmament, demobilisation, reintegration and prisoner release fully implemented by 2007, but decentralisation, land, refugees, IDPs, troop withdrawal and monitoring at 'minimum', and police reform at 'no implementation'.",
+    "subject": "PAM ratings",
+    "claim_type": "fact",
+    "event_date": "2007",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Read directly from PAM.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-007",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Provision statuses as listed.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-064",
+    "statement": "The Accord set no overall implementation timetable and no independent monitoring body, and lacks constitutional protection (UN 2011).",
+    "subject": "Accord design",
+    "claim_type": "interpretation",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "UN study, consistent with Accord text.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "no time frame was developed for the implementation of the various provisions of the Accord and that no independent body overseeing its implementation was agreed upon.",
+        "page_reference": "para 19"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-065",
+    "statement": "The Accord Implementation Committee lapsed under the 2001-06 BNP government, was reconstituted in 2009, and on 12 January 2025 was reconstituted by the interim government with Foreign Adviser Touhid Hossain as convenor, Santu Larma and the Task Force chair as members.",
+    "subject": "Implementation Committee",
+    "claim_type": "fact",
+    "event_date": "2025-01-12",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "UN study plus two reports of notification.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "its existence was not maintained after the BNP party came to power in 2001",
+        "page_reference": "para 26"
+      },
+      {
+        "source_id": "SRC-STATE-027",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Three-member committee, convenor Touhid Hossain.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-028",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Same notification, 12 January.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-066",
+    "statement": "No reconstitution of the Implementation Committee by the post-February-2026 government was found; PCJSS on 2 December 2026 demanded formation of a monitoring committee.",
+    "subject": "Implementation Committee 2026",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Absence finding; one report of demand.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-037",
+        "direction": "supports",
+        "excerpt": "[paraphrase] PCJSS demand 2: form a monitoring committee.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-067",
+    "statement": "Supradip Chakma was appointed Adviser for CHT Affairs in the interim government on 11 August 2024 and served until February 2026.",
+    "subject": "Interim government",
+    "claim_type": "fact",
+    "event_date": "2024-08-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "UNB; end date via successor reports.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-047",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Supradeep Chakma given charge of CHT Affairs Ministry.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-068",
+    "statement": "After September 2024 violence in Khagrachhari and Rangamati (four reported deaths), the interim government sent advisers and announced a probe; one adviser alleged an 'external conspiracy'.",
+    "subject": "Interim government Sept 2024",
+    "claim_type": "fact",
+    "event_date": "2024-09-21",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single early report; probe outcome not found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-048",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Advisers visited; probe committee; external conspiracy remark.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-069",
+    "statement": "Raja Devasish Roy called the interim government's approach to the Accord 'purely ceremonial'; PCJSS reported no progress on Implementation Committee decisions.",
+    "subject": "Interim government assessment",
+    "claim_type": "interpretation",
+    "event_date": "2025-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Attributed opinions.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Roy: approach purely ceremonial.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-070",
+    "statement": "On 10 September 2026 the Cabinet Division created a National Committee (PM chair, DGFI DG as member-secretary, Armed Forces Division as secretariat), an Executive Committee (Home Secretary chair) and an Advisory Committee on CHT affairs, with a mandate including the scope of security forces' work.",
+    "subject": "2026 CHT committees",
+    "claim_type": "fact",
+    "event_date": "2026-09-10",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "BSS and Bangla Tribune.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-034",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 19-member committee chaired by PM; DGFI DG member-secretary; AFD secretariat.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Three committees by three notifications on 10 September.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-071",
+    "statement": "CHTC and IWGIA and 52 Bangladeshi civil society figures criticised the 2026 committees for placing military and intelligence agencies at the centre of CHT policy.",
+    "subject": "2026 committees criticism",
+    "claim_type": "interpretation",
+    "event_date": "2026-09-23",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two independent reports.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-035",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Committees place military, intelligence at centre of policy.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-STATE-036",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 52 signatories fear militarisation.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-072",
+    "statement": "The 2026 committee structure resembles the 'strategic management forum' proposed by the Armed Forces Division in 2010, which the UN study criticised.",
+    "subject": "Continuity of security governance",
+    "claim_type": "interpretation",
+    "event_date": "2011",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "A04 comparison of two documents.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-006",
+        "direction": "supports",
+        "excerpt": "a recent unofficial proposal from the Armed Forces Division of the Prime Minister's office to establish a strategic management forum",
+        "page_reference": "para 51"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-073",
+    "statement": "On 5 December 2026 the PM's Defence Adviser called the Accord a 'betrayal of the nation' and said the government was reconsidering how to take it forward.",
+    "subject": "Elected government and Accord",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-05",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Reported statement.",
+    "contradictory_evidence": "Minister's 65/72 claim and conciliatory statements.",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-050",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Defence adviser: accord a betrayal; government reconsidering.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-074",
+    "statement": "The Home Minister reported 372 armed-group attacks, 316 deaths (308 civilians, 8 security personnel) in the CHT over five years.",
+    "subject": "Violence statistics",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-11",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Verified as said; figures unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-049",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 372 attacks, 316 killed, 485 injured.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-075",
+    "statement": "At UNPFII in April 2026 the MoCHTA secretary also cited a new special assistant on ethnic affairs with state-minister status.",
+    "subject": "Elected government policy",
+    "claim_type": "official_statement",
+    "event_date": "2026-04-28",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "BSS.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-011",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Special assistant on ethnic affairs appointed.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-076",
+    "statement": "The interim government's CHT adviser called land commission operationalisation the key hill demand of a 'stalled' Accord (Dec 2024).",
+    "subject": "Interim land policy",
+    "claim_type": "official_statement",
+    "event_date": "2024-12-28",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "UNB.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-046",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Adviser: operationalisation of Land Commission; stalled Accord.",
+        "page_reference": null
+      }
+    ]
+  }
+]
