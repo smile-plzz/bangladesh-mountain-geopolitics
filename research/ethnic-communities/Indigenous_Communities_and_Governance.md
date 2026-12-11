@@ -188,7 +188,7 @@ The 1872–1991 series traces to Shurawardi (1995) [SRC-COMM-009] (CLM-COMM-010)
   - Some people who fled were reportedly detained by the Arakan Army in Myanmar [SRC-COMM-030].
   - By mid-2025 about 300 families had returned, 122 of them to Ruma according to the Army. Many returned to damaged homes and food shortages [SRC-COMM-029].
 - **December 2026.**
-  - The 3 December attack near Hatichhara Para (Bilaichhari, Rangamati) killed an army corporal and three BGB members [SRC-COMM-028]. A10 covers the incident.
+  - The 3 December attack near Hatichhara Para (upazila contested: Bilaichhari, Rangamati, in BGB-derived and later reports; Ruma, Bandarban, in ISPR-derived reports; see CLM-BASE-030; corrected by A11 audit, 2026-12-12) killed an army corporal and three BGB members [SRC-COMM-028]. A10 covers the incident.
   - On 7 December the Bawm Social Council condemned the attack, said ordinary Bawm should not be held responsible, and demanded release of the three hostages: "We have one demand: the three hostages must be released unconditionally" [SRC-COMM-027]. A former council president warned that "the KNF would have to take responsibility" if Bawm were persecuted again [SRC-COMM-027]. People in Ruma describe themselves as "afraid", and a youth jubilee may be postponed [SRC-COMM-028].
   - The Home Minister alleged that the KNF has support from "two countries". This is unverified [SRC-COMM-048].
 

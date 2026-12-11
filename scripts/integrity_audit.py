@@ -164,6 +164,11 @@ for k, v in list(by_url.items()) + list(by_title.items()):
         groups[tuple(sorted(v))] = k
 for g, k in sorted(groups.items()):
     print("  DUP:", ", ".join(g), "|", sources[g[0]]["title"][:90], "|", k[:80])
+# known duplicates not caught by URL/title: the PCJSS 2026 report and its project parse;
+# the Accord English text, recorded three times from the same reprint in that report
+for g in [("SRC-BASE-001", "SRC-STATE-002"), ("SRC-COMM-021", "SRC-HIST-003", "SRC-STATE-001")]:
+    groups[g] = "manual: same document"
+    print("  DUP (manual):", ", ".join(g))
 print(f"duplicate groups: {len(groups)}")
 nd = {sid for sid, s in sources.items() if s.get("accessed_directly") is False}
 print(f"sources not accessed directly: {len(nd)} of {len(sources)}")
@@ -187,6 +192,7 @@ def find(x):
 for g in groups:
     for o in g[1:]:
         parent[find(o)] = find(g[0])
+print(f"source records {len(sources)}; distinct works after de-duplication {len({find(x) for x in sources})}")
 print("-" * 78)
 print("Claims graded verified/corroborated that rest on ONE distinct work (after de-duplication)")
 for cid, c in claims.items():

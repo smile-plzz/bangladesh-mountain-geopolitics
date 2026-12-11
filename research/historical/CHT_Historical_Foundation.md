@@ -190,6 +190,8 @@ Every exact excerpt in the claims file was checked mechanically against the extr
 
 ## Claims register
 
+*A11 audit note, 2026-12-12 (ARS Stage 2.5): in-text claim references in §§4.3–4.8 had been hand-typed with a systematic offset (usually two: e.g. the Constitution of 4 November 1972 was cited as CLM-HIST-034/-035 instead of CLM-HIST-037). Thirty-two parenthetical references on 23 lines were corrected against this register; claim content and grading were not changed. Details: quality-control/source-audits/Stage2_5_Audit.md, change log C-02.*
+
 | claim_id | statement | type | status | confidence |
 |---|---|---|---|---|
 | CLM-HIST-001 | In the Mughal period Chakma chiefs paid tribute in cotton and were otherwise left largely to their own affairs; the East India Company initially continued collecting cotton 'tributes' through contractors. | fact | corroborated | medium |
